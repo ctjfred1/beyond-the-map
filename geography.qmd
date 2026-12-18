@@ -15,8 +15,8 @@ title-block-banner: false
 
 <div class="feature-grid" style="margin-bottom: 60px;">
   <div class="feature-card">
-    <p class="eyebrow">KEY STAGE 3</p>
-    <h3>Foundations of Geography</h3>
+    <p class="eyebrow">FOUNDATIONS OF GEOGRAPHY</p>
+    <h3>Key Stage 3</h3>
     <p>
       Core physical and human chapters covering development, rivers, coasts,
       ecosystems, population, and global regions.
@@ -25,8 +25,8 @@ title-block-banner: false
   </div>
 
   <div class="feature-card">
-    <p class="eyebrow">GCSE GEOGRAPHY</p>
-    <h3>Exam notes &amp; case studies</h3>
+    <p class="eyebrow">EXAM NOTES &amp; CASE STUDIES</p>
+    <h3>GCSE Geography</h3>
     <p>
       Paper 1, Paper 2, and Paper 3 notes covering natural hazards, living world,
       UK landscapes, urban issues, and resource management.
@@ -35,8 +35,8 @@ title-block-banner: false
   </div>
 
   <div class="feature-card">
-    <p class="eyebrow">A-LEVEL GEOGRAPHY</p>
-    <h3>Systems, interactions &amp; debates</h3>
+    <p class="eyebrow">SYSTEMS, INTERACTIONS &amp; DEBATES</p>
+    <h3>A-Level Geography</h3>
     <p>
       In-depth notes on coastal systems, water and carbon cycles, changing places,
       migration, borders, oceans, and hazardous earth.
@@ -44,4 +44,3 @@ title-block-banner: false
     <a href="geography/a-level/index.html">Explore A-Level notes →</a>
   </div>
 </div>
-```
