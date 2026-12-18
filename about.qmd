@@ -3,37 +3,56 @@ title: "About"
 page-layout: full
 title-block-banner: false
 ---
-\<div class="hero" style="min-height: 40vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);"> \<div class="hero-overlay"> \<div class="hero-content"> \<p class="eyebrow">ABOUT THE SITE\</p> \<h1>Beyond the Map\</h1> \<p class="hero-description">Exploring the world through travel, geography and a curiosity about the places, people and processes that make it what it is.\</p> \</div> \</div> \</div>
 
-\<section class="content-section" style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+<div class="hero" style="min-height: 40vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%); color: #f8f6f1; display: flex; align-items: center;">
+<div class="hero-overlay" style="width: 100%; padding: 60px 28px;">
+<div class="hero-content" style="max-width: 820px; margin: 0 auto;">
+<p class="eyebrow">ABOUT THE SITE</p>
+<h1>Beyond the Map</h1>
+<p class="hero-description">Exploring the world through travel, geography and a curiosity about the places, people and processes that make it what it is.</p>
+</div>
+</div>
+</div>
 
-\<div class="section-heading">
-\<div>
-\<p class="eyebrow">THE IDEA BEHIND THE SITE\</p>
-\<h2>There is more to every place than meets the eye.\</h2>
-\</div>
-\</div>
+<section class="content-section" style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px; line-height: 1.65;">
 
-\<p>
-Beyond the Map began with a simple idea: travelling is about more than visiting somewhere new. Every destination has a story shaped by its landscape, environment, history, culture and people. Understanding those connections can make exploring the world all the more rewarding.
-\</p>
+<div class="section-heading">
+<p class="eyebrow">THE IDEA BEHIND THE SITE</p>
+<h2>There is more to every place than meets the eye.</h2>
+</div>
 
-\<p> This site brings together two interests: discovering places through travel and understanding the world through Geography. It is a space to document journeys, share experiences and look beyond the familiar attractions to explore what makes different places distinctive. \</p>
+<p>Beyond the Map began with a simple idea: travelling is about more than visiting somewhere new. Every destination has a story shaped by its landscape, environment, history, culture and people. Understanding those connections can make exploring the world all the more rewarding.</p>
 
-\<div style="margin-top: 55px;"> \<p class="eyebrow">01 — DISCOVER THE WORLD\</p> \<h2>Travel and exploration\</h2> \<p> From historic cities and cultural landmarks to coastlines, mountains and unfamiliar landscapes, the travel section brings together personal experiences, practical itineraries and observations from different destinations. \</p> \<p> The aim is to share useful travel information while exploring the geographical stories behind the places visited — from the development of cities and the influence of history to the natural processes that shape landscapes. \</p> \</div>
+<p>This site brings together two interests: discovering places through travel and understanding the world through Geography. It is a space to document journeys, share experiences and look beyond the familiar attractions to explore what makes different places distinctive.</p>
 
-\<div style="margin-top: 45px;"> \<p class="eyebrow">02 — UNDERSTAND THE WORLD\</p> \<h2>Geography and education\</h2> \<p> Geography provides a way of making sense of the world around us. It connects physical environments with human societies, exploring the relationships between people, places and the processes that shape them. \</p> \<p> The education section brings together a growing collection of Geography notes and revision resources for \<strong>KS3\</strong>, \<strong>GCSE\</strong> and \<strong>A-Level\</strong> students. Resources focus on clear explanations, geographical examples, case studies and key concepts to support learning and revision. \</p> \</div>
+<div style="margin-top: 55px;">
+<p class="eyebrow">01 — DISCOVER THE WORLD</p>
+<h2>Travel and exploration</h2>
+<p>From historic cities and cultural landmarks to coastlines, mountains and unfamiliar landscapes, the travel section brings together personal experiences, practical itineraries and observations from different destinations.</p>
+<p>The aim is to share useful travel information while exploring the geographical stories behind the places visited — from the development of cities and the influence of history to the natural processes that shape landscapes.</p>
+</div>
 
-\<div style="margin-top: 45px;"> \<p class="eyebrow">THE APPROACH\</p> \<h2>Look beyond the obvious.\</h2> \<p> Whether exploring a new city, studying a changing coastline or understanding a global environmental challenge, the same curiosity runs throughout Beyond the Map: asking questions, making connections and looking at the world from different perspectives. \</p> \</div>
+<div style="margin-top: 45px;">
+<p class="eyebrow">02 — UNDERSTAND THE WORLD</p>
+<h2>Geography and education</h2>
+<p>Geography provides a way of making sense of the world around us. It connects physical environments with human societies, exploring the relationships between people, places and the processes that shape them.</p>
+<p>The education section brings together a growing collection of Geography notes and revision resources for <strong>KS3</strong>, <strong>GCSE</strong> and <strong>A-Level</strong> students. Resources focus on clear explanations, geographical examples, case studies and key concepts to support learning and revision.</p>
+</div>
 
-\<div style="margin-top: 40px; display: flex; gap: 14px; flex-wrap: wrap;">
-\<a href="travel.html" style="background: #1d3129; color: #f8f6f1; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: 600;">Explore Travel\</a>
-\<a href="education.html" style="border: 1px solid #1d3129; color: #1d3129; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: 500;">Explore Geography\</a>
-\</div>
+<div style="margin-top: 45px;">
+<p class="eyebrow">THE APPROACH</p>
+<h2>Look beyond the obvious.</h2>
+<p>Whether exploring a new city, studying a changing coastline or understanding a global environmental challenge, the same curiosity runs throughout Beyond the Map: asking questions, making connections and looking at the world from different perspectives.</p>
+</div>
 
-\</section>
+<div style="margin-top: 40px; display: flex; gap: 14px; flex-wrap: wrap;">
+<a href="travel.html" style="background: #1d3129; color: #f8f6f1; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: 600;">Explore Travel</a>
+<a href="education.html" style="border: 1px solid #1d3129; color: #1d3129; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: 500;">Explore Geography</a>
+</div>
 
-\<section class="closing-section" style="max-width: 820px; margin: 0 auto 90px; padding: 0 28px;">
-\<p class="eyebrow">BEYOND THE MAP\</p>
-\<h2>Look closer. Go further. Think differently.\</h2>
-\</section>
+</section>
+
+<section class="closing-section" style="max-width: 820px; margin: 0 auto 90px; padding: 0 28px;">
+<p class="eyebrow">BEYOND THE MAP</p>
+<h2>Look closer. Go further. Think differently.</h2>
+</section>
