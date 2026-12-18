@@ -1,0 +1,698 @@
+---
+title: "Hazardous Earth"
+---
+
+# Hazardous Earth
+
+## Distinctive Features and Processes at Plate Boundaries
+
+## The Core
+
+The core is made up of dense rocks containing iron and nickel alloys and is divided into a solid inner core and a molten outer core, with a temperature of over 6000°C. The very high temperatures are due to radioactive decay in the centre of the Earth.
+
+The density of the inner core is 13.6 grams per cubic centimetre.
+
+The density of the outer core is between 10 and 12 grams per cubic centimetre.
+
+Movements in the outer core are thought to be responsible for the Earth's magnetic field.
+
+## The Mantle
+
+The mantle and the core are separated by a sharp boundary at 2900 kilometres known as the Gutenberg Discontinuity, where temperatures reach up to 5000°C.
+
+The mantle is composed primarily of silicate rocks that are rich in iron and magnesium. Noticeable amounts of oxygen are also found in the mantle.
+
+The mantle can be divided into the mesosphere, lithosphere, and asthenosphere.
+
+The mesosphere is located closest to the core, the asthenosphere extends between 100 and 300 kilometres below the surface, and the lithosphere is made up of the upper section of the mantle and the crust combined.
+
+The asthenosphere is described as very viscous or like a malleable plastic, e.g. a solid which can be reshaped as there is a very small amount of liquid between the crystals. Another word that can be used to describe it is ductile.
+
+The lithosphere consists of the crust and the rigid upper section of the mantle and is approximately 80 to 90 kilometres deep. It makes up the oceanic and continental plates, which together, are known as lithospheric plates.
+
+## The Crust
+
+The crust is separated from the mantle by the Mohorovicic Discontinuity. This is located at approximately 35 kilometres under the continents but only 10 to 15 kilometres below the oceans.
+
+The crust contains the coolest, least dense rocks, such as rocks that are rich in silica, oxygen, aluminium, potassium, and sodium.
+
+Continental crust is between 30 and 70 kilometres thick. It is made up of mostly granite, which is composed of silicon, aluminium, and oxygen. Continental crust cannot be created or destroyed and so is over 1.5 billion years old.
+
+The oceanic crust is between 6 and 10 kilometres thick. The primary rock in the oceanic crust is basalt, which is composed of lower levels of silicon, magnesium, and oxygen. Oceanic crust is younger than continental crust because it can be destroyed and renewed, which means that most oceanic crust is less than 200 million years old. The oceanic crust has a density of 3 grams per cubic centimetre.
+
+Basalt has smaller crystals as it forms when lava reaches the surface of the Earth and cools rapidly. Whereas, granite has larger crystals, which form as the magma cools more slowly. This is because the magma does not reach the Earth's surface but remains underground.
+
+## Evidence for Continental Drift and Plate Tectonics
+
+## Evidence for Continental Drift
+
+Plate tectonic theory states that:
+
+- The lithosphere is split into large plates.
+
+- Plates move due to a combination of convection currents and slab-pull effect in the asthenosphere.
+
+- Continental crust cannot be destroyed or renewed.
+
+- Plates cannot overlap.
+
+- There can be no 'gaps' in the Earth's surface.
+
+- Where plates move apart, new land is formed.
+
+- To compensate for new land being created, elsewhere the lithosphere is subducted and destroyed.
+
+Francis Bacon was the first to notice a jig-saw-like fit between continents in 1620, especially between the eastern seaboard of South America and western seaboard of Africa.
+
+Alfred Wegener published his theory in 1912 that all continents were once joined together in one large supercontinent which he called Pangea. He proposed that this supercontinent existed 300 million years ago, which later split into the 2 continents of Laurasia in the north and Gondwanaland in the south. Wegener's ideas were originally rejected because he was unable to explain how continental movement could have taken place.
+
+## Evidence for Plate Tectonics
+
+## Continental Fit:
+
+- Some continents, such as the western seaboard of Africa and the eastern seaboard of South America) seem to fit together if placed beside each other. This is particularly true if the continental shelves are taken into account as the true edges of the land masses.
+
+## Biological Evidence:
+
+Similar fossil formations are found on either side of the Atlantic, for example, the small reptile, called Mesosaurus, is found only in South America and southern African sediments of the Permian age (around 280 million years ago). Mesosaurus was a freshwater reptile and so could not have swum across the Atlantic Ocean. Therefore, the only explanation for the fossils being found in both locations is that the continents were once joined.
+
+## Climatological Evidence:
+
+- Coal is formed in warm, wet conditions. However, coal deposits have been located in Antarctic, North America, and the UK. These deposits are of a similar age and would have been formed in tropical conditions. None of these areas experience a tropical climate today, so they must once have been located closer to the equator and have drifted apart over time.
+
+## Geological Evidence:
+
+- The Appalachian Mountains of eastern North America are thought to link to the Caledonian Mountain Ranges of Ireland, Scotland, Greenland, and Scandinavia and the Anti-Atlas Range in Morocco. The rocks in these mountain ranges are of a similar age, type, and formation, which suggests that they were laid down or created in the same conditions in one location. Similarities have also been observed between rocks in southeastern Brazil and western Africa.
+
+## Glacial Deposits:
+
+- Glacial deposits from the late Carboniferous period (290 million years ago) have been found in South America, Antarctica, and India - areas that are now thousands of kilometres apart. Striations (deep groves in solid rocks formed by ice scraping over the land
+
+## Mid-Atlantic Ridge
+
+Harry Hess used sonar to survey the Atlantic seabed and found that the newest rocks are located on or near the mid-Atlantic ridge, and also found that the magnetic polarity of the rock had flipped roughly every 400,000 years.
+
+The discovery that land is being destroyed at subduction zones was important because it shows how land could be created in one part of the seabed (at mid-oceanic ridges), but not cause an increase in the volume of the Earth, due to land being destroyed in other areas (subduction zones).
+
+## Convection Currents
+
+Higher temperatures in the Earth's core create convection currents. This results in hot convection currents rising through the asthenosphere and then moving outwards or sideways under the lithospheric plates, causing the plates to move: pulling apart at spreading oceanic ridges and pulling slabs of oceanic crust back into the mantle at subduction zones.
+
+The most up-to-date research suggests that the forces applied by convection currents are not sufficient to physically move the substantial lithospheric plate. While convection currents are thought to contribute to plate movement, they are no longer seen as the driving force. Instead, current theories now focus on the idea of slab-pull and ridge-push.
+
+## Slab-Pull
+
+Occurs at subduction boundaries.
+
+'Slab' refers to the lithospheric plate.
+
+'Pull is caused by the downward flowing cool convection currents.
+
+Once the plate starts to be dragged downwards, gravity will cause the rest of the plate to follow suit - albeit very slowly.
+
+## Ridge-Push
+
+Occurs at mid-ocean ridges.
+
+The warming convection currents push up the edges of plates at constructive boundaries to form a 'ridge' so new land is formed at a higher altitude than the surrounding ocean floor.
+
+This provides a downward force on the existing plate so new lava 'pushes' the older rock (i.e. the rest of the plate) away from the boundary.
+
+## Formation of Molten Rock
+
+## Decrease in Pressure
+
+- Temperature is proportional to pressure. This means that if the pressure increases, the melting point of a rock is also increased, e.g. at higher pressures, a higher temperature is needed for a rock to melt - so the rock will remain solid at higher temperature.
+
+- However, when the pressure is lowered, the melting point of the rock is also lowered, e.g. at lower pressures, a lower temperature is needed to melt to rock, so the rock melts more easily and at lower temperatures. This is why water boils at a lower temperature in mountainous areas.
+
+## Hydration Melting
+
+For hydration melting to occur, seawater in a subducting oceanic plate is driven out of the plate and moves into the surrounding mantle. Adding water to the mantle results in partial melting of the mantle material to create magma. This can also occur if the escaped water reaches the underside of the overlying continental crust. Here the water can cause hydration melting within the lower part of the lithospheric crust.
+
+## Heat Breaking Down Bonds
+
+- This process is quite rare and occurs when the subducting oceanic plate moves rapidly downwards causing friction. The friction produces enough heat to melt a thin section of rock.
+
+## Oceanic Ridges
+
+Oceanic ridges from the longest continuous uplifted feature on the surface of the Earth.
+
+They have a total combined length of over 60,000 kilometres.
+
+Most of the ridges are located, on average, 2.5 kilometres below the ocean surface but, in places, rise over 3000 metres above the seabed.
+
+Most ridges consist of two ridges of mountains separated by a central rift valley where a section of the crust has collapsed into the magma below.
+
+## Hydro-Thermal Vents
+
+As seawater seeps into gaps in the seabed, it is strongly heated. As it rises towards the surface, it causes
+
+chemical changes in the basaltic rocks. Superheated jets of water sometimes re-emerge on the ocean floor containing metal sulphides. These features support unique and highly specialised organisms and ecosystems.
+
+## Processes at Convergent Boundaries (Subduction)
+
+- Two plates converge with one being oceanic crust and the other being continental crust, e.g. Nazca and South American plates.
+
+- The plates move together due to a combination of ridge-pull and cooling convection currents leading to slab-pull.
+
+- The oceanic lithospheric plate subducts as it is denser than the continental crust.
+
+- This creates an asymmetrical ocean trench which lies parallel to the plate boundary on the seabed.
+
+- The subduction is maintained by the cooling convection currents and gravity which continue to pull the oceanic plate downwards.
+
+- As the oceanic plate subducts, it also drags the continental crust slightly downwards.
+
+- The concentration of earthquakes at a deeper level in the asthenosphere is known as the Benioff Zone.
+
+- As the oceanic plate subducts, further earthquakes occur due to friction at both an intermediate and deep-focus level.
+
+- Deformation of the continental crust also results in shallow-focus earthquakes within the lithosphere.
+
+- Water from the seabed and within the oceanic plate is driven out of the plate by the heat in the asthenosphere through a process known as dehydration.
+
+- It is also thought that impurities from the sea bed are dragged down with the oceanic plate which will then lower the melting point of materials in the oceanic plate, so accelerating the break-up of the plate.
+
+- The oceanic plate is decomposed by a combination of three factors:
+
+   - Friction between the plates generates heat and, along with heat from the asthenosphere, results in the decomposition of the oceanic plate.
+
+   - The addition of water to the asthenosphere results in the mantle material becoming less dense and so magma is formed.
+
+   - The magma created is less dense than the surrounding asthenosphere so it rises and collects in magma chambers slightly under or in the lithosphere.
+
+- As the pressure increases, the magma finds lines of weakness in the lithosphere and will move upwards through this network of faults.
+
+- Eventually, some of the magma will erupt to the surface as an explosive eruption, creating composite volcanoes, such as Chaiten in Chile.
+
+## Ocean Trenches
+
+They are long, narrow depressions with depths of 6000 to 11,000 metres. They run along the plate boundary marking the zone of subduction, and form the deepest sections of the ocean on the Earth's surface. They are usually asymmetric with their steepest side towards the continental crust. An example is the Peru-Chile trench between the Nazca and South American plates - west of continental South America.
+
+As the oceanic plate subducts, it will slightly drag downwards the continental plate. This forms an ocean trench.
+
+## Fold Mountains
+
+Layers of sediment and sedimentary rock lying on the ocean floor are not subducted with the oceanic plate. Instead, they are crumpled, folded, and uplifted as they are squashed against the leading edge of the continental crust. Simultaneously, the continental crust is also buckled and uplifted and so young fold mountains are formed, for example, the Andes along the western edge of the South American plate and the Rocky Mountains along the edge of the North American Plate.
+
+## Island Arcs
+
+Once the subducting plate is deep within the asthenosphere, the plate undergoes dehydration and water is added to the surrounding material in the asthenosphere. This creates less dense magma which rises, collects in magma chambers, and then eventually erupts to the surface. As the eruption occurs on the sea floor, an underwater volcano will form. Over time, with further eruptions, this volcano will increase in height until the top of the volcano breaks the water's surface and forms an island.
+
+Typically, volcanoes form in a line parallel to the plate boundary and so, eventually a curve line of islands is visible. This curved line of islands is known as an island arc.
+
+An example of an island arc is Guam, where the Pacific plate was subducted under the Philippine plate to form the Marianas Trench.
+
+## Rift Valleys
+
+For continental rifting to occur, the continental crust has to be thin first. As warm rising convection currents reach the underside of the lithosphere, the continental crust is pushed upwards into a dome. The stretching of the relatively rigid continental crust causes it to fracture and creates faults. Slab pull, along with the rising convection currents in the asthenosphere, results in the continental crust pulling apart. This leads to the central blocks between the faults sinking downwards to form a rift valley.
+
+The sunken part is called 'graben' and the surrounding higher land is called 'horst'.
+
+## Hot Spots
+
+A hot spot is fed by a region deep within the Earth's mantle from which heat rises through the process of convection. This heat facilitates the melting of rock at the base of the lithosphere, where the brittle, upper portion of the mantle meets the Earth's crust. The melted rock, known as magma, often pushes through cracks in the crust to form volcanoes.
+
+## Formation of Hot Spots
+
+- A mantle plume rises through the mantle and then spreads out under the lithosphere to form a mushroomshaped diapir.
+
+- The heat from the plume melts the base of the lithosphere to create magma.
+
+- The magma rises through the lithosphere to form shield volcanoes.
+
+- The volcano is then 'attached' to the tectonic plate above the hot spot.
+
+- The volcano will now cool which causes the rock of the volcano to become dense.
+
+- As the volcano is carried away from the plume, it will erupt less frequently and become dormant.
+
+- Over time, the tectonic plate will continue to move over the hot spot while the mantle plume remains stationary.
+
+Once the volcano has been carried away from the hot spot, it will become extinct.
+
+- The cooled denser volcano will slowly decrease in height until it becomes submerged under the water and so forms a seamount. Further marine erosion will results in the formation of guyots.
+
+- An example of a hot spot is the Iceland hot spot in the North Atlantic which has formed the island of Iceland.
+
+## Volcanic Activity
+
+## Types of Eruption
+
+## Icelandic Eruptions
+
+Characterised by a persistent fissure eruption.
+
+- Large quantities of basaltic lava build up vast horizontal plains.
+
+- On a large scale, they have formed the Deccan Plateau and the Colombia Plateau.
+
+## Hawaiian Eruptions
+
+Involve more noticeable central activity than Icelandic Eruptions.
+
+- Runny, basaltic lava travels down the sides of the volcano is lava flows.
+
+- Gases escape easily.
+
+- Occasionally pyroclastic activity occurs.
+
+## Strombolian Eruptions
+
+- Characterised by frequent gas explosions which blast fragments of runny lava into the air to form cones.
+
+Very explosive eruptions with large quantities of pyroclastic rock thrown out.
+
+Eruptions are commonly marked by a white cloud of steam emitted from the crater.
+
+## Vulcanian Eruptions
+
+Violent gas explosions blast out plugs of sticky or cooled lava.
+
+- Occur when there is very viscous lava which solidifies rapidly after an eruption.
+
+- Often the eruption clears a blocked vent and spews large quantities of volcanic ash into the atmosphere.
+
+## Vesuvian Eruptions
+
+- Characterised by very powerful blasts of gas pushing ash clouds high into the sky.
+
+- They are more violent than Vulcanian Eruptions.
+
+- Lava flows also occur.
+
+Ash falls to cover surrounding areas.
+
+## Plinian Eruptions
+
+- Gas rushes up through sticky lava and blasts ash and fragments into the sky in a huge explosion.
+
+- The violent eruptions create immense clouds of gas and volcanic debris several kilometres thick.
+
+- Gas clouds and lava can also rush down the slopes.
+
+- Part of the volcano may be blasted away during the eruption.
+
+## Types of Volcanoes
+
+## Fissure Volcanoes
+
+- Fissure volcanoes are characterised by an elongated crack in the crust which allows lava to spill out over a large area. They form at divergent plate boundaries.
+
+- An example of a fissure volcano is Bárðarbunga, Iceland in 2014.
+
+## Shield Volcanoes
+
+- Typically forming at hot spots, they are generally huge, gently sloping volcanoes composed of lava. Have wide bases which are several kilometres in diameter with a steeper middle section and then a flatter top - a convex shape. These can be higher than a composite volcano, over 4000 metres high. Others have diameters of 3 to 4 miles.
+
+An example of a shield volcano is Mauna Loa, Hawaii.
+
+## Acid-Dome Volcanoes
+
+- Typically forming at subduction boundaries. They are very steep-sided. Convex-shaped cones formed from just lava. A solid lava spine may emerge extending upwards from the central vent. These have a narrow base (up to 1 kilometre in diameter) and are 500 to 1000 metres high.
+
+An example of an acid-dome volcano is Puy de Dome, France.
+
+## Ash-Cinder Volcanoes
+
+- Typically forming at subduction boundaries. A small cone (about 300 metres tall) with a crater at the summit. Created by airborne fragments of lava cooling quickly and settling around the vent. They have a very small diameter.
+
+An example of an ash-cinder volcano is Mauna Kea, Hawaii.
+
+## Stratovolcanoes
+
+- Typically forming at subduction boundaries. Steep sides, and a concave shape. Composed of layers of ash from the initial explosion phases of the eruption. Subsequent layers of lava (from the main eruption phase). Can be over 2000 metres high. Have many underground vents where horizontal (sills) and vertical (dykes) sheets of lava may harden and form intrusive features. Larger base than a cinder cone.
+
+Example of stratovolcanoes include Mount Pinatubo, 1991 and Mount Ontake, 2014.
+
+- A stratovolcano occasionally forms on a hot spot, such as El Teide on Tenerife in the Canary Islands.
+
+## Caldera Volcanoes
+
+- Formed at subduction boundaries. A very large depression (1 to 15 miles in diameter) may be filled with water. There may be evidence of new cones forming on the floor of the crater.
+
+- Calderas develop when an explosive eruption destroys much of the cone and the underlying magma chamber is largely emptied. Without the support of the underground magma, the sides of the volcano collapse to form a caldera.
+
+- An example of a caldera is the 1883 eruption of Krakatoa in Indonesia which left a caldera that was 7 kilometres wide.
+
+## Types of Lava
+
+## Basaltic Lava
+
+   - Less than 50% silica content.
+
+   - Low viscosity.
+
+   - 1200°C
+
+- Andesitic Lava
+
+   - 50 to 65% silica content.
+
+   - Fairly viscous.
+
+   - 800°C.
+
+- Rhyolitic Lava
+
+   - More than 65% silica content.
+
+   - Highly viscous.
+
+## Lava Plateau
+
+Basic magma erupts from multiple fissures.
+
+Vast areas can be covered by free-flowing lava. These events are known as flood basalts.
+
+When first formed these plateaux have a uniform slope of around 1°.
+
+- However, millions of years of denudation have created more varied relief - no large-scale flood basalt events have taken place basalt events have taken place in the past 50 million years.
+
+- Examples of lava plateaux are the Deccan Plateau in central India and the Colombia Plateau in northwestern USA.
+
+## Supervolcano
+
+A volcano which erupts more than 1000 cubic kilometres of tephra in a single eruption event. Supervolcanoes exist as giant calderas.
+
+Their eruptions are very high in magnitude. They release great deep ash layers and they have a huge impact on the plant, insect, and animal species.
+
+An example of a supervolcano is Yellowstone in Wyoming, which has a caldera measuring 75 kilometres in diameter.
+
+## Super-Volcanoes and Large Igneous Provinces
+
+The theory of plate tectonics provides a convincing explanation for Earth's two main types of basaltic vulcanism, mid-ocean ridge, and island-arc vulcanism, both of which occur at plate boundaries. Midocean ridge basalts form new ocean crust along the tensional zones that develop where adjacent plates, with divergent motions, are pulled apart, and island arc basaltic magma is created along regions of convergence, where oceanic plate sinks back into the mantle. However, a third significant form of vulcanism occurs away from plate boundaries, including well-known hot spots such as the Hawaiian chain of islands and therefore cannot be explained by plate tectonics. The largest of these intra-plate volcanic features are continental flood basalts and giant oceanic plateaux.
+
+- These are massive effusive outpourings of basalt that commonly erupt intermittently over very long periods of time and typically cover areas between 2000-2500 kilometres across. On of the largest of them, the Siberian Traps, has a total volume of 3 million cubic kilometres, which would be enough to bury the whole of western Europe under a 1 kilometre thick sheet of basalt.
+
+- There are a number of theories on how they are created, but the current favourite is that they are formed by mantle plumes of very hot but solid material that rises from the junction between the mantle and the liquid outer core; the same processes that creates convection currents in the mantle. The material making up the plume is mafic but changes chemically by the time that it reaches the surface depending on whether the last leg of the plume's route to the surface is through oceanic crust or continental crust.
+
+- LIP events are earth shattering. Millions of cubic kilometres of magma ponds up below the lithosphere before periodically breaking through the lithosphere and crust, erupting over several million years. There is a very good correlation between the creation of LIPs and the Earth's climate history. Given the amount of material produced that is hardly surprising; this might create global cooling initially, as other eruptions have in historic time, but given that carbon dioxide is the most significant gas emitted by most effusive eruptions, the long-term impact is global warming and ocean acidification. LIP events have been identified as possible causes of at least four major extinctions, such as the Permian extinction.
+
+- Some Earth scientists propose that super-volcanoes are hot spots are the final remnants of past LIP events. About 15 million years ago, an LIP created the Columbia River flood basalts in what is now the northwest USA. This corresponds to where the Yellowstone caldera would have been located. In its current hot spot position, volcanic activity began about 2 million years ago when a giant caldera formed. Two further huge eruptions took place 1.3 million and 640,000 years ago. In addition to these, dozens of smaller eruptions have occurred. As the evidence of earlier eruptions may have been either buried or destroyed by later ones, it is not known exactly how often the volcano has erupted, nor the volume of material extruded. During the largest eruptions, ash was spread over much of the western half of North America, while gases and tiny particulates were carried around the globe in the upper atmosphere. It is likely that this caused a noticeable, temporary decrease in global temperatures.
+
+## Assessing Volcanic Activity
+
+The two key factors when assessing volcanic activity are magnitude and intensity. Magnitude is the amount of material erupted and intensity is the speed at which material erupts.
+
+The most widely used measure of eruption is the Volcanic Explosivity Index (VEI). VEI combines magnitude and intensity into a single number on a logarithmic scale from 0 (least explosive) to 8 (most explosive).
+
+## Lava Flows
+
+Impacts depend on the type of lava - basaltic lava is free-flowing and can run for considerable distances, whereas acidic lavas such as rhyolite are thickly so do not flow easily.
+
+Everything in the path of lava will be either burned, bulldozed, or buried. Rarely cause injuries or deaths, but they destroy infrastructure, property, and crops.
+
+An example of a lava flow is Mauna Loa, Hawaii in July 2015.
+
+## Pyroclastic Flows
+
+Combination of very hot gases, ash, and rock fragments travelling at high speeds. They follow the contours of the ground and destroy everything in their path. The inhalation of such hot and poisonous gas and ash causes almost instant death.
+
+Examples of when pyroclastic flows have occurred include the Roman town of Pompeii was overwhelmed by a pyroclastic flow from Mount Vesuvius in AD79, and the village of Bronggang was devastated by a pyroclastic flow from the Mount Merapi eruption in 2010.
+
+## Tephra
+
+Tephra describes any material ejected from a volcano into the air. It ranges in size from very fine ash to large volcanic bombs (less than 6 centimetres across). They are potentially very hazardous and can bury farmland in layers of ash and destroy crops. Transport can be disrupted both on the ground and in the air. Buildings can collapse due to the weight of accumulated ash, and people with respiratory problems can have difficulty breathing.
+
+An example of when tephra has occurred in the Eyjafjallajokull eruption in April 2010, which led to the cancellation of 95,000 flights.
+
+## Volcanic Gases
+
+Volcanoes emit carbon monoxide, carbon dioxide, and sulphur dioxide.
+
+These can pose a deadly threat to human populations. When sulphur dioxide combines with atmospheric
+
+water, acid rain is produced. This enhances weathering and can damage crops and pollute surface water and soils.
+
+An example of when gases were emitted was the eruption of Eyjafjallajokull in 2010.
+
+## Lake Nyos, Cameroon
+
+- Lake Nyos is one of a number of deep lakes that occupy volcanic craters in Cameroon in West Africa. It is 2 kilometres wide and 200 metres deep. In August 1986, 1700 people and all animal life in the area around the volcano were asphyxiated. The causes was a leak of carbon dioxide from a volcanic crater lake. The gas had built up at the bottom of the lake after being emitted from the underlying magma chamber. Carbon dioxide is a dense gas and when it escaped it flowed down the volcano slopes as a 50 metre thick, ground-hugging layer travelling down at about 70 kilometres per hour.
+
+- It is not known for certain what caused the carbon dioxide to escape the lake. Possible explanations are a deep movement of magma, an earthquake, a change in water temperature in the lake, or strong winds stirring up the lake waters, like shaking a fizzy drink.
+
+## Lahars
+
+Lahars are a type of mudflow, with the consistency of wet concrete. Snow and ice on a volcanic summit melt during an eruption and flow rapidly down the cone. Rock fragments large and small, as well as ash and soil, are mixed. Lahars can travel at speeds up to about 50 kilometres per hour, and either destroy everything in their path or buried under thick layers of debris.
+
+An example of when lahars have occurred is in the 1984 eruption of Nevada del Ruiz, which resulted in the Colombian town of Armero being overwhelmed by lahars, causing the deaths of 23,000.
+
+## Jokulhlaups
+
+Volcanic eruptions beneath an ice field or glacier cause rapid melting. During an eruption, vast quantities of water accumulate until they find an exit under the ice. The resulting torrent of wate can cause devastating floods.
+
+An example of when floods occurred as a result of volcanic activity is the eruption of Eyjafjallajokull in 2010 which melted part of the Vatnajokull ice field.
+
+## Tsunamis
+
+The violent eruption of some island volcanoes can cause massive displacement of ocean water and tsunami waves capable of travelling at speeds of up to 600 kilometres per hour. In deep water, they have a height that is usually less than 1 metre and a very long wavelength of up to 200 kilometres. Approaching up the shore, tsunami waves increase rapidly in height and when they break, transfer vast amounts of energy and water along the shore and inland.
+
+An example of a tsunami which was caused by volcanic activity is the tsunamis that were created by the eruption of Krakatoa in 1883.
+
+## Landslides
+
+Landslides are common at volcanoes because volcano cones are tall, steep, and weakened by magma rise.
+
+An example of a landslide which occurred as a result of volcanic activity is Lake Nyos in Cameroon.
+
+## Climate Change
+
+Volcanoes can impact climate change by emitting large quantities of ash into the atmosphere which can have implications for future climate change.
+
+An example of when a volcano impacted climate change is the eruption of Toba, Indonesia which led to
+
+reductions in global temperatures as ash blocked sunlight from reaching the Earth’s surface.
+
+## Seismic Activity
+
+## Earthquakes
+
+Earthquakes represent the release of stress that has built up within the Earth's crust caused by tension,
+
+compression, or the shearing of rocks. A series of seismic shockwaves originate from the earthquake focus, the location where the stress is suddenly released. Immediately above this point, on the Earth's surface, is the epicentre.
+
+Earthquakes are more concentrated at:
+
+## Mid-Ocean Ridges
+
+Tensional forces associated with spreading processes and subsequent faulting and rifting.
+
+## Ocean Trenches and Island Arcs
+
+Compressive forces associated with the subduction of one plate below another.
+
+## Collision Zones
+
+- Compressive forces associated with the grinding together of plates carrying continental crust.
+
+## Conservative Plate Margins
+
+Shearing forces associated with the intermittent movement of one plate past another.
+
+Although the great majority of earthquakes occur on or close to tectonic plate margins, stress within the crust is widespread. As a result, earthquakes can occur anywhere.
+
+Locations, such as the UK, which were tectonically active in the past, still preserve old fault lines which
+
+movement can take place. Smaller earth tremors are also associated with the collapse of old mine workings or the extraction of oil and gas from rocks deep underground.
+
+## Seismic Waves
+
+## P Waves
+
+- Primary waves are fast-travelling, low-frequency compressional waves. They vibrate in the direction in which they travel.
+
+- P waves travel through the Earth's interior, through both solids and liquids.
+
+## S Waves
+
+- Half the speed of P waves, high-frequency waves. They vibrate at right angles to the direction in which they travel.
+
+- S waves cannot pass through liquids, and so cannot travel through the outer core.
+
+## L Waves
+
+- Slowest of the three types and are low frequency waves.
+
+- Some L waves have a rolling movement that moves the surface vertically, while others move the surface at right angles to the direction of movement.
+
+- Only L waves can travel through the outer crust.
+
+## Shallow Focus Earthquakes
+
+From the surface down to around 70 kilometres.
+
+Shallow earthquakes occur in cold, brittle rocks resulting from the fracturing of rock due to stress within the crust.
+
+They are very common, with many releasing only low levels of energy, although other high-energy shallow earthquakes are capable of causing severe impacts.
+
+## Deep Focus Earthquakes
+
+From 70 to 700 kilometres deep.
+
+Deep focus earthquakes are poorly understood.
+
+With increasing depth, pressure and temperature increases to very high levels. Minerals change type and volume, which may contribute to a release of energy.
+
+It may be that water has a role in releasing energy but scientists continue to evolve their ideas about these less frequent but often powerful earthquakes.
+
+## Measuring of Earthquakes
+
+## Richter Scale
+
+The Richter Scale uses the amplitude of seismic waves to determine earthquake magnitudes.
+
+- The scale is logarithmic, so each whole number increase in magnitude represents a 10 fold increase in the amplitude of the seismic wave. This represents a 30 fold increase in the release of energy.
+
+## Modified Mercalli Scale
+
+The Modified Mercalli Scale measures earthquake intensity and its impact.
+
+- It relates ground movement to impacts that can be felt and seen by anyone on the Richter Scale; it is a qualitative assessment based upon observation and description.
+
+## Moment Magnitude Scale
+
+- Measures the energy released by the earthquake more accurately than the Richter Scale.
+
+- The amount of energy released is related to geological properties, such as rock rigidity, area of fault surface, and amount of movement on the fault.
+
+- Provides the most accurate measurement of large earthquakes as it uses the amount of physical movement caused by an earthquake.
+
+- However, it is not suitable for small earthquakes.
+
+## Formation of Escarpments
+
+Earlier earthquakes cause ground shaking.
+
+Ground shaking results in the ground cracking so faults are created.
+
+- At constructive boundaries, plates pull apart which widens the faults.
+
+- Tension at a normal fault leads to one block falling downwards relative to the other.
+
+- A steep scarp slope is created on the exposed edge of the upward block.
+
+- Examples of escarpments include the Cotswold escarpment, and Niagara Falls.
+
+## Formation of Rift Valleys
+
+- At constructive boundaries, rising magma causes the crust to dome.
+
+- Plates pull apart, which causes earthquakes to occur.
+
+- This creates fractures or normal faults which are parallel to the plate boundary.
+
+- Further earthquakes result in the central block dropping downwards.
+
+- This leave a very wide flat valley floor - known as graben, and steep escarpment slopes - the top of which is known as horst..
+
+- An example of a rift valley is the East Africa Rift Valley.
+
+## Hazards of Earthquakes
+
+## Ground Shaking and Displacement
+
+- This is the vertical and horizontal movement of the ground.
+
+- It depends on earthquake magnitude, distance from the epicentre, and local geology.
+
+- Locations that are close to the epicentre of a high-magnitude earthquake and where the surface
+
+- layers are relatively unconsolidated and have a high water content will experience extreme ground shaking.
+
+   - These conditions existed in parts of Mexico City and the Japanese port of Kobe, hit by devastating earthquakes in 1985 and 1995 respectively.
+
+- In general, buildings can withstand vertical movements better than horizontal movements; it is the swaying of structures that is so dangerous to their stability. Ground movements that cause displacement of rocks along fault lines can rip apart pipelines and sewers, sever rigid structures such as railway tracks and roads, and cause buildings to collapse.
+
+- The displacement of the surface can also disrupt natural drainage, diverting streams and rivers, and affecting the movement of groundwater in aquifers. This can have serious implications for public water supplies and irrigation for agriculture.
+
+## Liquefaction
+
+- When an earthquake strikes an area with surface materials of fine-grained sands, alluvium, and landfill with a high water content, the vibrations can cause these materials to behave like liquids. As a result, these materials lose their strength; slopes such as river banks collapse, and structures tilt and sink as their foundations give way.
+
+- Liquefaction was a major issue during the Kobe earthquake as much of the port had been built on reclaimed land in Osaka Bay. Just under 200 berths in the port were destroyed, affecting not just the Japanese economy, but trade throughout the world.
+
+## Landslides and Avalanches
+
+- Both ground shaking and liquefaction can cause slope failure. Some earthquake-prone regions are especially vulnerable to slope failure.
+
+- Steep slopes in mountainous regions like the Himalaya-Karakoram range are notoriously unstable and vulnerable to landslides. Their vulnerability is increased by deforestation and heavy monsoon rains, so that even small tremors can trigger landslides.
+
+   - The Nepalese earthquake of 2015 triggered large quantities of landslides and avalanches caused by ground shaking.
+
+- Landslides block transport routes in mountainous regions where accessibility is already difficult.
+
+- Movements of soil and rock on slopes can also block rivers. These natural dams create temporary lakes, which can threaten areas downstream with catastrophic floods were the dams to fail. This occurred in several locations in Kashmir in 2005 and Sichuan in 2008.
+
+   - An earthquake in northern Italy in 1963 led to the collapse of a hillside above the Vaiont reservoir, generating a 100 metre wave which swept over the dam and down the valley of the Piave river, drowning nearly 3000 people.
+
+## Tsunamis
+
+- Underwater earthquakes can cause the seabed to rise vertically. This displaces the water above, protruding powerful waves at the surface which spread out at high velocity from the epicentre. Underwater landslides caused by earthquakes can also displace water and create tsunami waves.
+
+- The tsunami generated by the earthquake off the coast of Aceh province in Sumatra in December 2004 is estimated to have delivered around 1000 tonnes of water per minute to the shoreline.
+
+## Management of Volcanic Activity
+
+## Defining an Event
+
+A natural event is an event which occurs as a result of Earth processes and not human processes, such as an earthquake or a volcano.
+
+A tectonic hazard is a hazard caused by the result of plates moving that poses a threat to human life and infrastructure.
+
+A hazard becomes a disaster when it starts to interact with communities and people, i.e. when people die or are injured.
+
+## Disaster Risk
+
+## Disaster Risk = Nature of the Hazard x Vulnerability ÷ Capacity to Cope
+
+Resilience is an indication of the rate of recovery from a hazardous event that has put an individual or
+
+community under stress. It is about how well an individual and society can function at an acceptable level when a destabilising force has affected them.
+
+Vulnerability is how susceptible a community is to the potential effects of the hazard.
+
+Threshold is the magnitude of a hazard, above which a disaster occurs.
+
+The capacity to cope is the degree to which a society or environment can absorb the impacts of a hazardous event and so can recover from the event.
+
+Exposure is the extent to which an area or a population may experience the hazardous event.
+
+## Mitigation
+
+## Mitigate the Event
+
+- Using methods to prevent or change the hazards, e.g. lava diversion channels, spraying lava with water to cool it so it solidifies, and slowing lava flows by dropping concrete blocks in it.
+
+- Nothing can be done for earthquakes.
+
+## Mitigate the Loss
+
+Methods to reduce the possibility of deaths, e.g. search and rescue; disaster response teams and equipment, e.g. heavy lifting equipment, helicopters; clearing ash from buildings; distribute emergency aid, e.g. bottled water, medical supplies, tents, food; the public follows previous advice, e.g. move to an open area, stop driving, put on dust masks, move to high ground where risk of tsunami or lahar, and do not cross bridges; rebuild public buildings; insurance claims; and assistance to individuals and businesses to rebuild homes and places of work.
+
+## Mitigate the Vulnerability
+
+- Methods put in place to prepare and reduce the impacts of hazards, e.g. prediction or monitoring, e.g. gas tilt meters, seismometers, GPS; education, e.g. advice leaflets, kits, evacuation plans, and warning signs; community plans, e.g. tsunami shelters, emergency supplies or shelters; hazard-resistant buildings; hazard mapping, e.g. predicted lava or lahar routes; land use mapping - avoid building in hazardous locations; and insurance against future events.
+
+## Heimaey
+
+Volcano Heimaey is located on Westerman Island which lies to the south of Iceland.
+
+- It erupted in 1973, and all residents were evacuated as lava flow threatened to cut off the town and block the harbour.
+
+- 32 pumps were used to spray water onto the lava flow to stop its movement across the town; it was sprayed for over 6 months.
+
+- By 1975, 85% of the population returned.
+
+## Park Model
+
+The model sketches the phases following the tectonic hazard event. It has three phases:
+
+- The relief phase is the immediate response and focus are on saving lives and property. Teams, such as MSF from outside the immediate area help with search, rescue, and care operations. Urgent medical supplies, rescue equipment, clothing, and food may be brought in.
+
+- The rehabilitation phase is more complex than relief. This may last for several months, and efforts are made to restore physical and community structures, at least temporarily.
+
+- The reconstruction, mitigation, and preparedness phase is where permanent changes are introduced to restore the quality of life and economic stability to the pre-disaster level or better. This can also include mitigation and preparedness - reducing vulnerability.
+

@@ -1,0 +1,321 @@
+---
+title: "Tectonic Hazards"
+---
+
+# Tectonic Hazards
+
+#### Earthquakes and the Distribution of Volcanoes
+
+**Structure of the Earth**
+
+The Earth's internal structure is divided into layers. At the centre is the core, which is mainly made of iron and nickel, is extremely hot, and under a lot of pressure. The inner core is solid; the outer core is liquid. The mantle surrounds the core, is beneath the Earth's crust, and is made of solid material that can flow very slowly. The upper portion of the mantle is a weak layer called the asthenosphere, which can deform like plastic. The outermost layer of the Earth is the solid crust, and there are two main types of crust: oceanic and continental.
+
+Oceanic crust is:
+
+- Thinner and more dense (5 to 10 km).
+- Formed of basaltic rock.
+- Sinks when it meets continental plates.
+- Usually less than 200 million years old.
+
+Continental crust is:
+
+- Thicker (20 to 200 km).
+- Composed mainly of granite rock.
+- Up to 3.8 billion years old.
+
+The crust and upper mantle together form a rigid shell at the surface of the Earth called the lithosphere. The lithosphere is broken into several major fragments, called tectonic plates, which move very slowly over the upper mantle. The movement of plates can be tracked from space using GPS.
+
+Where two plates meet, it is known as a plate margin. There are three types of plate margin, which describe the different ways that the plates are moving: constructive, destructive, and conservative plate margins. The interaction between the different tectonic plates and the mantle beneath leads to the triggering of earthquakes and volcanic activity.
+
+#### Movement of Tectonic Plates
+
+What exactly makes tectonic plates move is still being explored by scientists.
+
+**Convection**
+
+One theory is called convection. The core's temperature is around 6,000°C. This causes magma (molten rock) to rise in the mantle. As it rises further from the core, it cools and sinks back towards the core. The convection currents flowing in the mantle carry the plates with them. Only limited evidence of convection currents has so far been found.
+
+**Ridge Push and Slab Pull**
+
+A more recent explanation is called ridge push and slab pull. At constructive margins, ocean ridges form high above the ocean floor. Beneath ocean ridges, the mantle melts; the molten magma rises as the plates move apart, and cools down to form new plate material. As the lithosphere cools, it becomes denser and starts to slide down, away from the ridge, which causes plates to move away from each other. This is called ridge push. Additionally, at destructive margins, the denser plate sinks back into the mantle under the influence of gravity, which pulls the rest of the plate along behind it. This is called slab pull.
+
+![Screenshot 2026-07-10 at 17.07.51.png](tectonic-hazards.assets/Screenshot%202026-07-10%20at%2017.07.51.png)
+
+#### Location of Earthquakes and Volcanoes
+
+Earthquakes and volcanoes are not randomly distributed over the Earth's surface. The pattern matches where plate margins are located. Earthquakes are found at all three types of plate margins, whereas volcanoes are found at two, constructive and destructive.
+
+Earthquakes and volcanoes are found both on land and in the sea.
+
+For example, there is a chain of volcanoes and earthquakes which runs along the west coast of North and South America. The large band of volcanoes and earthquakes which circles the Pacific Ocean is known as the Ring of Fire.
+
+![Screenshot 2026-07-10 at 17.09.48.png](tectonic-hazards.assets/Screenshot%202026-07-10%20at%2017.09.48.png)
+
+Not every earthquake and volcano lies along a plate margin. Some also occur in the middle of plates. These are known as 'hot spots', where the Earth's crust is thought to be particularly thin. For example, Hawaii has formed due to volcanic eruptions at a hot spot that is located far from the edge of the Pacific Plate.
+
+![Screenshot 2026-07-10 at 17.10.59.png](tectonic-hazards.assets/Screenshot%202026-07-10%20at%2017.10.59.png)
+
+#### Constructive Plate Margins
+
+**Plate Movement**
+
+Constructive plate margins occur when tectonic plates move apart from each other. Most tectonic plates move a few centimetres a year. This may not sound much, but over time this has meant that whole continents have moved position. The Eurasian Plate and North American Plate form a constructive plate margin: they are moving away from each other at a rate of six centimetres per year.
+
+**Earthquakes and Volcanoes**
+
+1. At constructive margins, the upper part of the mantle melts, and the hot molten magma rises. The East Pacific Rise, on the other hand, is a faster moving constructive plate margin. It separates the Pacific Plate from the North American Plate and Nazca Plate at a rate of about ten centimetres per year.
+2. As the tectonic plates are moved away from each other, this releases pressure and therefore molten magma rises between. It cools down to form solid rock. As the rock cools, it becomes denser and sinks, causing the tectonic plates to move further.
+3. Much of the magma never reaches the surface, but it is buoyant enough to push up the crust at constructive margins to form ridge and rift features. In a few places, the magma erupts onto the surface, producing a basic lava that is runny and spreads out before solidifying. Over many eruptions, a volcano that typically is low, has a wide base, and gentle slopes, known as a shield volcano, is formed.
+
+![Screenshot 2026-07-10 at 19.34.05.png](tectonic-hazards.assets/Screenshot%202026-07-10%20at%2019.34.05.png)
+
+The Mid-Atlantic Ridge is located along a constructive plate margin. The North American plate is moving away from the Eurasian plate. The magma has risen and caused uplifting of the Earth's crust, forming the ridge as a range of underwater mountains.
+
+Iceland is the world's largest volcanic island situated on the Mid-Atlantic Ridge. Magma has risen to form underwater volcanoes, which have grown above sea level to form this volcanic island. The Westman Islands are 15 islands all created by volcanic activity originating on the seabed.
+
+Rift valleys are steep-sided valleys that form at constructive plate margins. The strain of the tectonic plates moving away from each other is splitting Iceland in two, causing cracks or faults to form on either side. As the sides of the rift move and stretch apart, sections drop down to form rift valleys.
+
+Iceland's Thingvellir National Park has a visitor centre with a path leading to the Almannagjá fault, where a stretch of the plate margin can be viewed. Hundreds of small earthquakes occur in Iceland on a weekly basis.
+
+#### Destructive Plate Margins
+
+**Plate Movement**
+
+Destructive plate margins occur when tectonic plates move towards each other and collide. The effect this has depends on the type of plate.
+
+- If two continental plates collide, they are both buoyant and so cannot sink into the mantle. As a result, compression forces the plates to collide and form mountains.
+- If an oceanic and a continental plate collide, the denser oceanic plate is subducted and sinks under the continental plate, into the Earth's mantle, where it is recycled, causing earthquakes, fold mountains, and volcanoes.
+
+**Earthquakes and Volcanoes**
+
+The pressure and strain of an oceanic and continental plate moving towards each other can cause the Earth's crust to crumple and form fold mountains. As the plates converge, pressure builds up. The rocks eventually fracture, causing an earthquake, which can be very destructive.
+
+The denser oceanic plate subducts down into the mantle under the influence of gravity. The plate is denser than the surrounding mantle so pulls the rest of the plate along behind it, driving further movement of the tectonic plate. At the surface, this creates a deep ocean trench.
+
+As the oceanic plate sinks deeper into the mantle, it causes part of the mantle to melt. Hot magma rises up through the overlying mantle and lithosphere, and some can eventually erupt at the surface, producing a linear belt of volcanoes. The magma becomes increasingly viscous (sticky) as it rises, producing composite volcanoes which are steep-sided, erupt a variety of materials such as sticky acidic lava and ash, and have violent eruptions.
+
+**Volcanoes in Japan**
+
+Japan is prone to earthquakes and volcanic eruptions. It has 118 active volcanoes currently erupting or showing signs of eruption (10% of the global total), more than anywhere else in the world. Japan's band of volcanoes form part of the Ring of Fire surrounding the Pacific Ocean. There are so many because Japan lies on the margin of four plates: the Eurasian, North America, Pacific, and Philippine. The Pacific plate subducts beneath the North America plate and the Philippine plate, which then subducts beneath the Eurasian plate. Many parts of Japan have experienced earthquakes due to the pressure built up in the plates as they move at this destructive plate margin.
+
+Also formed at the destructive plate margin of the Pacific and Philippine plates is an ocean trench, known as the Mariana Trench. It is 10,994 metres deep - deeper than the tallest mountain, Mount Everest (8,848 metres). The Mariana Trench is the deepest known part of the Earth's oceans.
+
+![Screenshot 2026-07-10 at 22.44.36.png](tectonic-hazards.assets/Screenshot%202026-07-10%20at%2022.44.36.png)
+
+#### Conservative Plate Margins
+
+**Plate Movement**
+
+A conservative plate margin occurs when tectonic plates move parallel to each other. The two plates can move side by side, either in the same direction but at different speeds, or simply in the opposite direction to one another.
+
+**Earthquakes**
+
+One theory is that pressure might build up at the margin of the tectonic plates as they are pulled along behind a plate being subducted elsewhere. As the plates move past each other, friction causes them to become stuck. Pressure builds up and up until eventually the rock fractures and pressure is released, sending out huge amounts of energy, causing an earthquake. However, volcanoes are not formed at conservative plate margins. Magma cannot rise to fill a gap as there is no gap created between the tectonic plates, and therefore there is no new land formed. Neither is there any land destroyed, because there is no tectonic plate subducted into the mantle.
+
+The San Andreas Fault stretches 800 kilometres through the state of California in the USA. It is found along the margin between the North American plate and the Pacific plate. These tectonic plates are sliding past each other in roughly the same northwest direction, but at different speeds. The North American plate moves at approximately six centimetres per year, whereas the Pacific plate moves at approximately ten centimetres per year. 15 to 20 million years ago, Los Angeles would have been south of where San Diego is now. If the plates continue to move at the same speed, in 20 million years' time, Hollywood in Los Angeles will be adjacent to the Golden Gate Bridge in San Francisco.
+
+California experiences thousands of small earthquakes every year. One of the biggest earthquakes to hit California was in San Francisco in 1906. Scientists have estimated that the 1906 San Francisco earthquake measured a magnitude of 8.3 of the Richter scale (the largest earthquake ever recorded was in Chile, in 1960, which measured 9.5). Approximately 700 people died and the damage caused was estimated to cost of $500 million.
+
+![Screenshot 2026-07-11 at 11.30.57.png](tectonic-hazards.assets/Screenshot%202026-07-11%20at%2011.30.57.png)
+
+The US Geological Survey have run computer models to predict the next major earthquake on the San Andreas Fault. They report that there is most likely to be an earthquake similar to the 1906 San Francisco earthquake at intervals of about 200 years. There is only a small change (about 2%) that an earthquake like this would happen within the next 30 years.
+
+#### Earthquake in Amatrice, Italy (2016)
+
+On 24 August 2016, an earthquake measuring a magnitude of 6.2 on the Richter scale struck central Italy. The earthquake's epicentre was halfway between the towns of Amatrice and Norcia, at a shallow depth of 5.1 km.
+
+Amatrice is a town in the Apennine Mountains in central Italy, approximately 30 miles north of L'Aquila, which also experienced a major earthquake in 2009. The Amatrice earthquake was felt as far as 100 miles away, in Rome. Amatrice experienced a range of impacts which affected the wealth of the area and of the community (economic impacts), the live of members of the community (social impacts), and the landscape (environmental impacts).
+
+**Primary Effects**
+
+As a direct result of the earthquake, 299 people were killed, 400 were injured, and 4454 were made homeless. It struck at 03:36, so most people were asleep in buildings which collapsed, with no time to evacuate.
+
+- Towns and villages in the regions of Umbria, Lazio, and Marche suffered the most damage.
+- Around 293 historic buildings were damaged or destroyed, including the 14th century Basilica of St. Benedict in Norcia, and the Church of Sant'Agostino and the Basilica of San Francesco in Amatrice.
+- Over half the buildings were destroyed in Amatrice, 80% of the historic old town, despite their reinforcements.
+- Amatrice's Romolo Capranica school completely collapsed (considered a substandard construction).
+- Even though the government had allocated €1 billion for building improvements to be made following the 2009 L'Aquila earthquake, many properties did not meet seismic building standards (across Italy, this is true of around 70% of buildings).
+- The earthquake struck during the summer holiday season, so the population was much higher than normal. The death toll included tourists celebrating an annual food festival.
+- Overall, the EU estimated the total damage at €21.9 billion.
+
+**Secondary Effects**
+
+Some effects of the earthquake occurred later and indirectly as a result of the initial earthquake itself. These are some of the secondary effects:
+
+- The centre of Amatrice town was cordoned off due to the unsafe buildings. Parts of the centre were made 'red zones', reducing business, tourism, and income.
+- Farmers struggled to earn a living as 90% of sheep, goats, and cattle barns (and their milking systems) were destroyed.
+- Landslides blocked roads and reduced access to the area.
+- Residents suffered psychological damage, especially as they know they live in the most seismically active area in Europe.
+- The press reported individuals were arrested for looting properties in Amatrice.
+
+**Immediate Responses**
+
+There were a range of immediate responses. For those made homeless, 10,000 were accommodated in 58 tent camps. Converted sports halls and hotels on the Adriatic coast provided shelter for 4,000. Additionally:
+
+- Rescue workers, including the Italian Red Cross, 5,000 soldiers, and Alpine guides, arrived with an hour, searching for survivors and providing food and tents. Twelve helicopters and 70 dog teams were involved in the rescue effort.
+- Patients at Amatrice hospital were transferred to a nearby hospital in Rieti as Amatrice hospital was severely damaged. A temporary hospital was set up. The national blood donation service appealed for new donors to ensure demand was met.
+- Facebook set up their safety check feature for people in the area to let friends and family know they were safe. The Italian Red Cross requested locals remove Wi-Fi passwords so rescue teams could communicate more easily.
+- Italian Prime Minister Matteo Renzi announced €50 million for the emergency response, for reconstruction work to begin immediately, and taxes for residents to be cancelled.
+- British chef Jamie Oliver pledged donations for every plate of Amatrice's famous Amatriciana pasta served in his restaurants. All proceeds from visits to museums and archaeologist sites on 28 August throughout Italy went to a fund to help rebuild the historic sites damaged in the earthquake.
+
+However, rescue efforts were hampered due to blocked roads, a damaged bridge, the mountainous terrain, and over 2,000 aftershocks which caused even more damage.
+
+**Long-Term Responses**
+
+There were several long-term responses:
+
+- Students attended classes in neighbouring schools while 12 classrooms in prefabricated buildings were constructed in Amatrice so children could return to school there.
+- A €42 million government initiative called 'Italian Homes' sought to rebuild villages with buildings of the same character, but now earthquake-proof. Tax incentives allow 65% of total renovation costs to be used as tax breaks to help reduce the costs of rebuilding. However, this was not enough to ensure a significant increase in buildings that are safe. Prime Minister Matteo Renzi stated it was 'absurd' to think Italy could build completely earthquake-proof buildings. The Italian press criticised the government over building regulations, especially as some recently renovated buildings had also collapsed.
+- Six months after the earthquake, the Italian government promised to move people from temporary camps into lightweight wooden houses.
+- A year later, 2.4 million tons of rubble and debris remained in affected areas.
+
+#### Earthquake in Gorkha, Nepal (2015)
+
+On Saturday 25 April 2015, at 11:56, a 7.8 magnitude earthquake struck the Gorkha district in Nepal. The earthquake's epicentre was in Barpak, 80 kilometres northwest of the capital, Kathmandu.
+
+**Primary Effects**
+
+The immediate primary effects included:
+
+- A total of 8,841 dead, over 16,800 injured, and 1 million made homeless.
+- Historic buildings and temples in Kathmandu, including the iconic Dharahara Tower, a UNESCO World Heritage Site, in which 200 people were estimated to be trapped, were destroyed; there were no compulsory building standards in Nepal, so many modern buildings also collapsed.
+- The destruction of 26 hospitals and 50% of schools (Save the Children estimated 29,000 more people would have been killed if the earthquake had struck during school hours, rather than on a Saturday).
+- A reduced supply of water, food, and electricity.
+- 352 aftershocks, including a second earthquake on 12 May 2015, measuring 7.3 magnitude.
+
+**Secondary Effects**
+
+The earthquake triggered an avalanche on Mount Everest. It swept through Everest Base Camp, which is used by international climbing expeditions. Out of the 19 who died, several were tourists and the rest were members of an ethnic group in Nepal called Sherpas. Sherpas work as porters, guides, and cooks. They are aware of the dangers of Mount Everest, but tourism can provide them with an income to help lift them out of poverty.
+
+In 2014, the World Travel and Tourism Council reported that tourism was 8.9% of Nepal's GDP and provided 1.1 million jobs. It was expected to increase by 5.8% in 2015, but until Nepal has recovered from the earthquake, tourism, employment, and income will shrink.
+
+The earthquake happened just before the monsoon season, when rice is planted. Rice is Nepal's staple diet, and two-thirds of the population depend on farming. Rice seed stored in homes was ruined in the rubble, causing food shortages and income loss.
+
+**Immediate Responses**
+
+Nepal requested international help. The UK's Disasters Emergency Committee (DEC) raised $126 million by September 2015 to provide emergency aid and start rebuilding the worst-hit areas.
+
+Temporary shelters were set up. The Red Cross provided tents for 225,000 people. The United Nations (UN) health agency and the World Health Organisation (WHO) distributed medical supplies to the worst-affected districts. This was important as the monsoon season had arrived early, increasing the risk of waterborne diseases.
+
+Nepal's mountainous terrain and inadequate roads made it difficult for aid to reach remote villages. 315,000 people were cut off by road and 75,000 were additionally unreachable by air. Sherpas were used to hike relief supplies to remote areas. Facebook launched a safety feature so people could indicate they were 'safe'. Several companies did not charge for telephone calls.
+
+**Long-Term Responses**
+
+Nepal's government (along with the UN, EU, World Bank, Japan International Cooperation Agency, and Asian Development Bank) carried out a Post-Disaster Needs Assessment. It reported that 23 areas required rebuilding, such as housing, schools, roads, monuments, and agriculture. Eight months after the earthquake, the Office for the Coordinate of Humanitarian Affairs (OCHA) reported that $274 million of aid had been committed to the recovery efforts.
+
+The Durbar Square heritage sites were reopened in June 2015 in time to encourage tourists back for the tourism season. Mount Everest was reopened for tourists by August 2015 after some stretches of trail were rerouted. By February 2016, the Tourism Ministry extended the climbing permits that had been purchased in 2015 to be valid until 2017, so that climbers would return and attempt Everest again.
+
+A recovery phase started six months later by the Food and Agriculture Organisation of the United Nations (FAO). To expand crop production and growing seasons, individuals were trained how to maintain and repair irrigation channels damaged by landslides in the earthquake.
+
+However, by November 2018, a community perception report (funded by UK Aid) stated that 34% of people affected by the earthquake were still living in temporary shelters or in homes that were unrepaired.
+
+#### Comparing the Italy and Nepal Earthquakes
+
+Earthquakes occur whether the country is a high-income country (HIC), newly emerging economy (NEE), or a low-income country (LIC). Tectonic events do not discriminate by wealth. However, the effects of an earthquake differ due to the ability to predict, protect against, and prepare for the hazard. Equally, a country's ability to manage the effects and devastation can be affected by its level of wealth and resources.
+
+| **Attribute**         | **Italy**                                                                                                      | **Nepal**                                                                                  |
+| --------------------- | -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| **Income Level**      | High income                                                                                                    | Low income                                                                                 |
+| **GDP**               | $1.832 trillion                                                                                                | $21.41 billion                                                                             |
+| **GNI Per Capita**    | $32,910                                                                                                        | $780                                                                                       |
+| **Magnitude**         | 6.2                                                                                                            | 7.8                                                                                        |
+| **Time of Day**       | 3:36                                                                                                           | 11:56                                                                                      |
+| **Deaths**            | 299                                                                                                            | 8,841                                                                                      |
+| **Homeless**          | 4,454                                                                                                          | 1 million                                                                                  |
+| **Hospitals Damaged** | Amatrice Hospital                                                                                              | 26 hospitals                                                                               |
+| **Sites Damaged**     | Basilica of St. Benedict, Norcia. The Basilica of San Francesco, Amatrice. Amatrice's Romolo Capranica school. | World Heritage Sites, for example, Dharahara Tower, the Patan, and Bhaktapur Durbar Square |
+| **Cost of Damage**    | $19.7 billion                                                                                                  | $5.15 billion                                                                              |
+| **Amount of Aid**     | $1.3 billion from EU                                                                                           | $274 million from EU                                                                       |
+
+Earthquakes never occur in exactly the same circumstances. Some factors that are responsible for the different effects and responses in different countries. Many are influenced by the wealth of the country concerned.
+
+![Screenshot 2026-07-11 at 15.16.40.png](tectonic-hazards.assets/Screenshot%202026-07-11%20at%2015.16.40.png)
+
+#### Risk
+
+Despite all the dangers, millions of people still live in hazard-prone areas. As the world's population rises, more people will live in volcanic and earthquake-prone areas. Large cities, with over 1 million inhabitants, can be found in the same locations (and within close proximity) to earthquakes. Approximately 8% of the 7.7 billion people who live in the world live near volcanoes, and 50% of the 330 million people in the USA are living at risk of earthquakes.
+
+#### Reasons for Living in Hazardous Areas
+
+**Geothermal Energy**
+
+In volcanically active areas, geothermal energy is a major source of electrical power: steam is heated by hot magma in permeable rock, then boreholes are drilled into the rock to harness the super-heated steam to turn turbines at power stations. It is renewable energy - it will not run out, and it will reduce greenhouse gases and the likely effects of climate change.
+
+Hellisheidarvirkjun (or Hellisheidi) power plant is the largest geothermal power station in Iceland and the second largest in the world. It provides electricity and hot water for the capital, Reykjavik. Geothermal energy produces approximately 30% of Iceland's total electricity.
+
+**Farming**
+
+Lava and ash erupting from volcanoes kill livestock and destroy crops and vegetation. After thousands of years, weathering of this lava releases minerals and leaves behind extremely fertile soil, rich in nutrients. Land can be farmed productively in these areas to provide a source of food and income. Volcanic soils are found on less than 1% of the Earth's surface, but support 10% of the world's population.
+
+**Mining**
+
+Settlements develop where valuable minerals are found, as jobs are created in the mining industry. It is not just dormant and extinct volcanoes that are mined, but also active volcanoes.
+
+Kawah Ijen is an active volcano in East Java, Indonesia. Its crater is one of the biggest sulphuric lakes in the world. Sulphur is sold, for example, to bleach sugar, make matches, medicines, and fertiliser. However, mining in active volcanoes is dangerous:
+
+- Miners can afford little protective clothing.
+- Hydrogen sulphide and sulphur dioxide gases burn their eyes and throats and cause respiratory diseases.
+- In the last 40 years, 74 miners have died from the fumes.
+- Loads of sulphur weighing 100 kilograms are carried up and down the rocky and slippery mountain paths.
+
+Nevertheless, miners can earn an average of $6 per day (more than on a coffee plantation), so miners continue to live and work in dangerous areas.
+
+**Tourism**
+
+Tourists visit volcanoes for the spectacular and unique views, relaxing hot springs, adventure, and, for thrill seekers, the sense of danger. More than 100 million people visit volcanic sites every year. The revenue they generated benefits the locals and the countries they are in.
+
+**Family, Friends, and Feelings**
+
+People do not wish to leave because their friends and family are there. It is cheaper and easier to stay, especially when the risks may not be perceived as dangerous enough or residents are in denial that a disaster may occur.
+
+#### Risk Management of Earthquakes
+
+Prediction, monitoring, protection, and planning all aim to reduce the damage that earthquakes and volcanic eruptions cause to people and property.
+
+**Monitoring and Prediction**
+
+It is possible to predict the general locations where earthquakes are most likely to happen, as they occur along plate margins. However, it is extremely difficult to predict their time, date, and exact locations. The following show some ways that technology is used to try to monitor and predict tectonic hazards:
+
+- Seismologists use radon detection devices to measure radon gas in the soil and groundwater, which escapes from cracks in the Earth's surface.
+- Sensitive seismometers are used to measure tremors or foreshocks before the main earthquakes.
+- Earthquake locations and their times are mapped to spot patterns and predict when the next earthquake will occur.
+- Smartphones have GPS (Global Positioning System) receivers and accelerators built in. They can detect movements in the ground, which are analysed to potentially warn others further away.
+- Animals are believed to act strangely when an earthquake is impending.
+
+**Protection**
+
+Buildings made of brick or buildings with no reinforcement collapse easily during an earthquake. Designing buildings and strengthening roads and bridges to withstand earthquakes provides protection. This is also called mitigation.
+
+Unfortunately, earthquake-resistant buildings and infrastructure are extremely expensive, so it is usually not possible to adapt existing buildings. The aim of earthquake-resistant buildings is to ensure that people are not injured or killed - so although this might be achieved, the building may still need to be repaired or even rebuilt after an earthquake.
+
+![Screenshot 2026-07-11 at 15.30.45.png](tectonic-hazards.assets/Screenshot%202026-07-11%20at%2015.30.45.png)
+
+**Planning**
+
+Planning and preparing what to do during and after an earthquake helps the authorities, emergency services, and individuals to act quickly and calmly, so there is less chaos and fewer injuries and deaths:
+
+- Furniture and objects can be fastened down so they are prevented from toppling over.
+- Residents can learn how to turn off the main gas, electricity, and water supplies to their properties.
+- Preparing emergency aid supplies, how they would be distributed and where evacuation centres will be saves lives, as food, water, medicine, and shelter are accessed faster.
+- On 1 September each year, the Japanese practise earthquake drills on a national training day. This marks the anniversary of the Tokyo earthquake in 1923, which killed 156,000 people.
+- The American Red Cross provides an earthquake safety checklist to help people plan and prepare for earthquakes in their homes, at work, and in schools.
+
+#### Risk Management of Volcanoes
+
+**Monitoring and Prediction**
+
+It is easier to predict volcanic eruptions than earthquakes. Volcanoes usually give advance warning signals that they are going to erupt. However, the exact time and day of the eruption is still difficult to predict.
+
+- Satellites (GPS) and tiltmeters monitor ground deformation (changes in the volcano's surface).
+- Seismometers measure small earthquakes and tremors.
+- Thermal heat sensors detect changes in the temperature of the volcano's surface.
+- Gas-trapping bottles and satellites measure radon and sulphur gases released.
+- Scientists measure the temperature of water in streams and rivers to see if it has increased.
+
+**Planning**
+
+An evacuation plan is one of the most effective methods of protection against an eruption. Authorities and emergency services need to prepare emergency shelter, food supplies, and form evacuation strategies. Exclusion zones can be designated so that no one is allowed to enter where people are considered vulnerable and in danger. Additionally, residents can be educated about preventing unnecessary injury and loss of life. They can practise advice to cover their eyes, nose, and mouth to prevent being irritated by gas fumes. If residents are not evacuated, they are taught to seek shelter or go indoors to avoid the dangers of falling ash and rock.
+
+**Protection**
+
+Protecting against a volcanic eruption is extremely difficult. Buildings cannot be designed to withstand the lava flows, lahars or weight of debris, and ash falling on roofs, especially if this mixes with water. Therefore, people need to evacuate their homes to a safe location under the instruction of the authorities.

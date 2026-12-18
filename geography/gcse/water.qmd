@@ -1,0 +1,289 @@
+---
+title: "Water"
+---
+
+# Water
+
+#### Global Patterns of Water Surplus and Deficit
+
+Only 2.5% of all the water on Earth is freshwater; the rest is saltwater in seas and oceans. It has been calculated that 69% of the world's freshwater is unusable because it is locked up in ice sheets and glaciers. This means freshwater is a scarce resource - yet it is essential to all life.
+
+Freshwater is needed for a range of different things including:
+
+- Domestic use.
+- Agricultural use.
+- Industrial use.
+- Energy use.
+- Leisure use.
+
+![Screenshot 2026-07-24 at 11.21.17.png](water.assets/Screenshot%202026-07-24%20at%2011.21.17.png)
+
+**Areas of Water Surplus and Deficit**
+
+![Screenshot 2026-07-24 at 11.21.54.png](water.assets/Screenshot%202026-07-24%20at%2011.21.54.png)
+
+The map shows the areas of water surplus - areas where the water supply exceeds the water demand - and areas of water deficit - areas where water demand exceeds water supply. Areas with a water surplus, such as North America, Europe, and Asia, have a plentiful supply of water due to either high rainfall or low population densities. Areas with a water deficit, such as North Africa, the Middle East, or Australia, do not have sufficient water which may be due to either low rainfall or high population densities. Occasionally, areas with low rainfall and low demand may have a water surplus.
+
+**Water Security and Insecurity**
+
+Water security relates to both the quality and quantity of water. Water security is when there is a reliable (quantity) supply of clean (quality) water for the social and economic wellbeing of the people in the area. Increased demand for water in these areas will not cause any problems to the current water sources. Water insecurity is when there is not enough (quantity) clean (quality) water for social and economic wellbeing. Governments will need to find new sources of water to meet the current demand any any increase in demand in the future.
+
+**Water Stress**
+
+Water stress occurs when the demand for water exceeds the available amount during a certain period of when poor quality restricts its use. It usually occurs when supply drops below 1700 cubic metres per person per year, and currently affects over a quarter of the world's population.
+
+Large areas of North Africa and southern Asia suffer water stress, where the demand for water can easily exceed the supply during certain times. Generally, these areas use over 80% of the useable water every year which means it does not need much to tip the situation towards water insecurity. A prolonged drought or sudden rise in the demand for water could easily do this.
+
+Water stress does not only occur in LICs or NEEs. Water stress can also occur in HICs, such as the UK, where the areas of water surplus and demand are mismatched within the country. Water stress can lead to a threat of water insecurity and may hinder quality of life and economic development.
+
+Climate change is expected to increase the number of people living in areas of water stress to over 52% of the world's population by 2050.
+
+#### Water Consumption
+
+**Population Growth**
+
+Although the rate of population growth has been declining for some 50 years, the world's population continues to grow. It is now approaching the 7.7 billion mark. It is hardly surprising that, for example, the consumption of water for domestic use is rising.
+
+![Screenshot 2026-07-24 at 11.30.28.png](water.assets/Screenshot%202026-07-24%20at%2011.30.28.png)
+
+**Economic Development**
+
+Economic development is happening in nearly all parts of the world. Three particular aspects of it drive the demand for water:
+
+- As population grows the demand for food grows, leading to increased commercial agriculture which uses large amounts of water for irrigation.
+- Increased manufacturing industries also use large amounts of water. These industries include food processing as well as the production of consumer goods.
+- Economic development usually leads to rises in living standards. More money is spent on housing with facilities such as showers and flushing toilets. The availability of washing machines and dishwashers increases the domestic demand for water.
+
+The last two factors behind the rise in water consumption also explain why water consumption levels vary so much from one part of the world to another. Generally, the greater the economic development and the higher the standard of living, the greater the per capita water consumption. Water consumption is therefore lowest in the LICs and highest in the HICs. It is interesting to see that NEEs like Brazil, India, and China are in the middle of the water consumption rankings.
+
+#### Water Availability
+
+In most parts of the world, the water needed to meet the increasing demand comes from three main sources:
+
+- **Rivers and Lakes**: The water can be used where it is, or transferred to other places by pipes or canals.
+- **Aquifers**: Natural underground stores where water collects in porous rocks and is extracted by drilling wells or boreholes down into the aquifer. Water is then brought to the surface by buckets, pumps, or under its own pressure. This is known as groundwater.
+- **Reservoirs**: These are artificial lakes usually created by building a dam across a valley and allowing it to flood. River water and direct rainfall are collected, stored behind the dam and, after treatment, distributed to consumers.
+
+**Climate**
+
+Globally, this is the single most important factor affecting the availability of water. The areas with most available water are those with tropical or temperate humid climates. Most mountainous areas also receive large amounts of precipitation. A climate that is hot and dry will increase the amount of water that is consumed, for example in irrigating crops and having frequent showers to keep cool. The high consumption of water in the USA is boosted by its climate.
+
+**Geology**
+
+This is important in terms of creating aquifers or groundwater stores. Particularly useful are basin-like areas (known as synclines) where a thick layer of porous rock is sandwiches between layers of non-porous rocks. These basins can vary enormously in size.
+
+![Screenshot 2026-07-24 at 11.33.34.png](water.assets/Screenshot%202026-07-24%20at%2011.33.34.png)
+
+**Pollution**
+
+Most water pollution is caused by people, making the water unfit for human use. Causes include agricultural chemicals, domestic sewage, and industrial waste. This is a particular problem in LICs and NEEs where legislation and monitoring of water pollution is limited.
+
+**Over-Abstraction**
+
+Over-abstraction occurs when pumping from rivers, lakes, and aquifers takes place at a rate faster than it is being replenished by rainfall. This leads to sinking water tables, empty wells, and higher pumping costs. In coastal areas, over-abstraction can lead to the intrusion of saltwater from the sea which pollutes the groundwater. Sinking water tables can also make rivers less reliable, since many rivers flows are maintained in the dry season by springs that dry up when water table fall.
+
+**Limited Infrastructure**
+
+The pipes and pumps needed to carry water to the area it is needed are expensive to build and maintain. In many LICs, this makes it hard for people to have a reliable source of water. In many countries, the areas of greatest water supply are not where the areas of demand are, and the lack of infrastructure to transport water can lead to water deficit.
+
+**Poverty**
+
+Poverty often prevents people from having access to safe water. The water available to poor people comes mainly from wells, rivers, and standpipes. Pollution is a big risk and the availability of water will vary with the seasons.
+
+#### Impacts of Water Insecurity
+
+Water insecurity occurs in a country when the demand for water exceeds the supply of clean, safe water.
+
+**Water Pollution and Waterborne Diseases**
+
+Many rivers multitask. While they supply water for the three main uses, they also help carry away waste water from homes and industries.
+
+The use of hazardous chemicals in manufacturing and agriculture causes severe water pollution, making huge amounts of water unfit for human consumption.
+
+Health risks will be increased where there is human contact through washing in and drinking from the polluted waters of lakes and rivers. Infectious diseases, such as cholera, dysentery, malaria, polio, and typhoid, thrive and are readily spread in polluted water. Bilharzia and trachoma are caused by water parasites.
+
+The Ganges River in India is one of the most polluted in the world. It contains raw sewage, manufacturing waste, household rubbish, the ashes of cremated bodies, and animal remains.
+
+**Impact on Food Production**
+
+Commercial agriculture in many parts of the world is now heavily reliant on irrigation. It is needed to increase crop yields and to top up the supply of water during dry seasons. An unreliable supply of water can reduce food productivity and supply. Livestock quality may also decline if there is not sufficient water for them to drink or for the growth of fodder crops.
+
+**Impact on Industrial Output**
+
+Water scarcity has a number of different economic impacts. It will certainly mean that the cost of water goes up. Any price rise is bound to affect the profitability of almost all economic activities. If higher prices are charged for products, this is likely to reduce sales, which in turn will lead to reduced output. Particularly badly affected would be the 'thirsty' manufacturing industries, such as iron and steel, chemicals, and textiles.
+
+Water is important in providing much of the energy used by industry. This is obviously the case for hydroelectric power generation, but coal, gas, and nuclear power stations also require large quantities of cooling water.
+
+**Conflict Over Water**
+
+A world increasingly short of water is fast making water into a valuable commodity. As with oil and other scarce commodities, international competition could so easily lead to international tensions, and possibly even water conflict.
+
+Today, tensions over water are inevitable where large river basins and inland waters are shared between two or more countries. For example, India and Bangladesh share the Ganges, but the advantage is with India because it lies upstream from Bangladesh. The Uruguay River acts as part of the border between Argentina and Uruguay. The Aral Sea is now divided between Kazakhstan and Uzbekistan. Part of the boundary between Canada and the USA runs through the Great Lakes. Activities such as building a dam, therefore, can impact on a much wider international area. Tensions exist in all these case, but they only simmer.
+
+We need to look elsewhere in the world for the likely flash points of the first 'water wars'. For example, the River Jordan provides the boundary between Israel and Jordan. Upstream, the river runs through Syria and Lebanon. All four countries suffer from water insecurity and are competing for the River Jordan's water.
+
+![Screenshot 2026-07-24 at 13.42.54.png](water.assets/Screenshot%202026-07-24%20at%2013.42.54.png)
+
+#### Strategies to Increase Water Supply
+
+There is sufficient water in the world for human survival, but it is not always where it is needed. Various ways can be used to increase the amount of water available to people.
+
+Within some countries, water availability varies between regions. The obvious thing to do is to move any surplus water to areas where there is a water deficit. This can be done by pipeline, as in England and Wales. The mountains of mid-Wales, with their heavy rainfall, supply water to the large urban populations of the West Midlands. The River Severn rises in those same mountains. Some of its water is diverted near Gloucester and moved by canal to supply the city of Bristol with half its water.
+
+Rather large schemes involve taking water from one river basin and transferring it to another. One of the best known schemes is the Tagus-Segura transfer project in Spain. There are some even large and well known scheme in Australia (Murray-Darling), the USA (Colorado), and China (the South-North scheme).
+
+Water transfer schemes, both small and large, may help to relieve water shortages in one area, but they do pose challenges.
+
+In areas of the world where water evaporates rapidly, surface water can be diverted to underground storage areas such as aquifers to prevent this, and enable the water to be used when less is available.
+
+**Dams and Reservoirs**
+
+Another strategy is to collect more rainwater by building more and larger reservoirs. They can be created by constructing dams across valleys to create an artificial lake from which the water can be released when there is less rainfall in drier periods. On lowlands, the reservoir might simply be an artificial lake created by an encircling embankment. Dams are reservoirs can also be used to control flooding and to generate electricity.
+
+However, there are also some disadvantages:
+
+- **Economic Costs**: Dams are very expensive to build. Water sales, even over many decades, rarely cover the construction costs. Perhaps this might change if the price of water increases in the future.
+- **Social Costs**: Large-scale dam and reservoir construction cause more disruption. Where valleys are drowned, people lose their livelihoods and are displaced. They have to start new lives elsewhere.
+- **Environmental Costs**: There are many, for example, ecosystems are destroyed by the flooding.
+- **Physical Costs**: A major disadvantage of reservoirs is that there are huge losses of water, not so much by water seeping into the ground, but from direct sunlight and wind causing evaporation from the surface of the reservoir.
+
+![Screenshot 2026-07-24 at 14.20.48.png](water.assets/Screenshot%202026-07-24%20at%2014.20.48.png)
+
+**Desalination**
+
+This is the removal of salt and other minerals from seawater. It produces freshwater suitable for human consumption and irrigation. Because of the technology needed, the process has been so costly that only the most wealthy countries have been able to afford it. However, the situation is changing. As a result of rising water prices and cheaper technology, more countries are looking to desalination as part of their strategy to increase water supplies.
+
+Today, countries making most use of treated seawater are still Middle Eastern ones, such as Saudi Arabia, the UAE, and Kuwait. But they have now been joined by the USA, Spain, and Japan. It will not be long before some NEEs are able to use desalination.
+
+As well as the cost, other disadvantages include the vast amounts of energy needed to runs the plants, contributing to carbon emission, as well as the environmental impacts of the salt deposited back into the sea.
+
+![Screenshot 2026-07-24 at 14.25.24.png](water.assets/Screenshot%202026-07-24%20at%2014.25.24.png)
+
+### SNWTP, China - A Large-Scale Transfer Scheme
+
+China's South-North Water Transfer Project (SNWTP) aims to move huge quantities of water from the humid south of the country to the arid north.
+
+#### Reasons for the Scheme
+
+The need for this ambitious scheme is the concentration of much of China's amazing economic growth on the North China Plain, particularly around the megacities of Beijing and Tianjin. Here, there is a huge water demand created by over 200 million people, the irrigation of vast areas of farmland and a vast concentration of third-heavy industries.
+
+Given the shortage of rainfall, the North China Plain obtains much of its water from groundwater. The water table below Beijing has been dropping by 5 m each year. Some wells around Beijing now have to be drilled to a depth of around 1 km. Clearly, there is an acute water crisis.
+
+The SNWTP came into being because of two mismatching distributions in China: water availability and water demand.
+
+![Screenshot 2026-07-24 at 14.29.20.png](water.assets/Screenshot%202026-07-24%20at%2014.29.20.png)
+
+#### The Project
+
+The idea of moving water from the 'surplus' south to the 'deficit' north was first discussed in 1952. 50 years later, work started on the SNWTP, a $62 billion scheme to move 12 trillion gallons of water per year over a distance of more than 1,000 km. The water would be moved along three different routes, from the Yangtze River basin in the south to the Yellow River basin in the north, making it an inter-basin water transfer scheme.
+
+- **Eastern Route**: This was completed in 2013 and provides water for domestic and industrial use by the cities of Tianjin and Weihai. It mainly uses existing canals, rivers, and lakes. All three are already polluted by agriculture and industry. So unless existing water users clean up their act, there is a high risk of transferring polluted water.
+- **Central Route**: This opened a year later, in 2014, and provides water for 20 large cities, including Beijing. The problem with this route has been the displacement of 300,000 people to create a reservoir at Danjiangkou. Farmers will not benefit from water being delivered by these two routes. Both routes have also changed drainage patterns and river flows. Wildlife and ecosystems have been badly disrupted.
+- **Western Route**: This will involve constructing several dams in the Upper Yangtze basin and hundreds of kilometres of tunnels through the Bayankala Mountains. This has been controversial because of its huge construction and environmental costs. The route also crosses an area where there are frequent earthquakes. For these reasons, the project has been put on hold and may never happen.
+
+#### Current Situation
+
+After 15 years, the SNWTP has still not been completed. Clearly much has happened in China since the idea was first mooted. Is the project still receiving enthusiastic support? Clearly, the project has its advantages and disadvantages.
+
+It is increasingly being recognised that there are ways of saving water and not damaging the environment by:
+
+- Improving the efficiency of the water distribution networks and reducing water losses.
+- Improving water use efficiency, particularly in agriculture.
+- Reducing the extravagant demand for water by increasing the price.
+- Increasing water re-use by investing in water treatment and tightening controls on pollution.
+- Recharging and conserving groundwater stocks.
+
+The growth of the Chinese economy is slowing down. Maybe this will persuade the Chinese government that it would be better to change its water policy in favour of cheaper and more environmentally friendly ways of tackling the water crisis.
+
+#### Advantages and Disadvantages of the SNWTP
+
+![Screenshot 2026-07-24 at 14.36.27.png](water.assets/Screenshot%202026-07-24%20at%2014.36.27.png)
+
+#### More Sustainable Use of Water
+
+As population grows there is likely to be a greater demand for water. It is vital that we plan for sustainable water supplies which will not damage the environment and will benefit local communities, both economically and socially.
+
+To reach a sustainable water supply, it is essential to:
+
+- Achieve a balance between water consumption and water supply.
+- Make sure that this balance is maintained in the long term, as water demand inevitably rises.
+
+**Water Conservation**
+
+Water conservation is about the strategies and actions needed to:
+
+- Manage freshwater as a sustainable resource.
+- Protect the water environment from overuse and pollution.
+- Meet present and future water demands.
+
+This requires using water more efficiently and reducing the wastage of water. There is a range of actions which can bring about a more sustainable use of water.
+
+- Reducing the number of showers taken a day and how long they last - using a low-flow shower head.
+- Installing a twin-flush toilet.
+- Only using washing machines and dishwashers when they are fully loaded.
+- Watering gardens using rainwater collected in a water butt.
+- Installing water meters to encourage people to use less.
+- Planting drought-resistant plants in the garden.
+- Reducing leaks from water pipes. For example, in England and Wales, 3.1 billion litres of freshwater is lost every day through leaking pipes.
+- Encouraging farmers to use water efficient irrigation techniques, such as low pressure pipes, instead of open canals, drip irrigation instead of sprinklers.
+- Controlling industrial and agricultural pollution. Polluted water can only rarely be reused.
+
+**Groundwater Management**
+
+This is usually conducted at local aquifer or drainage basin level. Its aim is to ensure that groundwater supplies do not become heavily stressed by overuse and pollution. Overuse can be addressed by:
+
+- Reducing the amount of permitted pumping.
+- Topping up (recharging) the groundwater with either reclaimed or treated grey water.
+
+If pollution is the problem, then the polluters need to be identified and action taken to stop their discharges.
+
+The challenge with groundwater management is that it needs an authority in overall control of the drainage basin. That authority might be a local community group or a form of public organisation. Whatever form it might take, the authority does need to have legal powers to prosecute those who ignore the groundwater management strategy.
+
+In the UK, the Environment Agency is responsible for giving industry, farmers, and individuals licences to enable them to extract groundwater.
+
+**Recycling Water**
+
+Recycled water is more often referred to as reclaimed water. This is sewage water that has been treated to remove solids and impurities. It can be used:
+
+- To irrigate crops.
+- To meet industrial needs.
+- For drinking.
+- To top up rivers where streamflow is low.
+- To recharge groundwater aquifers.
+
+Treating sewage water is a proven form of water conservation. It is so much more sustainable and environmentally friendly than discharging the treated sewage water into a river or the sea.
+
+**Grey Water**
+
+Grey water is used water from sinks, showers, baths, and washing machines. Grey water may contain traces of dirt, food, grease, hair, and certain household cleaning products, but it can be collected and reused. Once processed, the water can be used, for example, to water the garden or flush the toilet. It can be safely returned to groundwater.
+
+At the moment, grey water reuse systems are not common because they are expensive to install and maintain. Also, if water is left too long in a grey water storage tank, water quality can decline.
+
+![Screenshot 2026-07-24 at 14.44.59.png](water.assets/Screenshot%202026-07-24%20at%2014.44.59.png)
+
+### Hitosa, Ethiopia - A Local Sustainable Water Supply Scheme
+
+![Screenshot 2026-07-24 at 14.47.08.png](water.assets/Screenshot%202026-07-24%20at%2014.47.08.png)
+
+![Screenshot 2026-07-24 at 14.46.54.png](water.assets/Screenshot%202026-07-24%20at%2014.46.54.png)
+
+Hitosa is a largely rural area located 160 km south of Addis Ababa, the capital city of Ethiopia. Ethiopia, in northeast Africa, is one of the poorest countries in the world with a GNI of $790 per capita.
+
+The plains are hot and very dry, with annual rainfall averaging around 122 cm per year, but have been extensively farmed for wheat, barley, and oil-producing crops. Prior to the water scheme, the people collected their water from a few shallow, largely seasonal rivers and one spring.
+
+The gravity-fed water scheme began in the 1990s. It involves taking water from permanent springs high on the slopes of Mount Bada, a mountain reaching to over 4,000 metres above sea level. Under gravity, the spring water flows through 140 km of pipeline to over 100 public water points (known as tap stands) and nearly 150 private connections largely related to agriculture.
+
+The cost of the project was £1,084,213, funded by WaterAid (54%), the Overseas Development Agency (17%), and the Ethiopian Red Cross (4%).
+
+| **Successes**                                                                                                                                                                                                      | **Problems**                                                                                                                                                                                                                                  |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Construction was completed on time and within budget. WaterAid largely designed and supervised the project.                                                                                                        | The pipeline, supplied from the UK, may be too costly to replace after its expected lifetime of 30 years.                                                                                                                                     |
+| 20 years on, it continues to provide a reliable supply of water to Hitosa. Over 65,000 people are each supplied with 25 litres of water a day. It reaches 32 villages and 3 small towns along the 140 km pipeline. | The scheme did not include any accompanying education about hygiene and sanitation intially and has only been implemented after the project was completed. This led to poor hygiene around the tap stands, so increasing the risk of disease. |
+| The project is completly managed by local communities.                                                                                                                                                             | It has been argued that agriculture is using too much of the water, leading to disputes.                                                                                                                                                      |
+| People are charged a small amount for the water and the money raised is used to maintain the physical infrastructure.                                                                                              | The availability of water has encouraged migration into the area, which means that the scheme is now required to meet the water needs of well over 70,000 people, threatening the sustainability of the project.                              |
+| There has been no misuse of funds.                                                                                                                                                                                 |                                                                                                                                                                                                                                               |
+| The economic benefits include new businesses attracted to the towns and an increase in farmers involved in cattle fattening.                                                                                       |                                                                                                                                                                                                                                               |
+
+#### Conclusion
+
+The scheme showed that community management of a large-scale project such as this is possible, with local people operating and managing the scheme without specialist skills. The availability of water has had direct economic benefits. Cattle fattening has become one of a number of new businesses in the area. In addition, the time spent collecting water from rivers has been vastly reduced, improving access to education, particularly for girls. However, conflicts have arisen as people living close to the springs felt that other people were taking their water.

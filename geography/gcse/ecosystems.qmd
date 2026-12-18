@@ -1,0 +1,150 @@
+---
+title: "Ecosystems"
+---
+
+# Ecosystems
+
+![Screenshot 2026-07-13 at 11.38.41.png](ecosystems.assets/Screenshot%202026-07-13%20at%2011.38.41.png)
+
+An ecosystem is made up of plants, animals, and their surrounding physical environment, including soil, rainwater, and sunlight. Important interrelationships link together the biotic (living) and abiotic (non-living) parts of the ecosystem. These interrelationships consist of:
+
+- Physical linkages between different parts of the ecosystem (animals eat the plants).
+- Chemical linkages (mild acids in rainwater speed up the decay of dead leaves).
+
+In ecosystems, plants and animals can migrate from one place to another, bringing change. There are also inputs and outputs from the ecosystem to other places. Most importantly of all, ecosystems depend on a constant input of light from the sun, as well as rain from the atmosphere. In turn, rainwater leaves the ecosystem when it evaporates and returns to the atmosphere or runs into a river.
+
+Ecosystems can be any size:
+
+- Local (a small-scale ecosystem is also called a habitat).
+- Regional (England's Lake District moorland).
+- Global biomes (South America's tropical rainforest).
+- Earth (some scientists argue that all of the planet's organisms are linked together).
+
+**Food Chains and Nutrient Cycles**
+
+The biotic community of an ecosystem consists of different species of plants and animals in feeding groups:
+
+- Plants or primary producers: Green plants that use photosynthesis and take nutrients from the soil using their roots.
+- Herbivores or primary consumers: Plant-eating animals (cows or rabbits).
+- Carnivores or secondary consumers: These animals feed on herbivores (such as foxes or cats).
+- Top carnivores: These animals will hunt and eat other carnivores as well as the herbivores. They include the largest and fastest hunters, like lions and wolves.
+
+The interrelationships between these feeding groups are shown in a food chain. The weight of biomass gets smaller at each level.
+
+ 
+
+![Screenshot 2026-07-13 at 11.49.58.png](ecosystems.assets/Screenshot%202026-07-13%20at%2011.49.58.png)
+
+For instance, in Brazil's tropical rainforests, there are only 5 kg of animal biomass per 40 kg of plant biomass. There are two important reasons for this reduction:
+
+- Many parts of plants are simply not eaten by animals and carnivores do not eat all of their prey (such as the bones). Also, much of what the animals do eat is excreted.
+- Energy is lost at each level. Hunters use a lot of kinetic energy: chasing prey can be time-consuming and exhausting; some herbivores search around for plants to eat. Energy is also constantly being used up in respiration. Much of an animal's daily calorie intake is used simply to stay alive, rather than to build new biomass.
+
+The decomposers are the organisms that, over time, break down dead organic matter and animal excretions. They include: scavengers (insects that eat dead wood) and detritivores (bacteria). Decomposers help to return nutrients to the soil in the form of an organic substance called humus.
+
+**Importance of Nutrient Cycling**
+
+All plants and animals depend on nutrients in food for their health and vitality. Nutrients occur naturally in their environment and are constantly recycled in every ecosystem.
+
+![Screenshot 2026-07-13 at 11.53.39.png](ecosystems.assets/Screenshot%202026-07-13%20at%2011.53.39.png)
+
+#### Epping Forest, UK
+
+![Screenshot 2026-07-13 at 11.59.18.png](ecosystems.assets/Screenshot%202026-07-13%20at%2011.59.18.png)
+
+- Located east of London, Epping Forest is all that remains of a larger forest that colonised England at the end of the last Ice Age.
+- Bogs and ponds in the forest have their own unique species, including 20 kinds of dragonfly.
+- For 1000 years, Epping Forest has been managed in a variety of ways: as hunting grounds for royalty, a timber resource, and, more recently, for recreation.
+
+**Food Web**
+
+Biodiversity in the forest has remained high, thanks to careful management, so there is a complex food web composed of thousands of species.
+
+Epping Forest is home to:
+
+- A large number of native tree species, including oak, elm, ash, and beech.
+- A lower shrub layer of holly and hazel at 5 m, overlying a field layer of grasses, brambles, bracken, fern, and flowering plants; 177 species of mass and lichen grow here. Altogether, there is great diversity of producer species.
+- Many insect, mammal, and bird consumer species are supported, including 9 amphibian and reptile species and 38 bird species. Studies have also found 700 species of fungi, which are important decomposers.
+
+![Screenshot 2026-07-13 at 11.58.03.png](ecosystems.assets/Screenshot%202026-07-13%20at%2011.58.03.png)
+
+**Interdependence**
+
+The forest's producers, consumers, and decomposers are all interdependent. This is mostly clearly shown by the annual lifecycle of the trees.
+
+Most of the trees are deciduous, meaning that they lose their leaves in winter. This is an adaptation to the UK's seasonal climate. Winters are darker and cooler than summers (the mean monthly temperature is 18°C in July but just 5°C in January). As a result, the trees grow broad, green leaves in spring. This allows them to maximise photosynthesis during the summer. They shed their leaves in the autumn, and so conserve their energy during winter.
+
+By mid-autumn, the forest flood is covered with a thick layer of leaves. Remarkably, by spring, the leaf litter has all but disappeared: the decomposers and detritivores have done their work. Nutrients stored in the leaves are converted to humus in the soil, ready to support the new season's plant growth. This will ultimately include the fruits and berries that, in turn, support many primary consumers.
+
+Nutrient cycling demonstrates the interdependence of plants, animals, and soil. People and ecosystem components are interdependent too. In the past, coppicing was common (cutting back trees to encourage new growth of wood). Today, visitors pick berries and flowers. In turn, this helps spread the seeds, which stick to their clothing.
+
+**Characteristics of Epping Forest Nutrient Cycle**
+
+In a deciduous forest nutrient cycle, the biomass store is large because of the great height of the trees and the dense undergrowth beneath them. The soil store is large too because there is always plenty of humus (organic matter).
+
+The high flow rates between the litter, soil, and biomass stores reflect the vigorous cycle of new growth that takes place each year. The forest also loses a lot of nutrients each year, via leaching, during episodes of heavy rainfall.
+
+![Screenshot 2026-07-13 at 12.07.00.png](ecosystems.assets/Screenshot%202026-07-13%20at%2012.07.00.png)
+
+#### Ecosystem Balance
+
+Periods of extreme weather or climate change can disturb the balance of ecosystems. In the years 1976-77, southern England experienced an 18-month drought that killed many trees. A further 15 million English trees were felled by a great storm in 1987. As a result, population numbers declined for many consumer species in the food chain. Secondary forest growth has since taken place, however, and consumer species have migrated back. The recent recovery of English woodland is an example of ecosystem resilience.
+
+Ecosystems are sometimes damaged in permanent ways, especially when human forces are involved, for instance, by deforestation. The removal of the forest exposes the soil beneath to rainfall, and so it can be washed away, making it impossible for the ecosystem to recover. This is especially true in tropical rainforest regions, where heavy rain falls most days. In the longer-term, human-induced climate change could threaten the ecosystem balance of many places. For instance, changes in temperature and precipitation patterns in southern England might make it harder for ecosystems like Epping Forest to survive in their current form. In some places, grass (rather than trees) may dominate in the future, if climate change predictions are correct.
+
+Suppose, in a food web supported by oak woodland, that the population of beetles is reduced by disease. This would directly impact on the numbers of woodpeckers. With fewer beetles to eat, their numbers may decline. In contrasts, we may expect to see more oak tree growth now fewer beetles are feeding on them. In addition to these direct impacts, there are indirect impacts to consider:
+
+- Owl and hawk numbers may also fall because they eat woodpeckers.
+- Woodpeckers are carnivorous and have multiple food sources. They may just eat more caterpillars instead. However, this could not impact on blue tit numbers.
+
+**Management**
+
+Many species have been hunted to extinction, without a full understanding of how this could affect ecosystem balance. In Europe and the USA, killing wolves and bears removed danger to people and their cattle, but fewer carnivores meant that rabbit and deer populations quickly multiplied and began to eat all available vegetation, stripping the land bare, leading to soil erosion. The ecosystem lacks balance.
+
+Many scientists believe that 'rewilding' or 'ecosystem restoration' is the best way to restore ecosystem balance. Grey wolves were reintroduced into Yellowstone National Park in the USA in 1995, which has resulted in numerous impacts. The wolves have restored balance to the ecosystem and landscape.
+
+![Screenshot 2026-07-13 at 12.14.43.png](ecosystems.assets/Screenshot%202026-07-13%20at%2012.14.43.png)
+
+#### Distribution and Characteristics of Global Ecosystems
+
+**Tropical Rainforests**
+
+Found along the equator in Asia, Africa, and South America. The sun's rays are concentrated at this latitude, heating moist air which rises and leads to heavy rainfall, with little seasonal variation. This creates the perfect conditions for evergreen rainforest.
+
+**Deserts**
+
+Found close to the Tropics of Cancer and Capricorn. The air that rises over the equator heads polewards after shedding its moisture as rain. The sun's rays are still highly concentrated at this low latitude. Combined with the dry air, this brings arid (dry) desert conditions to places like the Sahara and Australia.
+
+**Tropical Grasslands**
+
+Sandwiched between the two extremes of tropical rainforest and deserts. Conditions are dry for half of the year, due to the seasonal movement of the Hadley cell. This seasonal dryness limits the growth of trees.
+
+**Temperate Grasslands**
+
+Short tussock and feather grasses dominate the landscape between 40° and 60° north of the equator, in the drier centres of continents away from the sea.
+
+**Mediterranean**
+
+Drought-resistant small trees and evergreen shrubs grow between 30° and 40° north and south of the equator, but only on the west coasts of continents away from the sea.
+
+**Deciduous Forests**
+
+These grow in many places at higher latitudes: in western Europe (with its rain-bearing storms) and the east coasts of Asia, North America, and New Zealand. The sun's rays are weaker and so trees shed leaves in the cooler, darker winters.
+
+**Coniferous Forests**
+
+Found at 60° north, where winter temperatures are extremely cold due to lack of insolation. Due to the Earth's tilt, there is no sunlight for some months of the year at high latitudes. Coniferous trees have evolved needle-leaves that reduce moisture and heat loss during the cold, dark winter months.
+
+**Tundra**
+
+These areas are found around the Arctic Circle, where the sun's rays have little strength. Temperatures are below freezing for most of the year. Only tough, short grasses can survive, often in waterlogged conditions (due to surface ice thawing).
+
+**Altitude, Relief, and Ocean Currents**
+
+Although latitude and distance from the sea are the main factors affecting distribution, the following are also important:
+
+- **Altitude**: Temperatures fall by about half a degree for every 100 metre increase in altitude, and tough grasses replace trees on steep mountainsides.
+- **Mountain Ranges**: In the USA and Asia, inland areas isolated from the sea suffer from low rainfall. This is because winds blowing off the oceans quickly lose their moisture when air is forced to rise upwards over a high mountain range. The drier lands found east of the USA's Rocky Mountains are in a rain shadow.
+- **Ocean Currents**: A cold ocean current flowing along South America's coast helps to create arid conditions in Chile's Atacama Desert because little evaporation takes place over the cold water. In contrast, the warm Gulf Stream ocean current brings mild conditions to western Europe.
+
+![Screenshot 2026-07-13 at 12.15.27.png](ecosystems.assets/Screenshot%202026-07-13%20at%2012.15.27.png)

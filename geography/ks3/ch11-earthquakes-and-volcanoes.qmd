@@ -1,0 +1,181 @@
+---
+title: "Chapter 11 - Can we ever know enough about earthquakes and volcanoes to live safely?"
+---
+
+
+Every day potentially destructive events, such as an earthquake or volcanic eruption, occur somewhere in the world. One just one day - 21 October 2017 - there were 25 major earthquakes. The United States Geological Survey (USGS) surveys and measures every earthquake that occurs globally. Its scientists state that every year there are 500,000 earthquakes in the world. Only 100,000 of these are strong enough to be felt on the Earth's surface. Only 100 of these cause major damage.
+
+Such natural events will always happen. But when a natural event threatens to cause great damage or loss of life it becomes a natural hazard and if many lives are lost it becomes a natural disaster. For this reason, people need to understand the causes of these hazards, as well as how to predict and manage future events to prevent loss of life. To do this, scientists have been investigating the physical processes occurring in the lithosphere. But to try to predict and manage these events, we have to understand how the Earth is made up and how the continents move.
+
+#### Continental Drift
+
+As explorers set out to discover more about the world, mapmakers began to draw maps showing the newly-discovered lands. Since the 16th century, scientists, explorers, and mapmakers have developed theories about how the lithosphere forms and changes, about the world's distribution of earthquakes and volcanoes, and how the continents and oceans may have changed through time. The latest ideas, like every scientific theory, result from centuries of observations and scientific research. As technology develops and becomes more sophisticated, we can investigate places that could not be explored before, providing new evidence and allowing theories to evolve.
+
+**Wegener's Theory**
+
+In 1912, Alfred Wegener, a German meteorologist, put forward a theory known as continental drift. Other scientists had mentioned this possibility of this idea as early as the 16th century. In 1915, Wegener published his ideas in a book, *Origins of the Continents and Oceans*. He argued that millions of years ago, the continents that we know today were joined together into one supercontinent called Pangea. Wegener proposed that Pangea formed about 299 million years ago and over time it split into smaller land masses. These continents have been drifting apart and together ever since.
+
+![Screenshot 2026-07-06 at 16.57.40.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-06%20at%2016.57.40.png)
+
+**Wegener's Evidence**
+
+Wegener argued that the following evidence supported his theory that the continents were once joined:
+
+- Similar animal fossils and rock types were found on different continents - he believed it would have been impossible for these animals to swim across oceans.
+- Evidence that there had been an Ice Age at the same time in the past across parts of the continents, even the hottest ones.
+- A pattern in the formation of some of the old mountain ranges and matching fossil remains on different continents.
+
+![Screenshot 2026-07-06 at 16.59.40.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-06%20at%2016.59.40.png)
+
+**Reactions to Wegener's Theory**
+
+Wegener's belief that the continents had been connected in the past was a good idea. It was a scientific hypothesis based on observations. Continental drift helped explain issues in geology - like why South America and Africa appear to fit together. However, Wegener's theory could not be accepted by scientists. At the time, the scientific community firmly believed that the continents and oceans were permanently fixed features on the Earth's surface. Another major weakness in Wegener's theory was that he could not explain what great force could be strong enough to move massive continents.
+
+#### Pattern of Earthquakes, Volcanoes, and Mountain Belts
+
+Before the 19th century, the depths of the ocean floor were unexplored and most people believed it was flat and featureless. But during the Second World War, the United States Navy mapped the ocean floor for the first time in order to find enemy submarines. This mapping discovered huge mountain ranges that formed a continuous chain down the centre of the ocean floors. These mountain ranges are called mid-ocean ridges. They also discovered ocean trenches - long, narrow, and very deep depressions near the edges of some continents. Scientists began to wonder if it was possible that a new ocean floor was being created at the ridges, pushing apart the continents on either side.
+
+In 1960, US scientist Harry Hess used his studies of the ocean floor to propose a new theory of sea-floor spreading. He believed Wegener was partly right and that the continents had spread due to the growing sea floor. The key discovery came through studying the magnetic patterns in rocks either side of mid-ocean ridges. Scientists determined that the oldest rocks were furthest from the ridge. This proved that new ocean floor forms at the ridges and slowly moves away. Geographers and scientists began to consider the global distribution of these mid-ocean ridges, with those of earthquakes, volcanoes, and mountain belts.
+
+![Screenshot 2026-07-06 at 17.05.42.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-06%20at%2017.05.42.png)
+
+![Screenshot 2026-07-06 at 17.05.52.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-06%20at%2017.05.52.png)
+
+**Mountain Belts**
+
+Mountain belts are found in many parts of the world: they are often made of sedimentary rocks that have been folded upwards and fractured by forces in the lithosphere. The world's main mountain belts are the most recently created. Some are still rising, folding, and fracturing.
+
+![Screenshot 2026-07-06 at 17.07.18.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-06%20at%2017.07.18.png)
+
+#### Structure of the Earth
+
+There is a link between the movement of continents and the location of earthquakes and volcanoes. The Earth is made up of several layers. The outer layer is called the lithosphere. It is between 50 km and 200 km in thickness. This has a thin, upper layer of rock on top, sometimes called the 'crust', which is between 5 km and 30 km thick. This is the layer immediately beneath our feet. Like the shell of an egg, the lithosphere is brittle and can break. Underneath this is the mantle, which is a much thicker mass of rock called magma. The rocks here are hot enough to flow and deform like plastic. Below that is the outer core, which is liquid. The inner core, at the centre of the Earth, is the hottest part. It is mostly solid and made of iron and nickel.
+
+**Plate Tectonics**
+
+In 1965, the term 'plate tectonics' was first used to explain how the continents and oceans are moving. The Earth's brittle outer layer is a patchwork of slabs that sit on top of the mantle. The surface of the Earth is believed to be divided into 7 major and 8 minor lithospheric plates. Plates are, on average, 125 km thick, reaching maximum thickness below mountain belts.
+
+There are 2 types of lithospheric plates: oceanic plates (50 to 100 km) are thinner than continental plates (up to 200 km). Some plates are large enough to consist of both continental lithosphere and oceanic lithosphere, for example, the African or South American plates, while the Pacific plates is almost entirely oceanic. These plates are constantly moving and meet in various ways along their edges - these are the 'plate boundaries', where most volcanoes, earthquakes, and mountain belts occur. Explaining how plates move is still a highly controversial subject among Earth scientists.
+
+![Screenshot 2026-07-06 at 22.51.13.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-06%20at%2022.51.13.png)
+
+#### Plate Boundaries
+
+A plate boundary is where two plates meet. Most plates only move a few millimetres a year. In some places, two plates move towards each other. In other places they may move apart or pass each other sideways. It is at these boundaries that most of the world's volcanoes, earthquakes, mountain belts, and ocean floor landforms can be found. There are three types of plate boundary: convergent, divergent, and conservative.
+
+**Convergent**
+
+These occur when lithospheric plates move together. The results are different depending on whether the lithospheric plates are oceanic, continental, or one of each.
+
+If an oceanic lithospheric plate moves towards a continental lithospheric plate, the heavier oceanic plate sinks beneath the continental plate, into the mantle. This often causes ocean trenches to form. The continental plate is forced up by the impact and the folding and faulting forms mountain belts. This area of movement of oceanic plate below the continental plate is called a subduction zone. As it sinks, pressure increases, which can trigger violent earthquakes. At the same time, partial melting of the rock produces magma, which rises towards the surface of the continental plate, forming a line of volcanoes.
+
+![Screenshot 2026-07-07 at 16.47.10.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-07%20at%2016.47.10.png)
+
+Where two continental plates collide, they buckle, fracture, and push upwards to form high mountain belts. The pressure pushing them together can cause severe earthquakes, but not volcanoes.
+
+![Screenshot 2026-07-07 at 16.47.55.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-07%20at%2016.47.55.png)
+
+**Divergent**
+
+These occur where two lithospheric plates are forced apart. Magma rises and the hot rocks melt, forming a ridge of volcanoes and new oceanic lithosphere. As the plates move further apart, new ocean lithosphere is continually being created and the ocean floor gets wider. As this builds up, it forms a mid-ocean ridge.
+
+![Screenshot 2026-07-07 at 16.49.08.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-07%20at%2016.49.08.png)
+
+**Conservative**
+
+At these boundaries, two plates slide slowly past each other. Friction causes the two plates to stick together and pressure builds up. When the friction is overcome, the sudden movement at the boundary creates a severe earthquake. As crust is neither created nor destroyed, there are no volcanoes at these boundaries.
+
+![Screenshot 2026-07-07 at 16.50.37.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-07%20at%2016.50.37.png)
+
+**Plate Movement**
+
+The processes by which tectonic plates move are still debated among scientists and geographers.
+
+Since the Earth's internal heat comes from deep within the mantle, it was thought that convection currents in the mantle might cause the lithospheric plates to move. This theory is now being challenged. Modern imaging techniques have been unable to identify convection currents in the mantle that are large enough to cause plates to move.
+
+Now scientists believe the movement is caused by two forces.
+
+The key force is slab pull. As the oceanic lithosphere sinks at a subduction zone, it is thought that the weight of the cold slab of rock pulls the whole plate along and down, like a coat falling off a table. Once the coat starts to move off the table, it speeds up as gravity pulls it down. The second force is much less powerful but occurs when gravity causes the mid-ocean ridge to sink down and spread out. This is called ridge push.
+
+The work of discovery is continuing and how plate movement operates, in detail, remains highly controversial.
+
+![Screenshot 2026-07-07 at 16.53.36.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-07%20at%2016.53.36.png)
+
+#### Earthquakes
+
+![Screenshot 2026-07-07 at 20.38.50.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-07%20at%2020.38.50.png)
+
+An earthquake is a sudden violent movement of the Earth's surface. It occurs when two plates suddenly move past each other. The area where they slip is called a fault.
+
+Earthquakes occur near the Earth's surface and go to a depth of about 700 km. Below 700 km, the rocks become too hot and flexible to break. They just bend very slowly.
+
+The 'power' of an earthquake reduces the further away it is from the focus. The strength of shaking at the surface is much less for earthquakes that happen deeper in the lithosphere. Shallow earthquakes are found at mid-ocean ridges, while at subduction zones, earthquakes range from shallow to deep.
+
+> **Earthquake in Nepal, 2015**
+>
+> On Saturday 25 April 2015, the streets of the Nepalese capital, Kathmandu, were busy with residents and tourists meeting friends, selling their produce in the markets, or preparing for lunch. At 11:56 a.m. everything changed. A massive earthquake struck. It was the biggest earthquake in Nepal for over 80 years, the previous large earthquake occurring in 1934.
+>
+> The epicentre of the earthquake was Barpak village, around 75 km north-west of Kathmandu in the Gorkha region.
+>
+> The seismic focus lay at a depth of 10 km, close to the surface. The million-strong population of Kathmandu had their lives thrown into chaos, along with the residents of the many villages within a 100 km radius of the earthquake.
+>
+> Nepal sits on the boundary of the 2 tectonic plates that collided to build the Himalayas. Their ongoing convergence also means earthquakes.
+
+#### Risk Management of Earthquakes
+
+**Preparing for Earthquakes**
+
+Earthquakes do not happen that often. Many people in an earthquake area may never have felt one. Before the large earthquake in Nepal in 2015, the last major earthquake was in 1934. Without people to remember what it was like, it is possible to underestimate the risk and think that preparing and planning is not a priority. In the case of Nepal, it is a very poor country, so it does not have the resources to prepare for a possible earthquake.
+
+In other countries that are within earthquake zones, a lot can also be done to reduce and manage the risk. Guidance and support is published to help people prepare. People may well stay in an earthquake zone if they think they have taken proper precautions. In Europe, North America, and Japan, improvements in forecasting, safer buildings, and emergency drills have greatly reduced the number of deaths from these events.
+
+**Earthquake-Resistant Buildings**
+
+A building falling down is much less likely in a high-income country than in a low-income country. In earthquake areas in high-income countries, there are strict building codes, which make it very unlikely buildings will collapse. Unfortunately, in a low-income country, the government and the people often do not have the money to make all buildings earthquake proof.
+
+![Screenshot 2026-07-07 at 20.45.27.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-07%20at%2020.45.27.png)
+
+#### Volcanoes
+
+Volcanoes cause some of the Earth's most spectacular and dangerous events. In any week in 2017, there were between 14 and 27 volcanoes erupting around the world. There are different types of volcanoes that erupt in different ways. In fact, no 2 volcanoes are alike.
+
+Volcanoes are openings or cracks in the lithosphere where magma from inside the Earth can escape onto the surface. The magma can erupt in a number of different forms:
+
+- As liquid lava that flows from the vent or crack.
+- As volcanic bombs - lumps of molten rock that solidify as they explode out of the vent and fall to Earth.
+- As hot ash and dust which are thrown into the atmosphere and eventually fall back to Earth, sometimes hundreds of kilometres from the volcano.
+- Steam and gas, which may be poisonous.
+
+With successive eruptions over prolonger periods of time, many of the world's volcanoes have developed into mountains with steep sides of lava that have solidified into igneous rock.
+
+Different types of volcanoes occur at converging and diverging plate boundaries.
+
+![Screenshot 2026-07-07 at 20.48.43.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-07%20at%2020.48.43.png)
+
+| **Volcano Type**  | **Characteristics**                                                                                                                                                                 | **Example**       |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| Shield Volcano    | A volcano with gentle slopes. They form from runny lava which spreads far from its source.                                                                                          | Mauna Loa, Hawaii |
+| Composite Volcano | Tall volcanoes with steep sides and a symmetrical cone shape. They form from very thick, viscous, or sticky, lava that does not flow easily, so the lava builds up around the vent. | Mount Fuji, Japan |
+
+#### Risk Management of Volcanoes
+
+Globally, around 800 million people live within 100 km, and 29 million people within 10 km of active volcanoes. 'Volcanic threat' is a measure that combines the level of hazard  and the number of people exposed to it. It is by far the highest in Indonesia, followed by the Philippines, Japan, Mexico, and Ethiopia. These 5 countries combine to make up more than 90% of the total global volcanic threat.
+
+**Reasons for Living Near Volcanoes**
+
+People choose to live near volcanoes because they consider the advantages outweigh the disadvantages. Most volcanoes are safe for long periods of time between eruptions and those that erupt frequently are usually considered, by the people who live nearby, as being predictable.
+
+Advantages of living near a volcano include:
+
+- Fertile soil that is good for agriculture.
+- The presence of minerals.
+- Geothermal energy to produce electricity.
+- Tourism - volcanoes attract millions of visitors every year.
+
+> **Prediction, Planning, and Preparation**
+>
+> **Prediction**: Volcanologists monitor volcanoes all over the world, taking readings to determine change so they can predict whether a volcano is likely to erupt.
+>
+> **Planning**: Helps communities to respond and recover from a natural disaster, such as a volcanic eruption. It includes drawing up evacuation plans and using hazard maps to prevent building in high risk areas where lava might flow. It also involves setting up warning systems and responding quickly to advice from volcanologists.
+>
+> **Preparation**: Involves educating people on what to do if a nearby volcano eruptions. Tokyo, in Japan, is at risk of a range of hazards, including volcanoes. The city authority has produced a hazard guide.

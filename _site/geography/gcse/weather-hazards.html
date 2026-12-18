@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Weather Hazards – Beyond the Map</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-bc5059789d78e2053262088a02ea7346.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body class="nav-fixed fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">BEYOND THE MAP</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../travel.html"> 
+<span class="menu-text">Travel</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../geography.html"> 
+<span class="menu-text">Geography</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Weather Hazards</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="weather-hazards" class="level1">
+<h1>Weather Hazards</h1>
+<section id="global-atmospheric-circulation" class="level4">
+<h4 class="anchored" data-anchor-id="global-atmospheric-circulation">Global Atmospheric Circulation</h4>
+<p><strong>Features of Global Atmospheric Circulation</strong></p>
+<p>Global atmospheric circulation helps to explain the location of world climate zones and the distribution of weather hazards. Earth’s climate zones govern the pattern of global ecosystems.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="weather-hazards.assets/Screenshot 2026-07-11 at 16.43.31.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-11 at 16.43.31.png</figcaption>
+</figure>
+</div>
+<p>The most important influence on worldwide variations in climate is latitude. Because of the curve surface of thee Earth, the equator receives much higher insolation than the polar latitudes. The parallel rays of the Sun are spread thinly when they strike the Earth’s surface at high latitudes, whereas at low latitudes sunlight is most highly concentrated.</p>
+<p>As a result, air at the equator is heated strongly. It becomes less dense and rises to a high altitude. This creates a global climate zone of low pressure: the equatorial zone. After rising, the air spreads out and begins to flow towards the North and South Poles.</p>
+<p>Meanwhile, the low insolation received at polar latitudes results in colder, dense air and high pressure. As the air sinks towards ground level, it spreads out and flows towards the equator.</p>
+<p>Taken together, the low pressure belt at the equator and the high pressure belt at the poles provide the basis for a simple convection cell to operate. Global atmospheric circulation, however, is a little more complicated.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="weather-hazards.assets/Screenshot 2026-07-11 at 16.46.39.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-11 at 16.46.39.png</figcaption>
+</figure>
+</div>
+<p>There are three convection cells, not just one. As well as pressure belts at the poles, there are areas of high pressure at the Tropics of Cancer and Capricorn. As the air sinks towards the ground, it warms up. The result is high pressure and hot, dry desert conditions. This circulation of air between the Tropics and the equator is called the Hadley cell.</p>
+<p>Global circulation involves three cells because the Earth rotates on its axis, generating strong, high-altitude winds which wrap around the planet like belts. These winds flow towards the east, as the Earth spins, and interact with the convection cells. Two particularly strong high-altitude currents of air are called jet streams.</p>
+<p>The exact position of the jet streams and convection cells changes with the seasons, which take place because the Earth is tilted on its axis. Each year, as the planet journeys around the Sun, insolation rises and falls at each latitude. In high polar latitudes, the Sun does not even rise during the winter. In Southern Europe, temperatures rise steeply in summer before falling in winter.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="weather-hazards.assets/Screenshot 2026-07-11 at 16.50.15.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-11 at 16.50.15.png</figcaption>
+</figure>
+</div>
+<p><strong>Precipitation</strong></p>
+<p>Global pressure and surface wind patterns influence precipitation in several important ways:</p>
+<ul>
+<li>Rainfall is high and constant throughout the year near the equator. As hot air rises, it cools slightly. Water vapour is converted into droplets of rain.</li>
+<li>The low-pressure zone around the equator is called the intertropical convergence zone (ITCZ). Air rises and triggers bursts of torrential rain. Sometimes, the ITCZ grows a ‘wave’ of low pressure which extends further than usual. Tropical storms develop along these waves. Once they gain energy, they can travel even further away from the equator.</li>
+<li>Rainfall is often higher in coastal areas in Western Europe due to the movement of the polar jet stream over the Atlantic. Rain-bearing weather systems called depressions (also known as cyclones) follow the polar jet stream, often bringing stormy conditions to the UK’s west coast.</li>
+<li>Rainfall is often low around the Tropics of Capricorn and Cancer. Dry air descends there as part of the Hadley cell, resulting in arid conditions.</li>
+<li>Precipitation is also very low in polar regions and falls mostly as snow, as cold air cannot hold much water vapour.</li>
+</ul>
+</section>
+<section id="tropical-storms" class="level4">
+<h4 class="anchored" data-anchor-id="tropical-storms">Tropical Storms</h4>
+<p>Tropical storms are a natural hazard. A tropical storm occurs when tropical warm air rises to create an area of intense low pressure, much lower than the depressions experienced in the UK. As the warm, moist air reaches high altitudes, powerful winds spiral around the calm central point, creating the ‘eye of the storm’, and the warm air cools and condenses into heavy rainfall and thunderstorms.</p>
+<p>Between 1995 and 2015, tropical storms killed the most people of all weather related disasters. Storms were also the weather-related hazard associated with the largest economic losses between 2015 and 2019. The devastation caused by tropical storms is clear to see.</p>
+<p><strong>Names of Tropical Storms</strong></p>
+<p>Tropical storms have different names depending on their location in the world. Their location is their only difference. They are known as:</p>
+<ul>
+<li>Hurricanes in the Atlantic and East Pacific Ocean (such as Hurricane Irma, 2017).</li>
+<li>Typhoons in the west of the North Pacific Ocean (such as Typhoon Haiyan, 2013).</li>
+<li>Cyclones in the Indian and South Pacific Oceans (such as Cyclone Idai, 2019).</li>
+</ul>
+<p>Each tropical storm has its own unique international name. These names are predetermined by the World Meteorological Organisation. They are alphabetical and alternate in gender. For example, the 2022 name list starts with Alex, Bonnie, Colin, Danielle, Earl, Fiona, etc. Tropical storms are more recognisable and engaging for the public when given names rather than coordinates. Names repeat every six years unless a large loss of life or cost in damage would make it insensitive to repeat them.</p>
+<p><strong>Distribution of Tropical Storms</strong></p>
+<p>The 80 to 100 tropical storms that take place every year are caused by particular conditions. Tropical storms occur in the tropics (mainly where the intertropical convergence zone (ITCZ) lies) - broadly south of the Tropic of Cancer and north of the Tropic of Capricorn.</p>
+<p>The distribution of tropical storms is dependent on a number of conditions.</p>
+<ul>
+<li>Low latitude areas, between 5° and 30° north and south of the equator. Here, a higher insolation means temperatures are higher than at the poles.</li>
+<li>Sea temperatures above 27°C, at a depth of approximately 60 to 70 metres. This provides the heat and moisture that causes the warm air to rise rapidly in this low-pressure region. Latent heat is then released, which powers the tropical storm. The warmest seasons are between summer and autumn when it is most typical for tropical storms to develop. The seasons vary depending on their location.</li>
+<li>A low wind shear (wind which remains constant and does not vary with height). This means the tropical storm clouds can rise to high levels without being torn apart.</li>
+<li>The Coriolis effect is not strong enough along the equator for tropical storms to spin.</li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="weather-hazards.assets/Screenshot 2026-07-11 at 18.31.06.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-11 at 18.31.06.png</figcaption>
+</figure>
+</div>
+<p><strong>Formation of Tropical Storms</strong></p>
+<p>Tropical storm formation follows a particular sequence:</p>
+<ol type="1">
+<li>Air is heated above the surface of warm, tropical oceans. The warm air rises rapidly under the low-pressure conditions.</li>
+<li>The rising air draws up more air and large volumes of moisture from the ocean, causing strong winds.</li>
+<li>The Coriolis effect causes the air to spin upwards around a calm central eye of the storm.</li>
+<li>As the air rises, it cools and condenses to form large, towering cumulonimbus clouds, which generate torrential rainfall. The heat given off when the air cools powers the tropical storm.</li>
+<li>Cold air sinks in the eye, therefore there is no cloud, so it is drier and much calmer.</li>
+<li>The tropical storm travels across the ocean in the prevailing wind.</li>
+<li>When the tropical storm meets land it is no longer fuelled by the source of moisture and heat from the ocean, so it loses power and weakens.</li>
+</ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="weather-hazards.assets/Screenshot 2026-07-11 at 18.34.22.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-11 at 18.34.22.png</figcaption>
+</figure>
+</div>
+<p><strong>Structure and Features of a Tropical Storm</strong></p>
+<p>The Coriolis effect bends and spins the warm rising air. The spinning can be seen in satellite images. Hurricanes in the northern hemisphere bend to the right, which causes the clouds to swirl anticlockwise, whereas cyclones in the southern hemisphere swirl in a clockwise direction.</p>
+<p>Tropical storms travel from east to west due to the direction in which the Earth spins. When they hit land, they lose the energy source from the sea that powered them. As they pass over land, friction also slows them down. As they lose energy, they change direction. This exact direction and speed is unknown. However, tropical storms in the northern hemisphere track north and tropical storms in the southern hemisphere track south. An average tropical storm has a lifespan of approximately one to two weeks.</p>
+<blockquote class="blockquote">
+<p><strong>Coriolis Effect</strong></p>
+<p>Winds blow from areas of high pressure to areas of low pressure. They do not blow in straight lines across the Earth but are affected by the Coriolis effect. As the Earth rotates, it causes the wind to bend. This is because the Earth has a curvature, with the equator far wider than the poles. Therefore, the Earth has to spin faster at the equator. This difference in speed means that wind bends as it blows across the Earth. This is known as the Coriolis effect.</p>
+</blockquote>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="weather-hazards.assets/Screenshot 2026-07-11 at 18.37.32.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-11 at 18.37.32.png</figcaption>
+</figure>
+</div>
+</section>
+<section id="climate-change-and-tropical-storms" class="level4">
+<h4 class="anchored" data-anchor-id="climate-change-and-tropical-storms">Climate Change and Tropical Storms</h4>
+<p>Climate change will alter the conditions that cause tropical storms to form.</p>
+<p><strong>Higher Storm Surges</strong></p>
+<p>As the temperature increases, sea levels will rise due to thermal expansion. The impact of rising sea levels will mean storm surges are expected to become higher.</p>
+<p><strong>Increased Heavy Rainfall</strong></p>
+<p>A warmer atmosphere will mean the air can hold more moisture so heavy rainfall is expected to increase. Historic amounts of rainfall of over 1,524 millimetres were recorded in south-eastern Texas during Hurricane Harvey in 2017.</p>
+<p><strong>More Destructive Flooding</strong></p>
+<p>As heavy rainfall is expected to increase, this will mean there is likely to be increased flooding during tropical storms, which will be more destructive.</p>
+<p>The number and intensity of tropical storms varies greatly from year to year. This makes it more challenging for scientists to detect trends in the future frequency and intensity of tropical storms due to climate change. Since the 1970s, satellite technology has made it possible to track tropical storm frequency and intensity more consistently. Longer-term trends are more complicated, although scientists use hurricane models to project future trends.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="weather-hazards.assets/Screenshot 2026-07-11 at 18.47.11.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-11 at 18.47.11.png</figcaption>
+</figure>
+</div>
+<p><strong>Intensity</strong></p>
+<p>The impact of climate change on tropical storms is unknown. However, there is evidence of a link between warmer oceans and the intensity (destructive power) of tropical storms. The strength of tropical storms is classified using the Saffir-Simpson hurricane wind scale. Category 5 is the most intense and 1 the least intense.</p>
+<p>Tropical storms are expected to become more intense, by 2 to 11%, by 2100. The number of the most severe category 4 or 5 tropical storms has increased since the 1970s. Predictions suggest that every 1°C increase in tropical sea surface temperatures will mean a 3 to 5% increase in wind speed.</p>
+<p><strong>Frequency and Distribution</strong></p>
+<p>Scientists are uncertain whether climate change will lead to an increase in tropical storms. They mostly agree that the overall frequency of tropical storms is expected to either remain the same, or decrease, as a result of climate change - although the number of more severe tropical storms (categories 4 and 5) will probably increase, while category 1 to 3 storms will decrease. The regions where tropical storms are experienced are not expected to change significantly as a result of climate change.</p>
+<p><strong>Uncertainty</strong></p>
+<p>The reasons for all this uncertainty are due to:</p>
+<ul>
+<li><strong>Inaccurate Data</strong>: Wind speed monitoring has only become more accurate in recent decades, so the use of previous data - which is less accurate - to decide how tropical storms are affected by climate change is questionable.</li>
+<li><strong>Unreliable Predictions</strong>: Predicting the impact of climate change is unreliable, as the rate of and impact of climate change in the future is uncertain.</li>
+<li><strong>Other Impacts</strong>: Potential risk to life and property has already increased due to population growth and building in coastal locations, even without factoring in climate change.</li>
+</ul>
+</section>
+<section id="effects-and-responses-to-tropical-storms" class="level4">
+<h4 class="anchored" data-anchor-id="effects-and-responses-to-tropical-storms">Effects and Responses to Tropical Storms</h4>
+<p>Tropical storms have significant effects on people and environments. The impacts of a tropical storm are strong winds, torrential rainfall, and storm surges (when the sea level rises rapidly and particularly high due to the storm). Landslides and tornadoes can also be caused by tropical storms.</p>
+<p><strong>Primary Effects</strong></p>
+<p>Wind speeds are at least 119 kilometres per hour. As a direct result of the tropical storm, the winds can demolish houses across whole towns and villages, destroy infrastructure, such as electricity power lines, and wide out crops. The amount of destruction will depend on the storm’s strength and how well people and property are protected.</p>
+<p>Flooding is caused by the heavy rain and storm surges. Storm surges can be up to five metres and are driven by the wind pushing seawater onto the coastline. Heavy rainfall can be up to 500 millimetres falling with 24 hours. The cause of death for the majority of victims is due to flooding, which can be made worse when aid is hampered if roads are flooded.</p>
+<p><strong>Secondary Effects</strong></p>
+<p>Some effects of tropical storms occur later and indirectly as a result of the tropical storm itself. Torrential rain can also trigger landslides, causing further devastation. Furthermore, water supplies can be contaminated with seawater, sewage, and industrial waste, which increase the risk of waterborne diseases such as cholera.</p>
+<p><strong>Immediate Responses</strong></p>
+<p>As tropical storms can generally be predicted, warning systems provide crucial information regarding strong wind, heavy rain, and storm surges, which are broadcast to the public. This allows vital time to prepare and protect property.</p>
+<p>A common immediate response for predicted disasters is evacuation, to higher ground (away from the potential impact of storm surges) or even to emergency storm shelters. Shelter provided by public buildings, or tents provided by international aid, are also necessary where homes are extensively damaged or even destroyed.</p>
+<p>Distributing emergency food and water is essential for survivors in the aftermath of a tropical storm. High-income countries (HICs) are more likely to have the resources available to do this, though during large-scale disasters international help is often necessary and welcomed. Aid may be hindered if roads have become blocked by debris or fallen trees, or flooded. Equally, if there is large-scale devastation, it can take longer for aid to reach where it is needed, especially in more remote locations.</p>
+<p><strong>Long-Term Responses</strong></p>
+<p>Governments, non-governmental organisations (NGOs), and charities aim for sustainable development after the initial relief effort has saved lives. Projects range from repairing damage to existing buildings, infrastructure, and businesses, to ensuring the country is capable of managing a future hazard by investing in methods of protection and prediction of tropical storms, such as a new early-warning system for storm surges or new sea defences. The speed to start and complete long-term responses will depend on how much destruction was caused, the wealth of the country to pay for the work, and the help available from other countries, organisations, and charities.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="weather-hazards.assets/Screenshot 2026-07-11 at 19.03.59.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-11 at 19.03.59.png</figcaption>
+</figure>
+</div>
+<p><strong>Measuring Tropical Storms</strong></p>
+<p>Tropical storms are measured using the Saffir-Simpson hurricane wind scale. This scale was updated in 2012 and is now based on wind speed, which is considered easier to understand (previously, storm surge, flooding impact, and central pressure were included, but surges and flooding are influenced too much by local conditions). The higher the category scale, the higher the intensity of the tropical storm.</p>
+</section>
+<section id="typhoon-haiyan" class="level4">
+<h4 class="anchored" data-anchor-id="typhoon-haiyan">Typhoon Haiyan</h4>
+<p><strong>Primary Effects</strong></p>
+<blockquote class="blockquote">
+<ul>
+<li>6,190 people died.</li>
+<li>14.1 million people affected, of which 4.8 million already lived in poverty.</li>
+<li>$12 billion overall damage.</li>
+<li>Over 1 million farmers and 600,000 hectares of agricultural land affected.</li>
+<li>1.1 million tonnes of crops destroyed.</li>
+<li>1.1 million houses damaged.</li>
+<li>4.1 million people homeless.</li>
+</ul>
+</blockquote>
+<p>On 8 November 2013 at 4:40, a category 5 typhoon struck the Philippines. Typhoon Haiyan, also known as Typhoon Yolanda, originated in the northwest Pacific Ocean. It was incredibly powerful, with recorded wind speeds of up to 314 kilometres per hour.</p>
+<p>The strong winds battered people’s homes and even the evacuation centre. Those made homeless were mainly in the Western and Eastern Visayas. Power was interrupted, the airport was badly damaged, and roads were blocked by trees and debris. Leyte and Tacloban had a five-metre storm surge, and 400 millimetres of heavy rainfall flooding one kilometre inland. 90% of the city of Tacloban was destroyed.</p>
+<p>Coconut, rice, and sugarcane production made up 12.7% of the Philippines’ GDP before the typhoon. The harvest season had just ended before it struck, but rice and seed stocks were lost in the storm surges. The damage to rice cost $53 million and 75% of farmers and fishers lost their income. The UN totalled the recovery costs for agriculture and fishing at $724 million.</p>
+<p><strong>Secondary Effects</strong></p>
+<p>An oil barge ran aground at Estancia, causing an 800,000 litre oil leak. Most of this washed ashore, contaminating ten hectares of mangroves. Looting was rife as survivors fought for food and supplies. Eight deaths were reported in a stampede for rice supplies. By 2014, rice prices had risen by 11.9%.</p>
+<p>The flooding caused surface and groundwater to be contaminated with seawater, chemicals from industry and agriculture, and sewage systems. This meant fishing had to stop in Estancia. The likelihood of infectious diseases spreading increased.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="weather-hazards.assets/Screenshot 2026-07-11 at 19.29.28.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-11 at 19.29.28.png</figcaption>
+</figure>
+</div>
+<p><strong>Immediate Responses</strong></p>
+<p>The president televised a warning. The authorities evacuated 800,000 people. Many sought refuge in an indoor stadium in Tacloban. Although this had a reinforced roof, they died when it was flooded. The government sent out essential equipment and medical supplies. In one region, these supplies were washed away.</p>
+<p>Emergency aid supplies arrived three days later by plane once the main airport reopened. It was a week before power was fully or partially restored. Within two weeks, over 1 million food packs and 250,000 litres of water were distributed. A curfew was imposed two days after the typhoon to reduce looting.</p>
+<p>33 countries and international organisations pledged help and sent rescue operations. Celebrities, such as the Beckhams, and large multinational organisations, such as Coca-Cola, Walmart, Apple, and FIFA, donated and used their influence to raise awareness and encourage public donations. Over $1.5 billion was pledged in foreign aid.</p>
+<p><strong>Long-Term Responses</strong></p>
+<p>In July 2014, the Philippine government declared it was working towards long-term recovery, ‘building back better’ so that buildings would not just be rebuilt, but upgraded and therefore future-proof. The government also has:</p>
+<ul>
+<li>A ‘no build zone’ along the coast in Eastern Visayas, which was later changed to a ‘no dwelling zone’ so commercial buildings can be built.</li>
+<li>A new storm-surge warning system.</li>
+<li>Replanted mangroves.</li>
+<li>Plans to build the Tacloban-Palo-Tanauan Road Dike.</li>
+</ul>
+<p>Restoring previous livelihoods has been hard, especially for farmers and fishers. It is expected to take five to ten years for new coconut trees to grow and bear fruit. Rebuilding permanent homes was also slow, with 100,000 families still in temporary accommodation in 2015.</p>
+</section>
+<section id="monitoring-tropical-storms" class="level4">
+<h4 class="anchored" data-anchor-id="monitoring-tropical-storms">Monitoring Tropical Storms</h4>
+<p>Monitoring tropical storms allows predictions to be made which can save lives and reduce damage. The following explains some of the ways in which they are monitored.</p>
+<p><strong>Satellites</strong></p>
+<p>There is a classic cloud pattern associated with tropical storms that satellites monitor. In 1997, it was accidentally discovered that the appearance of rainclouds which reach approximately 16 kilometres in altitude are more likely to indicate that a tropical storm will intensify within 24 hours. Seven years later, the Global Precipitation Measurement satellite was launched. It monitors precipitation every three hours between latitudes 65° north and south of the equator to identify the high-altitude rainclouds.</p>
+<p><strong>Aircraft</strong></p>
+<p>A plane first flew purposely into a hurricane in 1943 to make observations. Now, specially equipped aircraft frequently fly through tropical storms at 10,000 feet to collect air pressure, rainfall, and wind speed data. They release dropsondes (sensors) which send measurements every second by radio, back to the aircraft.</p>
+<p>The US National Aeronautics and Space Administration (NASA) monitors weather patterns across the Atlantic using two unmanned aircraft called Global Hawk drones. On-board radar and microwaves help scientists to understand more about the formation of tropical storms to improve forecasting models.</p>
+</section>
+<section id="prediction-of-tropical-storms" class="level4">
+<h4 class="anchored" data-anchor-id="prediction-of-tropical-storms">Prediction of Tropical Storms</h4>
+<p>All available weather data are fed into supercomputers which run models to predict the path and intensity of tropical storms. In the following cases, this has had some success:</p>
+<ul>
+<li>In 2013, the National Oceanic and Atmospheric Administration (NOAA) developed two new supercomputers. In 1992, the location of a tropical storm, predicted with three days’ warning, could be wrong by 480 kilometres. Supercomputers can now give five days’ warning and a more accurate location within 400 kilometres.</li>
+<li>The National Hurricane Centre in Florida predicts a tropical storm’s path and intensity for up to seven days using a ‘track cone’. The cone shape allows for error with the unpredictable behaviour of the tropical storm, especially when it hits land. Around 70% of tropical storms occur within the predicted cone.</li>
+<li>In 2013, Cyclone Phailin in India was successfully predicted. As many as 1.2 million people were evacuated. 21 people died. A further 23 died in flash flooding after. Yet in 1999, a similar cyclone hit the same area and more than 10,000 lives were lost.</li>
+<li>National Hurricane Centres around the world issue early warnings so people have time to prepare to evacuate - but some may not bother. Additionally, evacuation is costly and time-consuming, particularly if the path of the tropical storm does not actually pass the area in which they live.</li>
+</ul>
+</section>
+<section id="protection-from-tropical-storms" class="level4">
+<h4 class="anchored" data-anchor-id="protection-from-tropical-storms">Protection from Tropical Storms</h4>
+<p>Buildings have areas of weakness which can be reinforced to reduce damage caused by the forceful winds of tropical storms. This is called mitigation. In the USA, the Federal Emergency Management Agency (FEMA) advises homeowners to:</p>
+<ul>
+<li>Install hurricane straps (galvanised metal) between the roof and walls.</li>
+<li>Install storm shutters on windows.</li>
+<li>Install an emergency generator.</li>
+<li>Tie down windborne objects such as garden furniture.</li>
+<li>Reinforce garage doors.</li>
+<li>Remove trees close to buildings.</li>
+</ul>
+<p>With the fierce storm surges and flooding that occur in tropical storms, salt marshes, wetlands, and mangroves can protect against storm surges by reducing the waves’ energy. Additionally, trees reduce wind energy and trap debris, which can cause damage - although trees can cause devastation too, if uprooted near buildings and infrastructure. Another way to protect land is to ensure that low-lying areas are not built on. Coastal flood defences such as levees and flood walls reduce the impact of storm surges as they hold back the seawater.</p>
+</section>
+<section id="planning-reducing-risks" class="level4">
+<h4 class="anchored" data-anchor-id="planning-reducing-risks">Planning Reducing Risks</h4>
+<p>American National Hurricane Preparedness Week in May aims to encourage people to plan what they need to have and do in the event of a tropical storm. Advice includes:</p>
+<ul>
+<li>Preparing disaster supply kits.</li>
+<li>Having fuels in vehicles.</li>
+<li>Knowing where official evacuation shelters are.</li>
+<li>Storing loose objects.</li>
+<li>Planning with family what to do.</li>
+</ul>
+</section>
+<section id="extreme-weather-hazards-in-the-uk" class="level4">
+<h4 class="anchored" data-anchor-id="extreme-weather-hazards-in-the-uk">Extreme Weather Hazards in the UK</h4>
+<p>Communities in the UK experience many different kinds of extreme weather. It is the damage done to societies that makes these events hazardous. You may have personal experience of the main types of weather hazard: storms, flooding, drought, and extreme cold weather.</p>
+<p><strong>Storm Events</strong></p>
+<p>The UK is regularly hit by depressions, which bring very heavy rain and trigger river floods. They can cause great storm damage, especially to the west coast of the UK. A cluster of strong depressions was responsible for widespread wind damage in late 2013. During Storm Ali, in September 2018, 220 km/hour winds killed two people, felled trees, and left 70,000 homes without power in Scotland. Subsequent storms brought further death and disruption, notably in the week before Christmas, when Storm Deirdre left travellers stranded at airports.</p>
+<p>On top of storms, the UK can also experience tornadoes. A tornado is a rotating column of spiralling air whose formation is triggered by strong heating of the ground. In 2005, a tornado caused 19 injuries and damage costing £40 million in Birmingham. It was the worst tornado event in recent decades.</p>
+<p><strong>Flooding</strong></p>
+<p>Often, flooding is caused by heavy or persistent rainfall, or strong waves brought by a depression.</p>
+<p>Flooding may also trigger landslides as a secondary hazard. At Ockley in southern England, in 2013, more than 40 metres of a major railway embankment collapsed after heavy rainfall. This brought weeks of disruption for London commuters and financial costs for their employers.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="weather-hazards.assets/Screenshot 2026-07-12 at 11.13.15.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-12 at 11.13.15.png</figcaption>
+</figure>
+</div>
+<p><strong>Droughts and Heatwaves</strong></p>
+<p>Drought is defined as an extended period of low or absent rainfall relative to the expected average for a region. In the UK, this means 15 consecutive days with less than 0.2 millimetres of rain on any one day. Beyond this point, there may be insufficient moisture for average crop production, particularly if there are low water reserves in reservoirs. Drought may coincide with a heatwave.</p>
+<p>The longest drought on record in the UK occurred over an 18-month period in 1975 and 1976. In Cheltenham, the temperature exceeded 32°C for seven successive days (a record that still stands). In recent years, drought conditions struck parts of the UK in 2003, 2006, 2012, 2018, 2019, and 2022. The 2003 heatwave affected large parts of Europe, where it was linked with up to 70,000 deaths. The 2022 heatwave brought the highest temperature ever recorded in the UK: 40.3°C in Coningsby, Lincolnshire.</p>
+<p><strong>Extremes of Cold Weather</strong></p>
+<p>The winters of 1946-47, 1962-63, and 1978-79 were exceptionally cold. Other unusually cold winters include 2010-11 and 2014-15. Cold conditions take over if depressions are not passing over the UK as usual. Weather risks include:</p>
+<ul>
+<li><strong>Frost</strong>: Crops and cattle may not survive extremes of around -10°C.</li>
+<li><strong>Freezing Conditions</strong>: Over 17,000 trains were cancelled in January 2014 because of freezing conditions.</li>
+<li><strong>Blizzard Conditions</strong>: Transport grinds to a halt, creating costly airline delays.</li>
+</ul>
+</section>
+<section id="rainfall-and-flooding-in-cumbria-2015" class="level4">
+<h4 class="anchored" data-anchor-id="rainfall-and-flooding-in-cumbria-2015">Rainfall and Flooding in Cumbria (2015)</h4>
+<p>Scientists say the floods that hit northern England during Storm Desmond in December 2015 were the most extreme in 600 years, based on the strength of the floodwaters. At Honister Pass in Borrowdale, 341 millimetres of rain fell in just 24 hours, setting a new record for the UK.</p>
+<p>More than 4,000 homes were affected by river flooding and surface water flooding in the settlements of Kendal, Carlisle, Appleby, Keswick, and Cockermouth. The cause was a very deep Atlantic depression called Storm Desmond. Many places received over one month’s worth of precipitation in just two days, on 5 and 6 December. Wind speeds reached 220 km/hour in upland areas.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="weather-hazards.assets/Screenshot 2026-07-12 at 11.21.58.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-12 at 11.21.58.png</figcaption>
+</figure>
+</div>
+<p>Storm Desmond was just part of a longer period of unusually warm, wet, and stormy weather during the winter of 2015-16. Warm conditions in the North Atlantic Ocean helped feed moisture-laden air and storms towards the UK, following a stronger-than-normal jet stream. As Storm Desmond travelled north-eastwards over the mountains of Cumbria, large quantities of rainfall were released. Cumbria had already received prolonged heavy rainfall before the arrival of Storm Desmond, due to previous storms. The soil was therefore already very wet and new rainfall could not soak in. It flowed straight down the steep slopes of the Lake District into its rivers.</p>
+<p><strong>Environmental, Economic, and Social Impacts</strong></p>
+<p>A range of harmful short-term and long-term impacts were experienced throughout Cumbria immediately, during, and after the storm and floods. Occasionally, there were positive effects too.</p>
+<ul>
+<li><strong>Environmental</strong>: Over 100 bridges were damaged, including 600-year-old Earmont Bridge. The slopes of Helvellyn collapsed, damaging the A591 road. In Carlisle, home to 110,000 people, the River Eden broke its banks after reaching a record flow level. Widespread landslides and riverbank erosion led to the deaths of many cattle in rural areas.</li>
+<li><strong>Economic</strong>: Disruption to the rail and road network meant people could not work (the village of Braithwaite was cut off completely). There were longer-term economic costs too. Hundreds of businesses in Allerdale and Carlisle remained closed for over a year. According to Cumbria County Council, the recovery cost £500 million and the insurance bill reached £1.3 billion.</li>
+<li><strong>Social</strong>: More than 700 families were unable to return to their homes for around two years. Many people experienced great stress and reduced mental wellbeing due to their life-changing losses. Positively, however, some communities were strengthened by the shared experience of struggle and recovery. This is called community cohesion.</li>
+</ul>
+</section>
+<section id="risk-management-of-extreme-weather" class="level4">
+<h4 class="anchored" data-anchor-id="risk-management-of-extreme-weather">Risk Management of Extreme Weather</h4>
+<p><strong>Cumbria</strong></p>
+<p>Storm Desmond formed part of the wettest and stormiest three-month period in the UK since 1910. Lasting from November 2015 to January 2016, conditions were unusually warm too. Rivers across much of the country flooded for extended periods. This all followed severe flooding of southern England in the winter of 2013-14 and of Cumbria previously in 2009. The evidence suggests that flood risk may be increasing due to climate change.</p>
+<p>Since 2016, the UK government has provided over £150 million to support recovery in Cumbria. In the short-term, government money was used as emergency funding for households and businesses, and for repairing roads and bridges, including Earmont Bridge and the A591. The rest of the money has been spent on long-term strategies to help prepare Cumbria for flooding in the future.</p>
+<ul>
+<li>Most importantly, flood defences have been strengthened throughout the region. In Carlisle, work has been carried out to raise flood embankments, and to strengthen and repair flood walls. The aim is to protect the city from flood levels equivalent to those that were observed in Storm Desmond. In Kendal, where 2,000 homes were flooded, £24 million has been found for new flood defences.</li>
+<li>Affordable flood insurance has been available for households across Cumbria.</li>
+<li>To make individual homes more resilient, a £5,000 grant was given to every flooded household, to help protect that home better in the future.</li>
+<li>In Keswick, some badly damaged houses were knocked down and rebuilt altogether.</li>
+<li>A decision was made to raise the height of the replacement buildings by 1 m to offer greater future flood protection, helping make people feel safer.</li>
+<li>Despite this, some floodplain residents in Keswick want to move away but cannot because property valued have dropped - not many people living in other places want to move to an area that has repeated suffered major flooding.</li>
+</ul>
+<p>The Environment Agency (EA) continues to play an important role in Cumbria, providing residents with improved flood warning information. This increases safety by giving people more time to evacuate and to protect their own properties (by closing windows or placing sandbags against doors, for instance). The EA website gives clear, visual information about the severity of expected storms and floods. Many people in the region have also asked the EA to send future flood warning messages directly to their phones.</p>
+<p><strong>Future Management</strong></p>
+<p>In response to the UK’s major hydro-meteorological hazards, a range of ‘top-down’ actions are sometimes taken to protect communities. There are ‘bottom-up’ actions to consider too - personal actions people take to increase their human resilience to hazards.</p>
+<p>Some bottom-up steps are focused on reducing individual exposure to harm. In the last few years, some risks have been lessened by communication via social media like Facebook and WhatsApp. During winter storms, railway companies tweet information to customers who, in turn, retweet them to others. That way, people have time to change their route to work or can choose to return home. Some passengers even tweet pictures of fallen trees to the railway companies in order to alert them to damage.</p>
+<p>Additionally, some homeowners in flood-prone areas ‘future-proof’ their homes by very sensibly having stone tiles rather than carpets in their ground floor and basement rooms. They know that although their insurance policy will cover any damage to carpets, it could take a very long (and stressful) time to get the problem sorted - especially if the insurance companies are dealing with thousands of similar claims.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="weather-hazards.assets/Screenshot 2026-07-12 at 11.48.10.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-12 at 11.48.10.png</figcaption>
+</figure>
+</div>
+</section>
+<section id="storm-frequency-in-the-uk" class="level4">
+<h4 class="anchored" data-anchor-id="storm-frequency-in-the-uk">Storm Frequency in the UK</h4>
+<p>A range of data suggests that the Earth’s climate is currently warming and changing. The rate of change is unprecedented in historical terms, which is why the majority scientific viewpoint is that humans are to blame.</p>
+<p>The Intergovernmental Panel on Climate Change (IPCC) of the United Nations has warned that temperatures could increase by several degrees during this century. A warmer world will be one where more evaporation takes place over the oceans - and what goes up, most ultimately come down. Climate change scientists therefore believe that rainfall patterns are likely to change in the UK as the world’s oceans warm, and are in fact doing so already.</p>
+<p>There is a great natural variability in how much rain falls in any month from year to year. One interpretation of these data is that there has been an increase in extreme winter rainfall since the 1980s. The reason for this is increased warning of the Atlantic Ocean during the same period. As a result, rain-bearing depressions gain more energy and moisture.</p>
+<p>Some weather experts at the UK’s Hadley Centre for Climate Prediction and Research say the increased incidence of rain-bearing storms since the 1980s is in line with global climate change predictions. Recent storms and floods may already have ‘human fingerprints’ on them.</p>
+<p><strong>Temperature Record</strong></p>
+<p>UK temperatures have increased by about 1°C since 1980. There certainly appears to be an upward trend beginning with 1976, the year of the famous drought. However, high temperatures alone do not cause drought; there must also be rainfall deficiency. Not all of the temperature spikes correspond with a period of drought. IPCC scientists admit that future rainfall trends for a warming world are hard to predict, as there are so many variables to consider.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="weather-hazards.assets/Screenshot 2026-07-12 at 11.53.32.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-12 at 11.53.32.png</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="weather-hazards.assets/Screenshot 2026-07-12 at 11.53.40.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-12 at 11.53.40.png</figcaption>
+</figure>
+</div>
+<p><strong>Future Extreme Weather</strong></p>
+<p>Some scenarios suggest a global average temperature rise of up to 4°C in the 21st century. Several agencies, including the Environment Agency and the Met Office, believe that if this happens, the UK could be faced with warmer and wetter winters. There may be more rain-bearing depressions affecting all parts of the UK, not just northern regions. The risk of extreme flooding and high wind speeds will probably increase.</p>
+<p>There are also long-term cyclical changes in the temperature of the Atlantic Ocean and the position of the jet stream. The Atlantic Ocean was relatively warm between 1931 and 1960, before cooling from 1961 to 1990. Since then, it has warmed again. These changes may be part of a cycle that is happening independently of global warming.</p>
+<p>Taking the highest scenario, a global average temperature rise of 4°C would cause widespread melting of land and sea ice in the Arctic. Colder water would pour into the North Atlantic, with unknown effects for the movement of the air masses and ocean currents that regulate the UK’s climate. In a warmer world, the Uk could be left facing more extremes of cold weather.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="weather-hazards.assets/Screenshot 2026-07-12 at 11.57.35.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-12 at 11.57.35.png</figcaption>
+</figure>
+</div>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© 2026 Beyond the Map · Exploring places. Understanding the world.</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

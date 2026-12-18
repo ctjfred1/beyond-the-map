@@ -18,7 +18,7 @@ page-layout: full
   </div>
 </div>
 
-<div style="max-width: 1100px; margin: 72px auto 96px; padding: 0 28px;">
+<div style="max-width: 1100px; margin: 72px auto 64px; padding: 0 28px;">
   <p style="text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.78rem; color: #6c7570; margin-bottom: 10px;">Featured Itineraries</p>
   <h2 style="margin-top: 0; margin-bottom: 36px; color: #1d3129;">Recent &amp; Upcoming Trips</h2>
 
@@ -58,6 +58,49 @@ page-layout: full
 
   <div style="margin-top: 36px; text-align: right;">
     <a href="travel.html" style="color: #1d3129; font-weight: 600; text-decoration: none; border-bottom: 1px solid #1d3129; padding-bottom: 2px;">View all itineraries →</a>
+  </div>
+</div>
+
+<div style="max-width: 1100px; margin: 0 auto 96px; padding: 0 28px;">
+  <p style="text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.78rem; color: #6c7570; margin-bottom: 10px;">Study &amp; Revision Hub</p>
+  <h2 style="margin-top: 0; margin-bottom: 36px; color: #1d3129;">Geography Notes by Key Stage</h2>
+
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
+
+    <a href="geography/ks3/index.html" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; border-radius: 8px; overflow: hidden; border: 1px solid rgba(29, 49, 41, 0.12); background: #fff;">
+      <div style="padding: 28px 24px; background: linear-gradient(135deg, #1d3129 0%, #2d463c 100%); color: #f8f6f1;">
+        <p style="margin: 0 0 8px; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85;">Key Stage 3</p>
+        <h3 style="margin: 0; font-size: 1.45rem; color: #f8f6f1;">Foundations</h3>
+      </div>
+      <div style="padding: 20px 24px 24px; flex: 1;">
+        <p style="margin: 0; color: #434d48; line-height: 1.55;">Core physical and human chapters covering development, rivers, coasts, ecosystems, population, and global regions.</p>
+      </div>
+    </a>
+
+    <a href="geography/gcse/index.html" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; border-radius: 8px; overflow: hidden; border: 1px solid rgba(29, 49, 41, 0.12); background: #fff;">
+      <div style="padding: 28px 24px; background: linear-gradient(135deg, #243b32 0%, #3d594d 100%); color: #f8f6f1;">
+        <p style="margin: 0 0 8px; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85;">GCSE Geography</p>
+        <h3 style="margin: 0; font-size: 1.45rem; color: #f8f6f1;">Exam Notes</h3>
+      </div>
+      <div style="padding: 20px 24px 24px; flex: 1;">
+        <p style="margin: 0; color: #434d48; line-height: 1.55;">Paper 1, Paper 2, and Paper 3 notes covering natural hazards, living world, UK landscapes, urban issues, and resources.</p>
+      </div>
+    </a>
+
+    <a href="geography/a-level/index.html" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; border-radius: 8px; overflow: hidden; border: 1px solid rgba(29, 49, 41, 0.12); background: #fff;">
+      <div style="padding: 28px 24px; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%); color: #f8f6f1;">
+        <p style="margin: 0 0 8px; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85;">A-Level Geography</p>
+        <h3 style="margin: 0; font-size: 1.45rem; color: #f8f6f1;">Systems &amp; Debates</h3>
+      </div>
+      <div style="padding: 20px 24px 24px; flex: 1;">
+        <p style="margin: 0; color: #434d48; line-height: 1.55;">In-depth notes on coastal systems, water and carbon cycles, changing places, migration, borders, oceans, and hazardous earth.</p>
+      </div>
+    </a>
+
+  </div>
+
+  <div style="margin-top: 36px; text-align: right;">
+    <a href="geography.html" style="color: #1d3129; font-weight: 600; text-decoration: none; border-bottom: 1px solid #1d3129; padding-bottom: 2px;">View geography hub →</a>
   </div>
 </div>
 ```

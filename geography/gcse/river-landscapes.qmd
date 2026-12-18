@@ -1,0 +1,437 @@
+---
+title: "River Landscapes"
+---
+
+# River Landscapes
+
+A river carries excess water on land, mainly from precipitation, to the sea. Along its journey to the sea, fluvial (river) processes of erosion, transport, and deposition take place, helping to shape the river's channel and its valley. The channel is the groove through which a river flows, and consists of its banks and bed.
+
+#### Erosion
+
+Fluvial erosion is the process by which a river wears away the land. The ability of a river to erode depends on its velocity. Erosion takes place in four ways: hydraulic action, abrasion, solution, and attrition.
+
+**Hydraulic Action**
+
+This is when the sheer force of fast-flowing water hits the river banks and river bed and forces water into cracks. This compresses air in the cracks. Repeated changes in air pressure weaken the channel. Hydraulic action is responsible for vertical erosion in the upper course of a river making the valley deeper. In the lower course, it contributes to lateral erosion of the banks, especially when fast-flowing water hits the outside bend of a meander, changing the course of the river.
+
+Erosion affects both the bed and banks of a river channel, causing vertical and lateral erosion.
+
+- Vertical erosion is the deepening of the river bed, mostly by hydraulic action. It is most evident in the upper course of a river. Here, what little energy the river has left over after overcoming friction is used to deepen its channel.
+- Lateral erosion is 'sideways' erosion. It wears away the banks of the river. This is most evident in the lower course of a river.
+
+![Screenshot 2026-07-16 at 11.55.55.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2011.55.55.png)
+
+**Abrasion**
+
+This is also called corrasion. Small boulders and stones may scratch and scrape their way down a river during transport, thereby wearing down the river banks and bed. Stone which have fallen into the channel quite recently will be angular and have sharp, jagged edges. These are particularly effective tools of abrasion. Ongoing abrasion is responsible for both vertical erosion and lateral erosion of the channel.
+
+**Solution**
+
+This is also called corrosion. Solution refers to the dissolving of rocks such as chalk and limestone. Rivers travelling over these rocks will erode them in this way.
+
+**Attrition**
+
+Attrition affects a river's load. When stones first enter a river, they will be jagged and angular. As they are transported downstream, stones collide with each other and also with the river banks and bed. This gradually knocks off the stones' jagged edges so they become smooth and more rounded. Some collisions may cause a stone to smash into several smaller stones. These re-sized stones will be further smoothed and rounded on their journey to the sea.
+
+#### Transportation
+
+Fluvial transport is the process by which a river carries its load. Load differs in size, from large, angular boulders in the upper course, to fine, suspended silt in the lower course. Load mostly comes from material that has weathered and tumbled down the hillside, though some also comes from eroded river banks.
+
+![Screenshot 2026-07-16 at 11.59.54.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2011.59.54.png)
+
+#### Deposition
+
+Fluvial deposition is how a river drops its load. The material deposited is called sediment. The bigger the load particle, the greater the velocity needed to keep it moving. When velocity falls, large boulders are the first to be deposited. The finest particles are deposited last. This explains why mountain streams have boulders along their bed, while close to the river's mouth there is only fine silt. Along its course, a river will deposit its load wherever the velocity falls, where the river enters a sea or lake. It will also deposit more of its load during drought, when less water flows. The Hjulstrom Curve shows the different critical velocities at which erosion, transport, and deposition occur.
+
+![Screenshot 2026-07-16 at 12.02.07.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2012.02.07.png)
+
+#### Long Profile of a River
+
+![Screenshot 2026-07-16 at 12.08.53.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2012.08.53.png)
+
+A river is nature's way of removing excess water from the land. As it does so, it changes the landscape and creates landforms. The area drained by a river and its tributaries is called a river basin or a drainage basin.
+
+A long profile shows the gradient of a river as it journeys from source to mouth. The source of a river is where it starts, and the mouth is where it reaches the sea. The River Severn travels 354 km from its source in the Plynlimon Hills in the Cambrian Mountains to its mouth in the Bristol Channel.
+
+A river tries to achieve a smooth curve in order to reach its base level at the sea. This is called a graded long profile. The gradient of the River Severn falls steeply at first, then becomes concave and then almost flat.
+
+![Screenshot 2026-07-16 at 12.09.55.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2012.09.55.png)
+
+**Changing Long Profile**
+
+![Screenshot 2026-07-16 at 12.09.20.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2012.09.20.png)
+
+**Discharge and Velocity**
+
+Discharge is the volume of water passing through a given point on the river. It is measured in cubic metres per second (cumecs). Discharge = velocity x cross-sectional area. Discharge increases downstream as tributary streams join the main river and add their volumes of water to it.
+
+The average velocity of a river increases along its course. Despite the steep descent in the upper course, it is the lower course which has the greatest velocity. Velocity depends on how much water comes into contact with the channel's banks and bed. In the upper course, a small channel means there is much friction. So, despite the steep slope, velocity is low. Conversely, in the broad, deep channels of the lower course, less water is in contact with the bed and banks, so velocity is much higher. This is because speed is boosted by the additional discharge from all the tributaries.
+
+#### Cross-Profiles of a River
+
+A cross-profile is a section taken sideways across a river channel or valley.
+
+- A channel cross-profile only includes the river.
+- A valley cross-profile includes the channel, the valley floor, and the slopes up the sides of the valley.
+
+**Channel Cross-Profile**
+
+- In the upper course, the river erodes its bed by hydraulic and abrasive action. As the river travels downstream, it is joined by a number of tributaries. These increase the volume of water which gives the river kinetic energy, a higher velocity, and thus more erosive power. This allows it to cut a much deeper channel with increased distance downstream.
+- The channel becomes wider downstream because, as the gradient becomes less steep, there is less vertical erosion. By the time the river is in the middle course, lateral (sideways) erosion is dominant. This erodes the river banks, which makes the channel wider.
+
+![Screenshot 2026-07-16 at 12.15.57.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2012.15.57.png)
+
+**Valley Cross-Profile**
+
+![Screenshot 2026-07-16 at 12.16.43.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2012.16.43.png)
+
+In the upper course, there is a steep, V-shaped cross-profile. Vertical erosion by the river is the dominant process operating in the valley. This creates a slope that weathered material from the valley sides can fall down. On reaching the river, this material is removed. Rivers tend to have their source in upland areas, which means the rock is harder. The valley sides are therefore not broadened out much by weathering and erosion so slopes remain steep.
+
+In the middle course, the river is flowing through lower country. The gradient is less steep, so the river begins to bend and erode laterally (sideways) into the valley sides. This broadens out the valley. In addition to this, the rate of weathering increases on the softer rocks of the valley sides. As the river uses more energy in lateral erosion, it is not able to remove all of the weathered material, so this builds up the valley floor to give it a more gentle profile.
+
+In the lower course, the river is passing through low-lying country. Deposition from floods builds up the flood plain, and widens the valley.
+
+#### Interlocking Spurs
+
+Interlocking spurs are projections of high land that alternate from either side of a valley and project into the valley floor, formed by fluvial erosion. They are found in the upper course of a river where rocks are hard, like in the Afon Dulas Valley, a tributary valley of the River Severn. Notice the zip-like interlocking nature of the hillsides, the very narrow valley floor with its winding river, and how the river takes up most of the valley floor.
+
+**Characteristics**
+
+- A steep gradient.
+- Convex slopes.
+- Project from alternate sides of the valley.
+- Separated by a narrow valley floor mostly taken up by the river channel.
+- Sometimes wooded.
+- May have scree slopes.
+
+![Screenshot 2026-07-16 at 12.21.58.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2012.21.58.png)
+
+#### Rapids
+
+Rapids are fast-flowing, turbulent sections of a river where the river bed has a relatively steep gradient, usually in the upper course. The ability of a river to erode its bed depends on the river's energy.
+
+It also depends on the degree of hardness of the bedrock. In some cases, there may be vertical bedding, whereby alternate bands of hard and soft rock cross the channel. Differential erosion will occur, as soft rock is more easily eroded than hard rock. This makes the river bed uneven and the river's flow becomes turbulent, resulting in 'white water' sections typical of rapids. The River Severn has rapids just south of the Ironbridge Gorge.
+
+![Screenshot 2026-07-16 at 12.23.52.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2012.23.52.png)
+
+#### Waterfalls
+
+A water is where water falls down a vertical drop in the channel, usually from a considerable height. The River Severn itself does not have a waterfall, although the Water Break-its-Neck waterfall on one of its tributaries is sometimes referred to as the River Severn Waterfall.
+
+![Screenshot 2026-07-16 at 12.25.06.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2012.25.06.png)
+
+![Screenshot 2026-07-16 at 12.25.26.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2012.25.26.png)
+
+#### Gorges
+
+A gorge is a narrow, steep-sided valley, with bare, rocky walls. A gorge of recession is a gorge found immediately downstream of a waterfall. Gorges may be classed as either channels of valley landforms. Although the River Severn does have a gorge at Ironbridge, which displays some of these characteristics, it was primarily formed as a glacial overflow channel, so cannot be used as an example of fluvial (river) erosion.
+
+**Characteristics**
+
+- Very narrow valley.
+- Very steep, high valley sides.
+- Located immediately downstream of a waterfall.
+- River channel takes up most, if not all, of the valley floor.
+- Turbulent, fast-flowing white water.
+- Many areas of bare rock on valley sides.
+- Boulders litter the river bed.
+
+**Formation**
+
+As the waterfall retreats upstream, it leaves a steep-sided valley downstream which is called a gorge. Every time the overhanging cap rock breaks off, the waterfall retreats and the gorge grows longer.
+
+![Screenshot 2026-07-16 at 12.29.05.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2012.29.05.png)
+
+#### Meanders
+
+A meander is a bend in a river. The River Severn has many meanders; some of which have carved out huge loops. The centre of Shrewsbury is inside one of these large loops.
+
+![Screenshot 2026-07-16 at 12.30.27.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2012.30.27.png)
+
+**Formation**
+
+In the early stages of meander formation, water flows slowly over shallow areas (riffles) in the riverbed and fast through deep sections (pools). This eventually sets in motion a helicoidal flow that corkscrews across from one bank to another. This starts the erosion and deposition processes which continuously shape a meander.
+
+- Fast-flowing water on the outside bank causes lateral erosion through abrasion and hydraulic action, which undercuts the bank and forms a river cliff (the point of maximum erosion is slightly downstream of the mid-point of the loop).
+- Helicoidal flow is a corkscrew movement. The top part of the flow hits the outside bank and erodes it. The flow then 'corkscrews' down to the next inside bend, where it deposits its load as friction slows the flow.
+- Fast flow causes vertical erosion on the outside bend. This deepens the river bed, resulting in an asymmetrical cross-profile.
+- Sand and pebbles are deposited on the inside bank where the current is slower, forming a gentle slip-off slope.
+
+A sinuous river is one with many meanders. The loops increase in size as erosion continues on the outside bank and deposition continues on the inside bank. As meanders grow, they move or migrate over the floodplain. A river today may have been in a completely different part of the valley in the past.
+
+#### Oxbow Lakes
+
+An oxbow lake is a small, horseshoe-shaped lake that is located several metres from a fairly straight stretch of river in its middle and lower courses. These landforms may be seen near Welshpool on the River Severn.
+
+![Screenshot 2026-07-16 at 12.34.31.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2012.34.31.png)
+
+![Screenshot 2026-07-16 at 12.34.41.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2012.34.41.png)
+
+#### Levees
+
+Levees are naturally raised river banks found on either or both sides of a river channel that is prone to flooding. The lower course of the River Severn has many levees, such as those at Minsterworth near Gloucester.
+
+Levees typically:
+
+- Have raised river banks (about 2 to 8 metres high in the UK).
+- Are composed of gravel, stones, and alluvium.
+- Have grading of sediments with the coarsest closest to the river channel.
+- Are steep-sided, but steeper on the channel side than on the land side.
+- Have a fairly flat top, naturally covered by grass so often used as a footpath, for example the Severn Way.
+
+**Formation**
+
+When a river bursts its banks, friction with the land reduces velocity and causes deposition. Heavy sediment is deposited closest to the river. The size of sediment then becomes progressively smaller with increased distance from the river. With each successive flood, the banks are built up higher.
+
+Although it may seem that levees may make it more difficult for the river to flood next time, this is not the case. This is because over time the bed of the river develops a thicker layer of sediment, which raises the river in its channel.
+
+![Screenshot 2026-07-16 at 12.38.13.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2012.38.13.png)
+
+#### Flood Plain
+
+A flood plain is a large area of flat land either side of a river that is prone to flooding. Settlements prone to flooding on the River Severn include Tewkesbury and Gloucester.
+
+![Screenshot 2026-07-16 at 12.39.34.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2012.39.34.png)
+
+**Formation**
+
+The width of the flood plain is due to meander migration, where the outside bends erode laterally into the edges of the valley. Their position is also gradually moving downstream. Eventually, this cuts a wider valley. When floods have receded, the flood plain is slightly higher and more fertile due to the deposits of silt and alluvium caused by the river flooding. Alluvial deposits also infill old meander scars. A flood plain is built up over hundreds of years. Each flood makes the flood plain a little higher.
+
+#### River Severn
+
+![Screenshot 2026-07-16 at 12.58.52.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2012.58.52.png)
+
+The River Severn completes its 354 km journey where its estuary enters the Bristol Channel. An estuary is the tidal part of a river where the channel broadens out as it reaches the sea.
+
+**Characteristics of an Estuary**
+
+- An estuary is the tidal part of a river where freshwater from the river merges with saltwater from the sea. It is therefore affected by both fluvial and marine processes.
+- It may have a high tidal range. The River Severn has a tidal range of 15 metres, which is one of the highest in the world.
+- It may be very wide. The Severn Estuary is 3.2 km wide at the Old Severn Bridge Crossing.
+- It will have mudflats that are visible at low tide and some of the mud will be covered by salt marshes.
+- It may have tidal bores, which are huge waves that funnel up the river. The Severn Estuary has a tidal bore which travels as far as Gloucester on very high spring tides. Large bores occur about 25 days a year. Bores travel at 8 to 21 kilometres per hour, getting faster upstream. They cause great damage to the river banks and vegetation.
+
+**Formation**
+
+![Screenshot 2026-07-16 at 12.59.25.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2012.59.25.png)
+
+**Formation of Mudflats**
+
+Mudflats form in sheltered areas where tidal water flows slowly. As a river transports alluvium down to the sea, an incoming tide transports sand and marine silt up the estuary. Just downstream of the tidal limit, freshwater begins to mix with salty sea water. Where the waters meet, velocity is reduced, which causes deposition. This builds up layers of mud called mudflats. They will be covered at high tide, but exposed at low tide.
+
+Within the mudflats there are many small streams (creeks). After a while, the mudflats may become colonised by salt marsh vegetation such as cordgrass.
+
+![Screenshot 2026-07-16 at 13.01.26.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2013.01.26.png)
+
+#### Physical Causes of Flooding
+
+The drainage basin hydrological cycle explains how precipitation falling in a catchment areas gets into a river.
+
+Precipitation is any form of moisture reaching the ground. It includes snow, rain, sleet, and hail. The risk of flooding depends on how quickly precipitation gets into a river channel. Surface runoff is the fastest route. If there is a lot of runoff then the discharge of a river will increase quickly. Other flows into a river are throughflow and groundwater flow.
+
+Flood risk is increased by:
+
+- Continuous heavy rain caused by bands of depressions passing over the UK at frequent intervals, especially in winter, which may saturate the soil. The soil can no longer store water so surface runoff is increased. Rainwater will therefore enter the river quicker, resulting in higher discharge and floods.
+- Sudden bursts of heavy rain often results in the infiltration rate being too slow to cope. This may occur after a period of drought that has baked the soil hard. Surface runoff occurs, discharge increases quickly, and flash floods occur.
+- Prolonged light rainfall may cause floods if there has been a lot of previous (antecedent) rainfall that has saturated the soil.
+- Sudden snow melt causes a release of stored water that flows over the ground as surface runoff.
+
+![Screenshot 2026-07-16 at 13.06.07.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2013.06.07.png)
+
+**Geology, Relief, and Flood Risk**
+
+Geology has increase flood risk because:
+
+- The type of rock found in mountains is usually impermeable rock, such as slate, which does not allow water to pass through it. The rock is often bare, with thin soils and little vegetation to intercept the rain.
+- Low-lying areas often contain an impermeable clay soil. It is usually vegetated, but the soil is so compacted that it is difficult for infiltration to occur.
+- Flooding is much less likely in areas of permeable rock, such as chalk and limestone, as water passes through these rocks.
+
+Relief is the height and slope of the land. Steep slopes mean that surface runoff occurs on mountainsides before rain has had time to infiltrate the soils. A valley floor with steep sides has had time to infiltrate the soils. A valley floor with steep sides such as the Llanberis Pass in Snowdonia therefore has a high flood risk.
+
+Low-lying, flat flood plains also have a high flood risk as there is not enough gradient to remove the water. The flood risk is increased further by the impermeable clay soils. Notice how the flat, low-lying relief in Surrey is prone to flooding.
+
+Finally, it must be noted that precipitation, geology, and relief and interconnected. They combine to increase the risk of flooding. The high relief of Snowdonia causes air from onshore winds to rise to cross the mountains. As air rises, it cools and condenses to form rain. This is called relief rainfall. In Snowdonia, the rainfall runs over steep-sided, impermeable slate to flood the valleys below.
+
+#### Human Causes of Flooding in Urban Areas
+
+In the UK, changing urban land use is the main cause of increased flood risk. This is due to urban sprawl associated with urbanisation.
+
+**New Infrastructure**
+
+Urbanisation leads to the growth of towns and cities. As the UK's population increases, new homes, roads, shopping centres, schools, and leisure centres are built. The greater the area covered by buildings and roads (with impermeable surfaces), the greater the potential flood risk.
+
+**New Houses**
+
+With the increased demand for homes in the UK, thousands of new homes are built each year, many on greenfield sites. Between 2001 and 2011, there was an increase of 72% in the average density of new dwellings in England. Property developers are squeezing several houses into a plot formerly occupied by only one house.
+
+There are strict planning controls regarding building on flood plains, but even, so 7% of new dwellings in England in 2011 were built in areas of high flood risk. Large areas of flood plains are now covered with impermeable tarmac roads and concrete pavements. Cities, therefore, have new natural areas in which to store excess water. Water runs off quickly through gutters, drains, and culverts, and this leads to a speedy rise in a river's discharge - hence the increased flood risk.
+
+**Disappearing Gardens**
+
+The increase of impermeable surfaces is greatest in our large cities, where people pave over back gardens to save moving the lawn; this is often seen in rented accommodation. Parking is also a problem: around 47% of UK households have two cars. With an absence of garages and little 'on road' parking in cities, many households have resurfaced their front gardens to accommodate their cars.
+
+#### Humans Causes of Flooding in Rural Areas
+
+The increased risk of flooding in rural areas is more localised and, in the UK, does not have much effect on areas downstream. However, changing land use and farming practices can increase flood risk.
+
+**Forestry**
+
+Felling (chopping down) trees reduces interception and roots no longer take water from the soil. The impact of felling could be considerable, as a dense forest uses up 40% of any precipitation. After felling, the soil soon gets saturated, runoff occurs, river discharge increases quickly, and so the risk of flooding increases. Felling trees also causes exposed soil to wash into rivers, building up their beds. This reduces the capacity of channels, so rivers are more likely to flood.
+
+**Farming**
+
+Since the First World War, hedges have been ripped out to make way for huge fields that are more efficient for highly mechanised arable farming. Loss of hedges means less interception.
+
+Farming has become more intensive and there has been a further increase in arable farming (crops) at the expense of pastoral farming (animals). Once crops have been harvested, they leave the soil bare in winter. This means there is no vegetation to intercept the rainfall.
+
+Additionally, when fields are ploughed up and downhill, the furrows create channels for water to flow down easily. More soil is transported into rivers, raising their beds, and so increasing the flood risk.
+
+**Disappearing Fields**
+
+Fields intercept rainfall and soak up excess water through infiltration. Just as UK gardens are disappearing, so too are fields. Some fields near towns may be sold off to property developers, while others may be converted to riding stables. As large-scale factory farming increases, fields have also been replaced by huge sheds and concrete yards. Pastures have been overgrazed. This has compacted soil and degraded pastures, resulting in muddy runoff into rivers and an increased risk of flooding.
+
+Additionally, to extend the growing season of fruit and salad crops, vast areas of polythene like those near Hereford cover the fields of crops. While there may be some interception and evaporation from the polytunnels, the ability of the area to soak up water is considerably reduced.
+
+#### Hydrographs
+
+Rivers remove excess water from the land. The speed at which precipitation reaches a river is determined by physical and human factors. A river's discharge can vary depending on many factors, including the amount, type, and intensity of precipitation. 
+
+A hydrograph shows how a river's discharge changes in response to a precipitation event. The vertical axis measures precipitation (usually rainfall) in millimetres and discharge in cubic metres per second (cumecs). The horizontal axis measures time, usually in hours or days. The bars represent rainfall and the line graph shows discharge. 
+
+On any hydrograph, the rising limb will be steeper than its falling limb. The rising limb is fed by surface runoff, which reaches the river quickly over impermeable surfaces. The gentler slope of the falling limb reflects how discharge is steadily falling once surface runoff has stopped. Water is now reaching the river mostly through the soil as throughflow, which is slower than surface runoff. Eventually, this flow stops and the river returns to normal conditions, receiving water slowly through the rocks from groundwater (base flow).
+
+**Flashy Response (Storm) Hydrograph**
+
+![Screenshot 2026-07-16 at 13.53.57.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2013.53.57.png)
+
+The flashy response hydrograph is associated with sudden flooding called flash floods.
+
+The rising limb is steep because rainfall has occurred in conditions that have caused a lot of surface runoff. This means water gets into the channel quickly so there is a short lag time, giving the river a high peak discharge which puts it in danger of flooding.
+
+Several conditions may result in a flashy hydrograph. For example:
+
+- There may have been prolonged rainfall so the soil is saturated, or a long drought so soil is baked hard and cannot absorb the water.
+- It may be a clay soil, which means water is unable to infiltrate.
+- It may be on a steep-sided valley floor where water runs down the hillside, or on a flat flood plain where water cannot drain easily.
+- It may have a small river basin so tributaries soon link with the main river to swell its discharge.
+- It may have little vegetation, because of deforestation, to intercept precipitation.
+- It may be in an urban area, with large areas of impermeable tarmac and concrete.
+- It may be in a rural area that has poor farming practices, like ploughing downhill.
+
+**Slow Response Hydrograph**
+
+![Screenshot 2026-07-16 at 13.57.31.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2013.57.31.png)
+
+On a slow response hydrograph, an identical rainfall event will result in a less steep rising limb. The peak discharge is lower and the lag time longer. On this type of hydrograph, the flood risk is low.
+
+#### River Management - Hard Engineering
+
+Hard engineering uses heavy machinery to build artificial structures which work against nature to reduce the risk of flooding. Dams and reservoirs and channel straightening are two methods of hard engineering.
+
+**Dams and Reservoirs**
+
+A dam is a large concrete barrier built across a river to impede its flows. This causes the valley behind the dam to flood, forming an artificial lake called a reservoir. This restricts the supply of water downstream. Water is released in a controlled manner through sluice gates in the dam. Carefully controlling and monitoring releases means there should be no risk of flooding downstream.
+
+**Costs and Benefits of Dams and Reservoirs**
+
+![Screenshot 2026-07-16 at 14.00.21.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2014.00.21.png)
+
+**Channel Straightening**
+
+Channel straightening is when a meandering section of a river is engineered to create a widened, straightened, and deepened course. This more efficient course improves boat navigation and reduces flood risk. In the 19th century, a new course was cut across a large meander loop on the River Tees to improve navigation. Centuries of straightening have also taken place on the River Parrett, to reduce flood risk in the low-lying Somerset Levels.
+
+**Benefits and Costs of Channel Straightening**
+
+| **Benefits**                                                                                                                                                                                                                                      | **Costs**                                                                                                                                                                                                                                                                                            |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| A straightened river reduces flood risk by moving water out of the area more quickly, as there is less friction with the bed and banks. The faster-flowing water also removes sediment that would otherwise build up the height of the river bed. | Water flows through a straightened section quickly, but when it meets a meandering section downstream, such as at Burrowbridge in the Somerset Levels (2014), velocity is reduced. This causes sedimentation of the channel, so the river is more likely to flood, causing problems in another area. |
+| The historic cuts on the River Tees reduced the length of the river by 4.4 km. This straightened course improved navigation considerably and increased trade at Stockton's port.                                                                  | River straightening is expensive. Dreding a river to remove silt accumulation downstream is also expensive. After the 2014 flood damage in Somerset, the EU authorised the £5.8 million dredging of a five mile section of the Rivers Parrett and Tome near Burrowbridge.                            |
+| Home owners gain confidence to invest in their property as they no longer expect to be flooded. Insurance costs also go down due to the lower flood risk.                                                                                         | In some cases, the impact of a straightened section downstream has been so severe that the river is restored to its original course. At Lewisham, London, £1.1 million was spent putting meanders back in the River Quaggy.                                                                          |
+|                                                                                                                                                                                                                                                   | The changes in hydrology and flooding downstream that can occur endanger animals and destroy habitats. The river's ecosystem is changed.                                                                                                                                                             |
+|                                                                                                                                                                                                                                                   | A straightened river may have a concrete lining. This is visually unattractive and it deprives burrowing river bank animals of their habitat.                                                                                                                                                        |
+|                                                                                                                                                                                                                                                   | In straightened sections, there is some evidence of increased pollution on the land from agro-chemicals, as runoff cannot drain into the river so easily.                                                                                                                                            |
+
+**Embankments**
+
+An embankment is an artificially raised river bank. In raising the banks, more water is contained in the channel. This reduces the flood risk. The embankment at Bridge of Allan in Stirling, Scotland, is protecting the houses that have a high flood risk. An embankment is made by bulldozers moving huge mounds of impermeable soil onto the river banks to build up their height. Some embankments are reinforced by gabions (wire cages filled with stones) or lined with concrete.
+
+**Benefits and Costs of Embankments**
+
+![Screenshot 2026-07-16 at 14.09.07.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2014.09.07.png)
+
+**Flood-Relief Channel**
+
+A flood-relief channel is an artificially made channel that is designed as a backup channel for a river that frequently floods. It works like a bypass. The newly engineered channels runs roughly parallel to the main river. The River Exe at Exeter has three relief channels, which were constructed at a cost of £8 million following devastating floods in 1960. The largest of these channels is the Exwick spillway. A gate has been built across the River Exe which automatically closes off the river in times of high discharge and diverts water along the Exwick spillway, thus reducing the risk of the River Exe flooding.
+
+![Screenshot 2026-07-16 at 14.11.21.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2014.11.21.png)
+
+**Benefits and Costs of Flood-Relief Channels**
+
+![Screenshot 2026-07-16 at 14.11.59.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2014.11.59.png)
+
+#### River Management - Soft Engineering
+
+A soft engineering strategy involves adapting to a river and learning to live with it. It is cheaper, but often less effective than hard engineering. Soft engineering includes flood plain zoning, flood warnings and preparation, planting trees, and river restoration.
+
+**Flood Plain Zoning**
+
+Flood plain zoning is where land in a river valley is used in such a way as to minimise the impact of flooding. In England and Wales, the Environment Agency (EA) categorises land into four flood-risk zones and issues flood risk maps.
+
+Local authorities are required to use these maps to produce flood-risk assessments and to guide decisions regarding new building applications.
+
+Land can be used sustainably by having different land uses parallel to the river. Land use which involves no buildings, such as playing fields or parks, are usually closer to the river where flooding is more likely to occur. More permanent structures can be installed further away from the river without any substantial economic or social costs, should flooding occur.
+
+![Screenshot 2026-07-16 at 14.15.20.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2014.15.20.png)
+
+**Flood Warnings and Preparation**
+
+The EA and other agencies, such as district councils, and the Water and Highways Authorities coordinate efforts to devise and carry out action plans for areas at risk. Distinct roles are identified for the emergency services, the armed forces, and voluntary groups such as the Royal National Lifeboat Institution (RNLI).
+
+The Met Office analyses data from its 200 automated weather stations and passes this to the EA, who use it, along with river level data, to provide updated flood alert information. The media, and occasionally sirens or loudspeakers, publicise this information. The EA provides a flood map website, a three day flood forecast, and personalised warnings. The EA also provides information on how to prepare oneself for a flood.
+
+**Planting Trees**
+
+Planting shelter belts of trees across slopes and woodland in floodplains (rewilding) reduces the risk of flooding, as trees intercept water by taking it up through their roots. Wales plans to plant 10 million trees over the next five years.
+
+**River Restoration**
+
+River restoration is when a river that has previously been hard engineered is restored to a natural channel. For example, near Sutcliffe Park in Greenwich, the River Quaggy had previously been rerouted through underground drains, but by 2007 it was brought back to surface and restored close to its original meandering course. Part of the flood plain was lowered to create a floodwater storage area, and wildflower meadows and avenues of trees were planted.
+
+**Benefits and Costs of Soft Engineering**
+
+![Screenshot 2026-07-16 at 14.19.51.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2014.19.51.png)
+
+# Jubilee River Flood-Relief Channel
+
+![Screenshot 2026-07-16 at 14.21.51.png](river-landscapes.assets/Screenshot%202026-07-16%20at%2014.21.51.png)
+
+The Jubilee River is a relief channel for the River Thames in South East England. The relief channel runs through Berkshire and Buckinghamshire, flowing roughly parallel to the River Thames. It starts to the southeast of Maidenhead and flows in a south-easterly direction, passing just to the north of Eton. Once it has passed Eton, it rejoins the River Thames.
+
+#### Characteristics of the Scheme
+
+It was funded by the Environment Agency (EA) and cost £110 million. It opened in 2002, and at 11.7 km long and 50 m wide, it is the UK's largest artificial channel. The channel was designed to look like a natural river, so it has meanders and shallow reed beds, and a nature reserve with bird hides has been created in the area. It has five weirds, or large dams, along its course. Only two of the weirs are navigable by paddle craft. Under normal conditions, the level of water in the river is low but when the discharge is high, the Jubilee River effectively diverts water from the River Thames, thus preventing the River Thames from overflowing its banks. This reduces the flood risk in southeast Maidenhead, Eton, and Windsor.
+
+#### Reasons for the Scheme
+
+This area of the Thames flood plain is low-lying and prone to flooding. It contains the royal settlement of Windsor, which attracts many international visitors, as well as Eton, home of a prestigious public school. The impermeable surfaces of the build-up areas have historically resulted in flooding following high rainfall events. Given the high-value property in this area, the EA decided to increase the level of flood protection.
+
+The Jubilee River was created to take overflow water from the River Thames in times of high discharge following heavy rainfall.
+
+#### Issues of the Scheme
+
+**Social**
+
+- Is it ethical to protect some properties at the expense of others? 3,000 properties were protected in affluent Eton and Windsor, but to the detriment of the less wealthy settlements of Old Windsor and Wraysbury downstream. The Thames at Old Windsor now suffers from a much higher discharge due to the merging of the two channels just upstream. The scale of the problem came to light in 2014, when the area suffered its worst floods since 1947.
+- Paddle boaters had been promised a navigable river. However, on two weirs they have to carry their boats around them, and Taplow Weir is considered too dangerous to cross.
+
+**Economic**
+
+- The Jubilee River scheme is the most expensive flood-relief scheme in the UK. Yet, one year after its completion, the weirs were damaged by floods. The initial repair bill for Slough Weir alone was £680,000. Maintaining the channel is a huge economic burden.
+- At a projected cost of £330 million, the Jubilee River was one of four flood-relief channels planned for the lower course of the Thames. However, the EA ran short of funds. If further engineering is to alleviate flooding downstream, local councils, and businesses will have to pay. Is this fair, when Windsor and Eton residents did not have to pay?
+- Until a solution is found, small businesses such as shops stand to lose money, as they cannot open when their premises are flooded. Insurance costs are high. Business repair costs for Wraysbury alone were around £500 million in 2014. This will cause future insurance premiums to increase.
+
+**Environmental**
+
+- In 2014, there was extensive flooding immediately downstream from where the flood-relief channel rejoined the Thames. The built environment suffered from flooded roads and buildings. Fields were inundated and habitats were disturbed.
+- The concrete weirs are rather ugly, especially under normal flow conditions, when more concrete is exposed. Ongoing repair work has made the matter worse, such as at Manor Farm Weir.
+- There is also the problem of algae collecting behind the weirs. This disrupts the natural ecosystem.

@@ -1,0 +1,164 @@
+---
+title: "Chapter 1 - What is a geographer?"
+---
+
+#### What is a geographer?
+
+Geography helps you make sense of:
+
+- The physical world - what our planet is like, the work of rivers, the sea, and ice.
+- The human world - how and where people live, develop, and earn a living.
+- The environmental world - habitats, such as mountains, forests, oceans, and how they develop and change.
+
+A good geographer:
+
+- Investigates and understands all these aspects of the world in which we live.
+- Develops a locational knowledge of where places are in the world.
+- Asks questions, and uses a wide range of geographical data to investigate places.
+
+#### How has our knowledge of the world progressed over time?
+
+#### Mapmaking
+
+Cartography, or mapmaking, has been an important aspect of human history for over 8,000 years. Geographers define a map as a graphic representation, presenting a spatial understanding of places, ideas, or events in the human and physical worlds. An accurate map of the world could not be constructed before the fourteenth century, because half of the planet had yet to be explored, or discovered.
+
+![Screenshot 2026-06-26 at 15.00.16.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.00.16.png)
+
+Eratosthenes, a Greek scholar, was the first person to use the term 'geography'. He was also the first person to calculate the circumference of the Earth, with amazing accuracy. His original map was drawn about 194 B.C. It was lost long ago.
+
+![Screenshot 2026-06-26 at 15.02.34.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.02.34.png)
+
+This map was published in 1658 by the Dutch cartographer, Nicolaes Visscher. It shows more of the world because by the seventeenth century, new areas of the world had been discovered and explored. Sailing ships had allowed explorers from Europe to travel across the oceans and discover new lands in North and South America, and parts of Australia. Coastlines of these continents suddenly stop, as though the map is unfinished.
+
+![Screenshot 2026-06-26 at 15.04.32.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.04.32.png)
+
+A new age of exploration began in the 1960s, leading to the NASA Apollo 11 space mission landing a man on the Moon for the first time, in 1969. The images they sent back of Earth from space changed human perspectives about our planet. Space travel has become more commonplace today. Many satellites now circle the Earth sending back real-time images that are used to accurately map the planet. They are also used to monitor the changing environment and weather systems. Google Earth uses massive amounts of data to allow us to view the planet in great detail.
+
+#### What locational knowledge do you have of the world?
+
+**Continents and Oceans by Area**
+
+![Screenshot 2026-06-26 at 15.08.47.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.08.47.png)
+
+**Continents by Land Area**
+
+| **Continent** | **Area (millions of square kilometres)** |
+|---------------|------------------------------------------|
+| Asia          | 44.6                                     |
+| Africa        | 30.1                                     |
+| North America | 24.5                                     |
+| South America | 17.8                                     |
+| Antarctica    | 13.2                                     |
+| Europe        | 9.9                                      |
+| Oceania       | 8.1                                      |
+
+**Continents by Population**
+
+| **Continent** | **Population** |
+|---------------|----------------|
+| Asia          | 4,694,576,167  |
+| Africa        | 1,393,675,444  |
+| Europe        | 745,173,774    |
+| North America | 595,783,465    |
+| South America | 434,254,119    |
+| Oceania       | 44,491,724     |
+| Antarctica    | 0              |
+
+**The Americas**
+
+- The Americas cover 8.3% of the Earth's total surface and 28.1% of its land area.
+- A long mountain chain runs down the western sides of both North and South America.
+- The lower eastern sides are dominated by huge river basins, such as the Amazon, Mississippi and La Plata.
+- The voyages of Christopher Columbus from 1492 to 1502 opened up what became known as the 'New World' and people moved from Europe (the 'Old World') in great numbers to live here.
+- Today the population of North and South America is nearly a billion, with over 65% living in the three largest countries by population (USA, Brazil, and Mexico).
+
+#### How can we locate places around the world?
+
+In ancient times, people located themselves using landmarks and simple maps. This worked well locally, but a different method was needed when people began to explore the planet and trade, crossing featureless areas such as oceans and deserts. Explorers and traders needed a frame of reference, or coordinates, to fix their position. Initially, various instruments were invented to use the stars as fixed points, but eventually methods of calculating latitude and longitude were developed. These are imaginary gridlines drawn around the world.
+
+In 1884, the Greenwich Observatory was chosen as the Prime Meridian, 0° - a starting point for measuring longitude. The grid of numbered lines of latitude and longitude allows us to accurately locate any place in the world.
+
+The line of longitude which divides the Earth into the eastern and western hemisphere is known as the Prime Meridian. Lines of longitude to the east of the Prime Meridian are labelled E and those to the west are labelled W.
+
+The line of latitude which divides the Earth into the northern and southern hemisphere is known as the equator. Lines of latitude above or to the north of the equator are labelled N and those below or to the south are labelled S.
+
+Latitude is always found and written before longitude (e.g. Libreville, Gabon is 0° 23' N 9° 27' E).
+
+**GPS**
+
+Today, Global Positioning Systems (GPS) provide a worldwide navigation system made up of 24 satellites and their ground stations. These 'artificial stars' are used as reference points to work out a precise position on Earth. Navigation around the world is now much easier.
+
+![Screenshot 2026-06-26 at 15.25.43.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.25.43.png)
+
+#### Why do we use OS maps to investigate places?
+
+The Ordnance Survey (OS) is the national mapping agency of the United Kingdom. The name Ordnance Survey hints at how the organisation began, as part of a military strategy, mapping the Scottish Highlands following rebellion in 1745. The OS produces maps at a range of scales for people and businesses who use maps in different ways.
+
+Scale is shown on a map in three ways:
+
+- As a line called a linear scale.
+- As a statement of scale.
+- As a ratio - a scale of 1:50,000 means that one unit on the map represents 50,000 of the same unit on the ground.
+
+A large-scale map shows a lot of detail, but not much area; a small-scale map shows a lot of area, but not much detail.
+
+#### How do we locate features on OS maps?
+
+To be able to identify and label different features, such as buildings or roads, on a map, we use symbols. Using symbols means we can find features quickly and clearly without the map being too cluttered or confusing. OS has developed a wide range of symbols using different colours, shapes, lines, drawings, and abbreviations to represent different features. There are different symbols for each scale of OS map.
+
+![Screenshot 2026-06-26 at 15.32.47.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.32.47.png)
+
+![Screenshot 2026-06-26 at 15.32.52.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.32.52.png)
+
+**Grid References**
+
+OS maps are covered in a series of numbered blue lines that make up a grid. These gridlines allow you to identify the exact location of a place or symbol on a map by giving a unique number known as a grid reference. The vertical lines are called eastings, because they increase in value eastwards on the map. The horizontal lines are called northings, because they increase in value northwards on the map.
+
+There are two main types of grid reference: four-figure and six-figure. The grid reference is always for the bottom left-hand corner of the grid square you are locating.
+
+![Screenshot 2026-06-26 at 15.35.11.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.35.11.png)
+
+**Four-Figure Grid References**
+
+To give a four-figure grid reference for the shaded square:
+
+- Read along the easting line until you reach the bottom left corner of the shaded square. Read off the number: 62.
+- Now read along the lines to the side at the numbered line at the bottom of the shaded square: 33.
+- These numbers combined provide the four-figure grid reference: 6233.
+
+**Six-Figure Grid References**
+
+To locate a feature more precisely within a square, such as the small green shaded square shown, we can use a six-figure grid reference.
+
+- First, imagine that each grid square is divided into tenths.
+- Read along from square 62 to count the tenths. There are 5. Read off the number: 625.
+- Now read up from square 33 to count the tenths. There are 3. Read off the number: 333.
+- These numbers combined provide the six-figure grid reference: 625333.
+
+#### How do OS maps show height, direction and slopes?
+
+Height on OS maps is always shown in metres above sea level. There are three ways height is shown.
+
+1.  Spot height: marked by a black dot with the height in metres alongside it.
+2.  Triangulation pillars: often found on hill tops, shown by a blue triangle with a dot in the middle and the height marked next to it. These pillars were used by OS surveyors to measure the land, but they are not used anymore.
+3.  Contour lines: thin brown lines that join together places at the same height. The height is printed along the line. It is possible to use them to see the shape of the land.
+    - If contour lines are close together, the slope is steep; if they are far apart, the slope is gentle.
+    - Contour lines are usually drawn at 10 m intervals on a 1:50,000 scale map at at 5 m intervals on a 1:25,000 scale map.
+    - Thicker contour lines appear every 50 m.
+    - The numbers on contour lines are always displayed in ascending height; if the numbers increase it indicates an uphill slope, and if they decrease it indicates a downhill slope.
+
+![Screenshot 2026-06-26 at 15.42.26.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.42.26.png)
+
+**Visualising Contours**
+
+![Screenshot 2026-06-26 at 15.44.55.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.44.55.png)
+
+A map is flat, but the land it is representing is three dimensional. The three ways OS maps show height allow you to get a mental picture from the map of what the landscape looks like.
+
+#### How can we use aerial photos with OS maps?
+
+Aerial photographs show what the land looks like from above. They are taken from an aeroplane, or more commonly from satellites. It is possible to view vertical photographs of most places in the world, using computer software such as Google Earth.
+
+![Screenshot 2026-06-26 at 15.47.08.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.47.08.png)
+
+You can use maps and photos like these to identify both physical and human geographical features. It is also possible to identify different land uses, such as buildings, roads, fields and industry.

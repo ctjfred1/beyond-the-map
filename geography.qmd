@@ -5,60 +5,43 @@ title-block-banner: false
 ---
 
 ```{=html}
-<section class="welcome-section" style="margin-top: 65px; margin-bottom: 50px;">
-  <p class="eyebrow">02 — UNDERSTAND</p>
-  <h2>Understanding the world through geography</h2>
+<section class="welcome-section" id="resources" style="margin-top: 65px; margin-bottom: 35px;">
+  <p class="eyebrow">STUDY &amp; REVISION HUB</p>
+  <h2>Notes by key stage</h2>
   <p>
-    Physical landscapes, human systems, environmental change, and the connections
-    between them—bringing together field observations, data-driven maps, and
-    classroom-ready resources.
+    Browse topic explainers, case studies, and exam-focused summaries organised by level.
   </p>
 </section>
 
-<div class="feature-grid">
+<div class="feature-grid" style="margin-bottom: 60px;">
   <div class="feature-card">
-    <p class="eyebrow">PHYSICAL &amp; ENVIRONMENTAL</p>
-    <h3>Landscapes &amp; processes</h3>
+    <p class="eyebrow">KEY STAGE 3</p>
+    <h3>Foundations of Geography</h3>
     <p>
-      Explainers on geomorphology, coastal systems, climate, and biogeography—linking
-      textbook theory directly to real places visited in the field.
+      Core physical and human chapters covering development, rivers, coasts,
+      ecosystems, population, and global regions.
     </p>
-    <a href="travel.html">See related field notes →</a>
+    <a href="geography/ks3/index.html">Explore KS3 notes →</a>
   </div>
 
   <div class="feature-card">
-    <p class="eyebrow">HUMAN &amp; URBAN</p>
-    <h3>Places, people &amp; cities</h3>
+    <p class="eyebrow">GCSE GEOGRAPHY</p>
+    <h3>Exam notes &amp; case studies</h3>
     <p>
-      How history, transport, migration, and planning shape urban environments,
-      cultural identity, and regional development.
+      Paper 1, Paper 2, and Paper 3 notes covering natural hazards, living world,
+      UK landscapes, urban issues, and resource management.
     </p>
-    <a href="travel.html">Explore city studies →</a>
+    <a href="geography/gcse/index.html">Explore GCSE notes →</a>
   </div>
 
   <div class="feature-card">
-    <p class="eyebrow">TEACHING &amp; LEARNING</p>
-    <h3>Classroom resources</h3>
+    <p class="eyebrow">A-LEVEL GEOGRAPHY</p>
+    <h3>Systems, interactions &amp; debates</h3>
     <p>
-      Lesson ideas, case study banks, and revision guides for secondary Geography,
-      designed around clear geographical thinking and up-to-date examples.
+      In-depth notes on coastal systems, water and carbon cycles, changing places,
+      migration, borders, oceans, and hazardous earth.
     </p>
-    <a href="#resources">Coming soon →</a>
-  </div>
-
-  <div class="feature-card">
-    <p class="eyebrow">DATA &amp; GIS</p>
-    <h3>Maps &amp; spatial analysis</h3>
-    <p>
-      Interactive visualisations, cartography, and quantitative projects built in R
-      and QGIS to explore environmental and spatial patterns.
-    </p>
-    <a href="#gis">Coming soon →</a>
+    <a href="geography/a-level/index.html">Explore A-Level notes →</a>
   </div>
 </div>
-
-<section class="closing-section" id="resources">
-  <p class="eyebrow">WORK IN PROGRESS</p>
-  <h2>New resources and geographical essays are on the way.</h2>
-</section>
 ```

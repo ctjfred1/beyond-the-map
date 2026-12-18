@@ -1,0 +1,160 @@
+---
+title: "Chapter 4 - What is weather and climate?"
+---
+
+
+The weather is the state of the atmosphere at a particular place and time. They key elements of the weather are temperature; precipitation; air pressure; wind; humidity; sunshine; and drought. The weather affects us every day.
+
+The Earth's atmosphere produces an incredible range of weather phenomena. On a local level, we may feel a gust of wind that lasts just a few seconds. On a global scale, the circulations of huge tropical masses of air determine whole regional climates and weather systems. The world's weather is constantly on the move, pushed and shaped by air currents in the atmosphere. Our personal experience of weather from day to day is a tiny sample of this global weather system. 
+
+#### Measuring Weather
+
+People have been collecting and recording the weather for hundreds of years. Weather instruments are kept in special areas called weather stations. A standard range of weather instruments are used to measure different aspects of the weather. Readings are taken four times a day at weather stations all over the world.
+
+Instruments have to be positioned very carefully so that measurements are accurate and so that they are typical for the wider area around the station. It is important therefore to avoid locating the station near trees or buildings, as their shade could distort temperature readings. Similarly, a site on top of a hill might have winds that are unrepresentative of the surrounding area.
+
+Some of the instruments are placed inside a special white box called a Stevenson Screen.
+
+Instruments to measure weather include:
+
+- Thermometer for temperature.
+- Campbell Stokes Sunshine Recorder for sunshine hours.
+- Barometer for air pressure.
+- Anemometer for wind speed.
+- Wind vane for wind direction.
+- Rain gauge for rainfall.
+
+#### Weather Data
+
+Meteorology is the scientific study of the atmosphere. Most countries have a developed a central organisation responsible for weather forecasting. In the UK, weather is measured and recorded; the data is then collected, processed, analysed, and turned into weather forecasts. These are then communicated to the general public and specialised users by the Meterological Office, based in Exeter.
+
+**Recording Weather**
+
+As technology has evolved, weather data is now collected and processed in a far greater variety of ways than traditional weather stations. Millions of observations and measurements of weather are constantly recorded all over the world. Data logging weather stations have been developed that automatically collect and transmit weather data, from remote locations. Satellites orbit the Earth, constantly sending back images of evolving weather systems.
+
+![Screenshot 2026-06-29 at 14.31.47.png](chapter-4-what-is-weather-and-climate.assets/Screenshot%202026-06-29%20at%2014.31.47.png)
+
+**Presenting Weather Data**
+
+Special symbols, called the synoptic code, are used all over the world, to show all this data on weather charts. Information for a weather station is summarised on a chart using a circle to represent the station.
+
+Observations at each individual station are placed around the circle, at a certain point, using the synoptic code as shown.
+
+![Screenshot 2026-06-29 at 14.33.13.png](chapter-4-what-is-weather-and-climate.assets/Screenshot%202026-06-29%20at%2014.33.13.png)
+
+#### Clouds and Rain
+
+Precipitation is any form of water - liquid or solid - falling from the sky. It includes rain, sleet, snow, hail, and drizzle. Water is present in the atmosphere in three forms: as a liquid; as a solid such as snow and ice; and as an invisble gas called water vapour. Clouds are made up of millions of water droplets and ice particles floating in the sky.
+
+![Screenshot 2026-06-29 at 14.35.32.png](chapter-4-what-is-weather-and-climate.assets/Screenshot%202026-06-29%20at%2014.35.32.png)
+
+**Formation of Rain**
+
+- All air contains water vapour. A parcel of air can only hold a certain amount of water vapour. Colder air can hold less water vapour than warmer air.
+- Warm air rises. As this air rises, it expands and cools. As the warm air cools, it can hold less water vapour.
+- When the temperature falls to a critical level, known as the dew point temperature, condensation occurs. This is where the water vapour in the air begins to condense from a gas into water droplets, often around dust particles. We see collections of water droplets in the atmosphere, as clouds.
+- The droplets are suspended in the air by the updraughts of warm air rising. The water droplets will eventually grow bigger and heavier by joining together, as the air continues to rise and cool.
+- The clouds become darker as more water droplets form. Eventually, the updraughts of air can no longer support the heavy droplets so they fall to Earth as one of the forms of precipitation.
+
+There are three types of rainfall:
+
+> **Relief Rainfall**
+>
+> 1. Air is forced to rise when it meets a range of hills. This air cools, and forms condensation.
+> 2. The air continues to rise and clouds form. Rain eventually falls on the mountains.
+> 3. As the air descends the other side of the mountains, it warms up and can hold more water vapour.
+> 4. This area of the mountains is drier and is called the rain shadow.
+>
+> **Convectional Rainfall**
+>
+> 1. The ground is heated by the Sun, causing moisture to evaporate and rise.
+> 2. The air rises rapidly, and the water vapour condenses to form clouds - tall cumulonimbus.
+> 3. Updraughts of warm air push the water droplets high and suspend them there. Sometimes they are carried so high they freeze and form hail.
+> 4. Eventually large water droplets fall as heavy rain, often with thunder and lightning. This often results in spells of sunshine followed by heavy showers.
+>
+> **Frontal Rainfall**
+>
+> 1. A warm air mass meets a cold air mass.
+> 2. The warm, less dense air is pushed up over the cold, dense air, to create a 'front'.
+> 3. The warm, less dense, air cools.
+> 4. The water vapour condenses into droplets and eventually produces rain.
+
+#### Air Pressure and Anticyclones
+
+The air aorund you has weight, and it pushes down on the Earth. This pressure is called air pressure. The weather is strongly influenced by air pressure. When air pressure is low (less than 1016 mb), this is because warm air near the ground is rising. When air pressure is high, it is because colder air, high up in the atmosphere, is sinking towards the ground.
+
+Air is constantly moving around the atmosphere. Pressure differences cause winds which blow from areas of high pressure to areas of low pressure. The greater the pressure difference, the quicker the air moves, so the stronger the winds.
+
+High pressure systems, also known as anticyclones, occur when the weather is dominated by stable conditions. This is the result of the air in the atmosphere subsiding, or sinking, towards the Earth's surface. This subsidence leads to the air becoming drier and warmer. As a result, the weather is usually settled with only small amounts of cloud cover and light winds. Anticyclones can be identified on weather charts as an often large area of widely spaced isobars, where pressure is higher than surrounding areas. In the northern hemisphere, winds blow clockwise around areas of high pressure; this is reversed in the southern hemisphere.
+
+**UK Weather**
+
+The UK's weather is very variable because a number of air masses move over the country at different times of the year. An air mass is a body or 'mass' of air with uniform weather conditions, such as similar clouds, temperature, and humidity.
+
+The UK is influenced by a number of air masses because it is almost halfway between the cold North Pole and hot equator. It lies in a zone where different air masses meet and take control at different times of the year. The tropical continental air mass originates over the Sahara Desert so it is hot and dry. The arctic maritime air mass is cold and wet, bringing snow in winter.
+
+The arrival of anticyclones over the UK is influenced by the movement of air masses. In summer, tropical continental air moves northwards. In winter, polar continental air moves southwards.
+
+![Screenshot 2026-06-29 at 16.59.26.png](chapter-4-what-is-weather-and-climate.assets/Screenshot%202026-06-29%20at%2016.59.26.png)
+
+> **Summer Anticyclones**
+>
+> The clear settled conditions bring long, sunny cloudless days and warm temperatures. The weather is normally dry, although occasionally very hot temperatures can trigger convectional rainfall and thunderstorms. Often, heatwaves can occur with prolonged hot weather, leading to high pollen counts and poor air quality in cities. The lack of clouds can lead to cold ground temperatures at night. Water vapour can condense on grass to form dew.
+>
+> **Winter Anticyclones**
+>
+> Cold, dry days with light winds. The clear skies allow heat to be lost from the surface. Temperatures can decrease very quickly at night. Water vapour can condense and freeze on ground surfaces forming frost. Light winds along with falling temperatures can encourage fog to form; this can linger well into the following morning and be slow to clear. Sometimes stratocumulus cloud can become established leading to several days of no sun, which furthermore lowers daytime temperatures.
+
+#### Depressions
+
+A depression has three elements: a warm front; a warm sector; and a cold front. A depression forms as a result of the warm air mixing and rising above surrounding cold air. The mixing of air often leads to unsettled weather.
+
+A front is the boundary between two air masses, one warm, the other cold. If very cold air comes into contact with warm, tropical air, the front can be strong, with rapid changes in temperature and pressure, strong winds, and plenty of rainfall.
+
+Eventually, the cold fron catches up with the warm front lifting the warm sector above the surface of the Earth. This is an occluded front.
+
+Depressions appear on satellite images as great swirls of clouds. Depressions that move over the UK are formed over the Atlantic Ocean. They move in a west to east direction.
+
+![Screenshot 2026-06-29 at 17.04.49.png](chapter-4-what-is-weather-and-climate.assets/Screenshot%202026-06-29%20at%2017.04.49.png)
+
+#### UK Climate
+
+**Climate**
+
+The difference between weather and climate is a measure of time. Weather is the condition of the atmosphere over a place for a short period of time, day to day. Climate is the state of the atmosphere over longer periods of time. Climate is the average conditions, calculated over many years. Climate is what you expect, like a very hot summer, and weather is what you get, like a hot day with a sudden thunderstorm.
+
+Geographers investigate the climate of different places by comparing the average monthly temperature and rainfall, presented in a climate graph. There is a standard method for drawing climate graphs. The temperature is shown as a red line graph, measured in °C, using the left-hand vertical axis to read off the values. Rainfall is shown with blue bars, measured in millimetres, read off the right-hand vertical axis.
+
+![Screenshot 2026-06-29 at 17.07.44.png](chapter-4-what-is-weather-and-climate.assets/Screenshot%202026-06-29%20at%2017.07.44.png)
+
+**UK Climate**
+
+The climate of the UK is variable - it changes a lot, day to day. The UK has cool summers, mild winters, and rainfall spread evenly throughout the year. The climate type is classified as temperate, which means we rarely experience extremes.
+
+#### World Climate
+
+**Climate Zones**
+
+The world can be divided into different climate zones. These zones are based on the work of Wladimir Köppen, a climatologist born in Russia in 1846. Each climate zone has its own distinctive pattern of temperature and rainfall. These climate zones arise due to a range of factors, in particular because the Sun heats tropical areas more strongly than polar areas. This variation in heat leads to the circulation of air in the atmosphere. Air masses move around the Earth creating different weather and influencing climate.
+
+![Screenshot 2026-06-29 at 17.10.26.png](chapter-4-what-is-weather-and-climate.assets/Screenshot%202026-06-29%20at%2017.10.26.png)
+
+**Factors Affecting Climate**
+
+> **Latitude**
+>
+> Places nearer the equator are much warmer than places nearer the poles. This is because of the angle at which the Sun shines. At the equator, the Sun is at a high angle and shines directly at a small area, making it very hot. As a result, equatorial areas remain hot all year around.
+
+![Screenshot 2026-06-29 at 17.11.42.png](chapter-4-what-is-weather-and-climate.assets/Screenshot%202026-06-29%20at%2017.11.42.png)
+
+> **Distance From The Sea**
+>
+> Land and sea heat up at different rates. The sea, as a liquid is less dense than the land, which is solid. As a result, the sea takes much longer to warm up than the land; it also keeps its heat longer, as more than just the surface is heated. In the winter, the sea keeps coastal areas warm, and in summer, it cools them down. The further away from the sea a place is, the wider the range of temperatures found there, as only the surface of land is heated, so it heats quickly, but also loses the heat quickly in winter.
+>
+> **Altitude**
+>
+> Altitude is a measure of the land's height above sea level. Temperatures decrease by about 1°C for every 100 m increase inheight above sea level. This is because at higher altitudes, air becomes less dense, so it is less able to retain the heat it receives from the ground. Many parts of the Alps mountain range in Europe are over 4,000 m above sea level, which means they are 40°C colder than coastal areas. This explains why snow remains for several months a year on Scottish mountains, and also why there is snow on Mount Kilimanjaro, in Africa, on the equator.
+>
+> **Prevailing Winds**
+>
+> The prevailing wind is the direction from which the wind usually blows. For most of Europe, this is from the south-west. The prevailing wind is affected by the area it blows over. The North Atlantic Drift is a warm ocean current that flows across the Atlantic Ocean from the Gulf of Mexico. It warms the prevailing winds on air masses, making the western areas of the UK and Europe warmer than areas inland.

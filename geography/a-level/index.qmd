@@ -1,0 +1,28 @@
+---
+title: "A-Level Geography"
+subtitle: "Structured notes, case studies, and exam preparation"
+---
+
+Welcome to the A-Level Geography hub. Notes are organised by physical systems, human interactions, and geographical debates.
+
+------------------------------------------------------------------------
+
+## Paper 1: Physical Systems
+
+- [Coastal Landscape Systems](coastal-landscapes.qmd)
+- [Earth's Life Support Systems](earth-s-life-support-systems.qmd)
+
+------------------------------------------------------------------------
+
+## Paper 2: Human Interactions
+
+- [Changing Spaces; Making Places](changing-spaces-making-places.qmd)
+- [Global Migration](global-migration.qmd)
+- [Powers and Borders](powers-and-borders.qmd)
+
+------------------------------------------------------------------------
+
+## Paper 3: Geographical Debates
+
+- [Exploring Oceans](exploring-oceans.qmd)
+- [Hazardous Earth](hazardous-earth.qmd)

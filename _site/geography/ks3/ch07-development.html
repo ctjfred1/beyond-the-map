@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Chapter 7 - What is development? – Beyond the Map</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-bc5059789d78e2053262088a02ea7346.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body class="nav-fixed fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">BEYOND THE MAP</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../travel.html"> 
+<span class="menu-text">Travel</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../geography.html"> 
+<span class="menu-text">Geography</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Chapter 7 - What is development?</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Development is a complex term. Most simply, development means people reaching an acceptable standard of living or quality of life. Quality of life means the general wellbeing of people, which includes income, health, education, employment, and the environment. The access people have to quality sanitation will impact their health and therefore will affect their quality of life.</p>
+<p>Every country in the world is at a different stage of development. If a country is developing, it is changing for the better. This is a complex process to achieve and maintain, often with many barriers and setbacks to overcome.</p>
+<p>The World Bank uses a wealth indicator to define poverty. It has set a poverty line of $1.90 or £1.40 per person per day - those receiving less than that are said to be living in extreme poverty. The World Bank believes that, in 2013, an estimated 767 million people lived below this poverty line figure. That’s almost 11 people in every 100 in the world or 10.7% of the world’s population.</p>
+<p><strong>Development Compass Rose</strong></p>
+<p>Understanding and questioning the idea of development involves thinking about a variety of factors. The Development Compass Rose (DCR) is a tool to support this thinking. The DCR encourages you to ask a range of questions and explore links between 4 areas - Natural, Social, Economic, and Political.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="chapter-7-what-is-development.assets/Screenshot 2026-07-02 at 11.37.18.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-02 at 11.37.18.png</figcaption>
+</figure>
+</div>
+<section id="distribution-of-money" class="level4">
+<h4 class="anchored" data-anchor-id="distribution-of-money">Distribution of Money</h4>
+<p>The World Bank is an international organisation which provides loans, advice, and research to countries to support economic development. The World Bank uses one main indicator to measure development, Gross National Income (GNI) per capita. This is the dollar value of a country’s final income in a year, divided by its population. It can be used to compare development at a global scale.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="chapter-7-what-is-development.assets/Screenshot 2026-07-02 at 11.40.19.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-02 at 11.40.19.png</figcaption>
+</figure>
+</div>
+</section>
+<section id="different-measures-of-development" class="level4">
+<h4 class="anchored" data-anchor-id="different-measures-of-development">Different Measures of Development</h4>
+<p><strong>Human Development Index</strong></p>
+<p>There are things to consider, other than just GNI per capita, when measuring development. In 1990, the Human Development Index (HDI) was created to better measure development. HDI combines three elements:</p>
+<ul>
+<li><strong>Living Standards</strong>: GNI per capita.</li>
+<li><strong>Health</strong>: Life expectancy.</li>
+<li><strong>Education</strong>: Average number of years of schooling.</li>
+</ul>
+<p>HDI has a value between 0 and 1. The higher the number, the greater the level of development.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="chapter-7-what-is-development.assets/Screenshot 2026-07-02 at 11.42.36.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-02 at 11.42.36.png</figcaption>
+</figure>
+</div>
+<p><strong>Environmental Impact</strong></p>
+<p>Some development experts believe that development should consider the impact of human activities on nature, or its ecological footprint. This is a measurement of how many natural resources a country consumes and how many planets would be required to support the world if every country consumed that amount.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="chapter-7-what-is-development.assets/Screenshot 2026-07-02 at 11.43.44.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-02 at 11.43.44.png</figcaption>
+</figure>
+</div>
+</section>
+<section id="changing-development" class="level4">
+<h4 class="anchored" data-anchor-id="changing-development">Changing Development</h4>
+<p>The UK economy has changed a lot in the last 200 years. The Industrial Revolution led to change. Other countries, such as Germany and the USA, went through a similar process. People began to leave the countryside for new jobs in growing cities. New ideas and inventions transformed the country. This growth happened at a relatively slow rate compared to other countries.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 53%">
+<col style="width: 46%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>UK in 1791</strong></th>
+<th><strong>UK in 2011</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Population: 11 million. 80% lived in the countryside.</td>
+<td>Population: 65 million. 17% lived in the countryside.</td>
+</tr>
+<tr class="even">
+<td>Work: 75% employed in primary sector, 15% in the secondary industry, and 10% in the tertiary industry.</td>
+<td>Work: 1% employed in primary sector, 18% in the secondary industry, and 57% in the tertiary industry. 24% in the new quaternary industry.</td>
+</tr>
+<tr class="odd">
+<td>Education: Only a select few children were allowed to attend school.</td>
+<td>Education: Legal requirement for children to attend school from 5 to 16.</td>
+</tr>
+<tr class="even">
+<td>Health: 25% of people died before they were 5 years old. Average life expectancy was 40 years. However, people could live to over 50 if they reached adulthood.</td>
+<td>Health: 5 in every 1,000 children born in the UK die before the age of 5. Life expectancy is 79 years for a man and 83 for a woman.</td>
+</tr>
+<tr class="odd">
+<td>Travel: It took 10 days to travel from London to Edinburgh by road.</td>
+<td>Travel: It takes 80 minutes to fly from London to Edinburgh.</td>
+</tr>
+<tr class="even">
+<td>Voting: Only 5% of the male population could vote in elections.</td>
+<td>Voting: From the age of 18, all UK citizens can vote in elections.</td>
+</tr>
+</tbody>
+</table>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="chapter-7-what-is-development.assets/Screenshot 2026-07-02 at 11.52.18.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-02 at 11.52.18.png</figcaption>
+</figure>
+</div>
+<p><strong>BRICS</strong></p>
+<p>Today, 5 countries (Brazil, Russia, India, China, and South Africa) are considered to be at a similar stage in a process of rapid economic development. These are called BRICS. These countries are developing at a rapid rate, all at once, as they benefit from global inventions and ideas. Countries like the UK developed more slowly. The inventions and discoveries were made more slowly, leading to a slower rate of development.</p>
+<p>In some ways, China is becoming more developed than countries like the UK.</p>
+<ul>
+<li>In 2010, China became the world’s largest exporter of manufactured goods.</li>
+<li>China is now the second largest economy in the world, after the USA.</li>
+<li>In the last 35 years, China has lifted 800 million people out of poverty.</li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="chapter-7-what-is-development.assets/Screenshot 2026-07-02 at 11.54.20.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-02 at 11.54.20.png</figcaption>
+</figure>
+</div>
+</section>
+<section id="inequality-in-development" class="level4">
+<h4 class="anchored" data-anchor-id="inequality-in-development">Inequality in Development</h4>
+<p>Inequality also occurs within countries and even within cities or neighbourhoods. We now need to zoom between the scales, from global to local, to look at internal patterns of development.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="chapter-7-what-is-development.assets/Screenshot 2026-07-02 at 11.58.05.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-02 at 11.58.05.png</figcaption>
+</figure>
+</div>
+<p>Household surveys are used to measure poverty around the world. However, difficulties in measuring how many people live in certain areas mean that many individuals are not included in their results. People such as the homeless, migrants, and those living in slums may be unrepresented as they are not able to participate in the surveys. An estimated 350 million people worldwide are thought to be excluded from the household surveys and these are likely to be the poorest and most in need of help.</p>
+</section>
+<section id="poverty" class="level4">
+<h4 class="anchored" data-anchor-id="poverty">Poverty</h4>
+<p>The World Bank estimates that 767 million people live on less than $1.90 per day - that’s 10.7% of the world’s population living in extreme poverty. Poverty, however, means more than just money. Lacking access to basic resources such as clean water, shelter, food, work, healthcare, sanitation, and education are all significant.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="chapter-7-what-is-development.assets/Screenshot 2026-07-02 at 12.02.00.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-02 at 12.02.00.png</figcaption>
+</figure>
+</div>
+<blockquote class="blockquote">
+<p><strong>Nepal</strong></p>
+<ul>
+<li>Nepal is the 12th poorest country in the world.</li>
+<li>2.4 million people live in extreme poverty.</li>
+<li>Nepal is a landlocked country: it is surrounded by India to the east, south, and west, and by the great Himalayan range to the north.</li>
+<li>Mountains and hills cover almost 75% of Nepal’s land area, which is unsuitable for farming and makes building roads and bridges extremely difficult.</li>
+<li>About 80% of the population live in rural areas and depend on subsistence farming for their livelihoods.</li>
+<li>According to a UNESCO report in 2011, the literacy rate of Nepal is 56.6%, with a huge variation between male and female. Male: 71.6%; Female: 44.5%.</li>
+<li>Gender inequality is a major issue. Rather than attending school, girls are expected to marry at an early age and work in the fields and at home.</li>
+<li>Nepal suffers from natural disasters. In 2015, an earthquake devastated buildings, roads, and bridges. Over 3,000 people were killed and many more lost their homes.</li>
+</ul>
+</blockquote>
+</section>
+<section id="gender-inequality" class="level4">
+<h4 class="anchored" data-anchor-id="gender-inequality">Gender Inequality</h4>
+<p>Gender inequality occurs when people are treated differently and given different opportunities just because they are male or female. In many places throughout the world, girls do not experience the same rights as boys. This can take many forms including being deprived of education, forced into early marriage, or held back from opportunities at work. This inequality often takes place because of cultural beliefs or economic factors, but it results in half a country’s population being held back.</p>
+<blockquote class="blockquote">
+<p><strong>World Factors</strong></p>
+<ul>
+<li>One in five teenage girls around the world is denied access to education.</li>
+<li>One in three girls in lower income countries will be married by her 18th birthday.</li>
+<li>Difficulties in pregnancy and childbirth are the leading cause of death for girls aged 15 to 19 in developing countries.</li>
+<li>Between 2009 and 2013, there were attacks on schools in at least 70 different countries. A number of these attacks were directed at girls, parents, and teachers who argued for gender equality in education.</li>
+<li>In the UK, there is also inequality. For every £1 earned by a man, a woman earns £0.81.</li>
+<li>In the largest 350 UK companies, women only represent 23.5% of the top positions.</li>
+</ul>
+</blockquote>
+</section>
+<section id="supporting-development" class="level4">
+<h4 class="anchored" data-anchor-id="supporting-development">Supporting Development</h4>
+<p>International aid is the voluntary donation of money, goods, or knowledge from one country to another, often a developed country supporting developing countries. There are two main types of aid:</p>
+<ul>
+<li><strong>Bilateral Aid</strong>: A government in one country provides aid to the government of a foreign country.</li>
+<li><strong>Non-Governmental Aid</strong>: Charities called non-governmental organisations (NGOs) raise money from the public to support development projects in other countries.</li>
+</ul>
+<p><strong>Bilateral Aid</strong></p>
+<p>The Foreign, Commonwealth, and Development Office (FCDO) is responsible for administering bilateral aid from the UK.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="chapter-7-what-is-development.assets/Screenshot 2026-07-02 at 12.18.12.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-02 at 12.18.12.png</figcaption>
+</figure>
+</div>
+<p><strong>NGOs</strong></p>
+<p>ActionAid is an international NGO which works for over 15 million people in 45 countries. It has been working for a world free from poverty and injustice for over 40 years. Today, ActionAid uses a Human Rights Based Approach (HRBA) to reduce poverty in the world.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 85%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Project Theme</strong></th>
+<th><strong>Examples</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Defending women’s rights</td>
+<td>In Nigeria, many families may only pay for boys to go to school. By encouraging girls clubs in Nigeria, it gets the community to understand the importance of education and fewer girls drop out early to marry.</td>
+</tr>
+<tr class="even">
+<td>Tackling violence against women and girls and securing women’s economic justice</td>
+<td>In Rwanda, ActionAid provides cows and seeds to women in rural areas. This means they can fertilise their gardens and provide milk for their children. Any food that is sold can provide money to reinvest into the community.</td>
+</tr>
+<tr class="odd">
+<td>Encouraging action by the people and responsibility by governments to create female-friendly public services</td>
+<td>In Brazil, there are many slums, known as <em>favelas</em>, which house poor people on the edge of big cities. Many are built without any planning, so lack basic infrastructure. One <em>favela</em>, Heliopolis, was particularly dangerous because it had little or no street lighting. Women and girls, in particular, were afraid to go out at night. ActionAid helped organise a candlelit march through Heliopolis to draw attention to the problem. As a result, broken street lights were replaced and the City Hall made a commitment to provide better LED lighting, allowing people to move more freely at night, for work, education, family activities, or socialising.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sustainable-development-goals" class="level4">
+<h4 class="anchored" data-anchor-id="sustainable-development-goals">Sustainable Development Goals</h4>
+<p>The United Nations (UN) is an organisation of 192 countries. It was set up in 1945 following the end of the Second World War. It aimed to bring nations together to prevent future conflict.</p>
+<p>From 2001 to 2015, the UN set up 8 Millennium Development Goals. They focused on reducing global poverty. In 2015, a new set of 17 targets - Sustainable Development Goals - were created. These goals call for action by all countries and aim to end poverty, fight inequality and injustice, and tackle climate change by 2030. The goals are not legally binding, but governments are monitored to see if they are working towards them.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="chapter-7-what-is-development.assets/Screenshot 2026-07-02 at 12.25.19.png" class="img-fluid figure-img"></p>
+<figcaption>Screenshot 2026-07-02 at 12.25.19.png</figcaption>
+</figure>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© 2026 Beyond the Map · Exploring places. Understanding the world.</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

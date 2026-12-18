@@ -1,0 +1,181 @@
+---
+title: "Climate Change"
+---
+
+# Climate Change
+
+**Quaternary Period**
+
+The Earth is believed to be 4.55 billion years old. Studying the Earth has led us to devise a geological timeline that divides its history into a series of eras, periods, and epochs. The period of time that stretches from 2.6 million years ago to the present day is called the Quaternary period, which is in the Cenozoic era. This period marks a time when there was a global drop in temperature and the most recent ice age began (it is thought that the Earth has experienced five ice ages in its history). The Quaternary period is split into two epochs, the Pleistocene epoch and the Holocene epoch.
+
+**Climate Change**
+
+The Quaternary period is often called an ice age due to a permanent ice sheet on Antarctica.
+
+During the Pleistocene epoch:
+
+- There were cold glacial episodes lasting approximately 100,000 years.
+- Thick ice expanded, covering vast areas of continents, but then retreated, as each global episode was.
+- The warmer intervals were much shorter, lasting for approximately 10,000 years.
+
+The Holocene epoch began when the last glacial expansion ended and the current interglacial episode started. This is what we live in today. There are still sheets of ice covering Greenland and Antarctica, but our climate has remained relatively stable.
+
+Figure 4.2 shows average global temperatures during the last 400,000 years. The spikes represent interglacials (warmer times with less ice) and the troughs show glacials (colder times with more ice).
+
+![Screenshot 2026-07-12 at 15.53.31.png](climate-change.assets/Screenshot%202026-07-12%20at%2015.53.31.png)
+
+**Evidence for Climate Change**
+
+Climate change is the long-term change in the weather. Global climate change occurs very slowly over thousands of years. Since 1914, the Met Office has recorded reliable climate change data using weather stations, satellites, weather balloons, radar, and ocean buoys. The Earth's average surface air temperature has increased by approximately 1°C over the last 100 years. In addition:
+
+- Sea levels have risen by 19 centimetres since 1900 and are expected to continue to rise - this is due to thermal expansion and ice sheets melting.
+- Ocean temperatures are the warmest they have been since 1850, and the world's glaciers and ice sheets are decreasing in size.
+- NASA data show that since 2002, the volume of ice lost in Antarctica is 134 billion tonnes per year, and 287 billion tonnes per year in Greenland.
+
+For the era before there were reliable data records, we need to take clues from proxy data (natural recorders), such as tree rings, fossil pollen, ice cores, and ocean sediments to estimate what the climate was like. However, these records are not as reliable, because these only indicate climate change rather than providing direct evidence of accurate temperatures.
+
+**Ice Cores**
+
+Antarctica ice cores are crucial in understanding long-term climate change. Antarctica is a wilderness with no permanent residents, so the layers of ice remain unaltered. They act like time capsules, holding information as different layers build up over thousands of years. The deeper the ice that is drilled, the older the snow. Records go back to about 800,000 years ago.
+
+Oxygen isotopes in ice cores are commonly used to estimate the temperature at the time. The isotopes are atoms with different numbers of neutrons. There are three different oxygen isotopes. The ratio of two types of oxygen isotopes are measured to work out what the climate was like. Additionally, when ice cores are melted, trapped carbon dioxide and methane are released, which can be compared to present levels to see the differences between climate then and now.
+
+**Ocean Sediments**
+
+As with ice, the deeper the sediment, the older it is. The billions of tonnes of sediment deposited at the bottom of the sea also act as a timeline for providing evidence of climate change. Organisms and remains of plankton reveal information such as past surface water temperatures, and levels of oxygen and nutrients.
+
+**Paintings and Diaries**
+
+During 1300 to 1870, parts of Europe and North America experienced much colder winters than today. Written observations suggest evidence of climate change such as crops failing, sea ice preventing ships from landing in Iceland, and winter 'frost fairs' held on the frozen River Thames.
+
+#### Natural Climate Change
+
+Geological evidence suggests that climate change has been happening throughout the Quaternary period, before humans were present. This suggests that long-term climate change is a result of natural causes.
+
+**Solar Energy Output**
+
+Solar energy output is measured by observing sunspots on the sun's surface. Sunspots are caused by magnetic activity inside the sun, resulting in dark patches on its surface. The output increased slightly from 1900 to 1940. Satellites have recorded the intensity of solar energy output using radiometers since 1978. These data show that solar output has barely changed in the last 50 years; in fact, it has decreased slightly. Therefore, solar output cannot be responsible for causing the climate change seen from the 1970s.
+
+**Orbital Changes**
+
+The distribution of the sun's energy on the Earth changes due to the Earth's orbit, known as Milankovitch cycles:
+
+- The Earth's orbit is an ellipse. The sun is not perfectly in the centre and the ellipse changes shape every 100,000 years. This means the distance between the Earth and the sun changes as the Earth orbits. As the Earth orbits closer to the sun, the climate becomes warmer, and the opposite happens as it orbits away. This is known as eccentricity.
+- The Earth's axis is tilted on an angle. The angle of the tilt changes due to the gravitational pull of the moon. When the tilt angle increases, this can exaggerate the climate, so summers get warmer and winters get colder. The tilt angle moves back and forth every 41,000 years. This is known as axial tilt.
+- The Earth is not a perfect sphere, so as the Earth spins, it wobbles on its axis in a 26,000 year cycle. This is known as precession.
+
+Together, these three orbital changes vary the distribution of the sun's energy on the Earth. This can mean a significant impact on climate change.
+
+![Screenshot 2026-07-12 at 16.11.12.png](climate-change.assets/Screenshot%202026-07-12%20at%2016.11.12.png)
+
+**Volcanic Activity**
+
+Volcanic eruptions can temporarily cause climate change. In June 1991, Mount Pinatubo in the Philippines erupted. An ash cloud was thrown vertically 40 km into the stratosphere and carried around the world for about three weeks. This is extremely important in understanding the impact the volcanic eruption had on climate change. Approximately 20 million tonnes of sulphur dioxide was released by Mount Pinatubo. When sulphur dioxide mixes with water vapour, it becomes a volcanic (sulphate) aerosol. Volcanic aerosols reflect the sunlight away and reduce the sun's heat energy entering the Earth's atmosphere. Following Mount Pinatubo's eruption, global temperatures dropped by approximately 0.5°C.
+
+Carbon dioxide (a greenhouse gas) also erupted from Mount Pinatubo. Carbon dioxide should help trap the sun's heat in the Earth's atmosphere. Instead, the temperature dropped, as the cooling effect of the sulphate aerosols was greater.
+
+![Screenshot 2026-07-12 at 16.14.20.png](climate-change.assets/Screenshot%202026-07-12%20at%2016.14.20.png)
+
+#### Anthropogenic Climate Change
+
+**Greenhouse Effect**
+
+The greenhouse effect is a naturally occurring phenomenon that keeps the Earth warm enough for life to exist. It is thought that without the greenhouse effect, the Earth would be approximately 33°C colder and, therefore, life as we know it would not exist. Solar radiation enters the Earth's atmosphere.
+
+The heat is reflected from the Earth's surface. The natural layer of greenhouse gases allows some heat to be reflected out of the Earth's atmosphere, but some of the sun's infrared heat is trapped, which keeps the Earth warm enough for life.
+
+However, there is an enhanced greenhouse effect whereby human activity has increased the layer of existing greenhouse gases. Activities which generate more greenhouse gases include burning fossil fuels in industry, agriculture, transport, heating, and deforestation. Less heat escapes from the Earth and more is trapped by the thicker layer of greenhouse gases, which means the Earth warms up even more.
+
+Scientists have measured and proved that natural causes are responsible for climate change, yet natural causes cannot account for the increases in temperature since the 1970s. Carbon dioxide emissions have increased since the Industrial Revolution, and especially since the 1970s. The Intergovernmental Panel on Climate Change (IPCC) reports that it is very likely that this increase in carbon dioxide is the main cause of climate change.
+
+Despite volcanoes naturally releasing carbon dioxide, it is thought that humans generate more than 130 times the volume of carbon dioxide than volcanoes. Greenhouse gases consist of 77% carbon dioxide, 14% methane, 8% nitrous oxide, and 1% chlorofluorocarbons (CFCs). Each methane molecule has 25 times the global warming potential over 100 years of carbon dioxide. Nitrous oxide is worse, at 125 times. This is despite carbon dioxide making up the majority of greenhouse gases.
+
+![Screenshot 2026-07-12 at 16.20.51.png](climate-change.assets/Screenshot%202026-07-12%20at%2016.20.51.png)
+
+**Fossil Fuels**
+
+Fossil fuels account for the majority of global greenhouse gas emissions - over 50%. Burning these releases carbon dioxide into the atmosphere. Fossil fuels are used in transportation, building, heating homes, and the manufacturing industry. Additionally, they are burnt in power stations to generate electricity. As the world's population grows and wealth increases, people are demanding more and more energy, which increases the level of fossil fuels used and carbon dioxide produced.
+
+**Agriculture**
+
+Agriculture contributes to approximately 20% of global greenhouse gas emissions. It produces large volumes of methane: cattle produce it during digestion, and microbes produce it as they decay organic matter under the water of flooded rice paddy fields.
+
+As the world's population increases, more food is required, especially in areas such as Asia where rice is the staple diet. When countries increase their standard of life, there is almost always an increasing demand for meat. If current population rates continue, it is inevitable that large-scale agriculture's contribution to climate change will continue to grow.
+
+**Deforestation**
+
+Deforestation is the clearing of forests on a huge scale. If this continues at the current rate, the world's forests could disappear completely within a hundred years.
+
+There are several reasons why forests are cut down:
+
+- Clearing land so that farmers have space to plant crops and graze livestock.
+- Logging for wood and paper products.
+- Building roads to access remote areas.
+- Making room for the expansion of urban areas.
+
+During the process of photosynthesis, trees absorb carbon dioxide, which reduces the amount of carbon dioxide in the atmosphere. The process of deforestation leaves fewer trees to absorb carbon dioxide. Therefore, the enhanced greenhouse gases contribute to rapid climate change. When trees are burnt to clear an area, such as with slash and burn, the carbon dioxide that has been stored is also released, which again contributes to climate change.
+
+![Screenshot 2026-07-12 at 16.26.58.png](climate-change.assets/Screenshot%202026-07-12%20at%2016.26.58.png)
+
+#### Effects of Climate Change
+
+![Screenshot 2026-07-12 at 16.28.35.png](climate-change.assets/Screenshot%202026-07-12%20at%2016.28.35.png)
+
+#### Mitigation of Climate Change
+
+The challenge of reducing the impact of climate change can be managed by two main approaches: mitigation and adaptation. Mitigation strategies, whether local or global, deal with the cause of the problem. They reduce or prevent the greenhouse gases which cause climate change and protect carbon sinks, such as forests and oceans.
+
+**Alternative Energy Production**
+
+As world population and incomes grow, the demand for energy also increases. The energy needed to power more consumer goods, such as refrigeration, computers, and cars, to travel around the world and to produce food, especially meat, causes a huge challenge in mitigating climate change. Renewable energy sources (such as wind, solar, geothermal, wave and tidal, and biomass) offer a solution to reduce the volume of greenhouse gases contributing to climate change.
+
+The United Nations Environment Programme reports that global investment in renewable energy was \$272.9 billion in 2018, triple the investment in fossil fuels. Renewable energy sources such as solar energy are more expensive than fossil fuels, but are becoming cheaper and more competitive, especially as they do not produce carbon dioxide.
+
+> **Solar Energy**
+>
+> In 2018, 33% of the UK's electricity was generated by renewable energy sources, of which photovoltaic solar energy generated 11.7%. When light shines on solar panels, it creates an electrical field. The stronger the sunshine on solar panels, the more electricity is produced. A typical home saves over a tonne of carbon dioxide per year as there are no greenhouse gas emissions to contribute to climate change. However, at times when there is no sunshine, such as at night, solar energy cannot be relied on to generate electricity.
+
+**Carbon Capture**
+
+Technological advances can replicate the way the Earth stores carbon dioxide (underground in rock formations and the oceans) in a process known as carbon capture and stores (CCS). CCS can be used with existing and new power plants. The IPCC estimates that CCS could provide 10 to 55% of the world's total carbon mitigation until 2100. It works by capturing carbon dioxide from emission sources and safely storing it. CCS can also remove carbon dioxide from the open atmosphere by converting it into a liquid 'supercritical carbon dioxide' which is then injected into sedimentary rock. An impermeable 'cap rock' prevents it from escaping.
+
+Despite potential CCS schemes at UK power stations, it has proven too costly to go ahead. It is also unclear whether the carbon dioxide would remain trapped in the long term. Additionally, it does not promote renewable energy, which prevents carbon dioxide emissions in the first place. In 2019, the UK Government granted £4.2 million to support a carbon capture and usage scheme (CCU). Tata Chemicals Europe plant in Cheshire will capture carbon emissions to produce a high grade liquid version of carbon dioxide, which is used to make chemicals found in products such as glass, baking soda, and medicines.
+
+**Planting Trees**
+
+Deforestation is a global problem as it is a major driver of climate change. According to the United Nations Environment Programme, deforestation and forest degradation occurs at a rate of 13 million hectares per year. A \$40 billion investment in reforestation and payments to landholders for conservation each year from 2010 to 2050, could increase forest carbon storage by 28%.
+
+The UK has a £24.9 million project (funded by the Department for Environment, Food and Rural Affairs) to reduce deforestation and increase forest and land restoration in Brazil. It aims to tackle climate change by reducing 10.71 million tonnes of carbon dioxide emissions over 20 years by recovering 41,560 hectares of degraded forests.
+
+**International Agreements**
+
+The UN negotiated a new international climate change agreement for all countries at the 2015 Paris climate conference which will be implemented from 2020. The European Commission has set the EU's vision for a new agreement that will reduce global emissions by at least 40% below 2010 levels by 2030, and by 60% by 2050. It was a challenge for countries to agree on targets that will go far enough to manage climate change. Some countries can afford to mitigate climate change more than others, and some are considered more responsible for causing climate change than others.
+
+#### Adaptation to Climate Change
+
+Another approach, adaptation, responds to the impacts of climate change and tries to make populations less vulnerable. Adaptation strategies are local rather than global, to respond to localised impacts. If mitigation stopped all carbon emissions from human activity, adaptation would still be required to manage the impacts of climate change that are naturally occurring and those that have already occurred.
+
+**Change in Agricultural Systems**
+
+Although the effects of climate change are uncertain, agriculture will need to adapt to them. Some ways of adapting include:
+
+- Moving production to another location due to changing temperatures and extreme weather.
+- Increasing irrigation in areas due to changing precipitation.
+- Changing the crops and varieties grown and the time of year they are planted, such as drought-resistant crops or switching to livestock production, which tends to have more guaranteed returns.
+
+They cost of adapting to climate change is more difficult for poorer subsistence farmers.
+
+The United Nations Food and Agriculture Organisation states that agriculture needs to be 'climate-smart' if it is to feed the world.
+
+**Managing Water Supply**
+
+In the UK, Londoners consume 167 litres of water each day compared to the national average of 146 litres. It is the driest part of England, contains 13% of the population of the UK, and faces the challenge of climate change: summers will get drier and winters will get wetter.
+
+There are two ways water can be managed:
+
+- Reducing Demand: As Mayor of London, Boris Johnson developed a Water Strategy to reduce London's water demand. By 2030, all London homes should have been offered a free retrofit package of water-efficient devices, including aerators.
+- Increasing Supply: Thames Water opened a desalination plant in Beckton in 2010 to increase water supply. Water is taken from the River Thames at low tide (when it is least salty). A process called reverse osmosis is used to produce drinking water for 400,000 homes. The plant requires a lot of energy (enough to power 8,000 homes), so carbon emissions need to be offset by a biofuel electricity plant.
+
+**Reducing Risk From Rising Sea Levels**
+
+London is currently well protected against rising sea levels. The Thames Barrier has been closed over 100 times since it was built, in 1982, to stop tidal surges entering central London. The barrier was designed with an expectation it would be breached once every 1,000 years, but a 50 cm rise in sea level would increase the risk to once every 100 years.

@@ -1,0 +1,576 @@
+---
+title: "Earth's Life Support Systems"
+---
+
+# Earth's Life Support Systems
+
+## Water and Carbon
+
+## Water
+
+Water is crucial for supporting life on Earth.
+
+- Water provides a medium that allows organic molecules to mix and form more complex structures.
+
+- Water helps to create benign thermal conditions on Earth. For example oceans - which occupy 71% of the Earth's surface - moderate temperatures by absorbing heat, storing it, and releasing it slowly.
+
+- Clouds made up of tiny water droplets and ice crystals reflect 20% of incoming solar radiation and lower surface temperatures.
+
+- Water vapour absorbs long-wave radiation from the Earth helping to maintain average global temperatures.
+
+The ubiquity of liquid water on Earth is due to the distance of the Earth from the Sun; it lies in the "Goldilocks Zone", which is perfect for water to exist in liquid form.
+
+## Uses of Water
+
+- Water makes up 65-95% of all living organisms and is crucial to their growth, reproduction, and other metabolic functions.
+
+- Plants need water for photosynthesis, respiration, and transpiration.
+
+- Plants also require water to maintain rigidity and to transport mineral nutrients from the soil.
+
+- In people and animals, water is the medium for all chemical reactions in the body, including the circulation of oxygen and nutrients.
+
+- Transpiration of water from leaf surfaces by evaporation cools plants, and sweating is the cooling process in humans.
+
+- Water is also used to generate electricity, irrigate crops, provide recreational facilities, and satisfy public demand. It is also used in food manufacturing, brewing, paper-making, and steel-making.
+
+## Carbon
+
+Carbon is crucial for supporting life on Earth.
+
+- Large molecules of carbon atoms, such as proteins, carbohydrates, and nucleic acids, are essential in life.
+
+- Fossil fuels, such as coal, oil, and natural gas, power the global economy.
+
+- Oil is also used as a raw material in the manufacture of products, ranging from plastics to paint and synthetic fabrics.
+
+- Agricultural crops and forest trees also store large amounts of carbon available for human use as food, timber, paper, textiles, and many other products.
+
+## Water and Carbon Cycles
+
+At the global scale, water and carbon flow in closed systems between the atmosphere, the oceans, land, and the biosphere. The cycling of individual water molecules and carbon atoms occurs on timescales varying from days to millions of years.
+
+## Inputs and Outputs of the Water Cycle
+
+- Inputs of water to the atmosphere include water vapour evaporated from the oceans, soils, lakes, and rivers, and vapour transpired through the leaves of plants. Together, these process are known as evapotranspiration.
+
+- Moisture leaves the atmosphere as precipitation (i.e. rain, snow, hail, etc.) and condensation (e.g. fog). Ice sheets, glaciers, and snowfields release water by ablation.
+
+- Precipitation and meltwater drain from the land surface as run-off into rivers. Most rivers flow to the oceans through some, in continental drylands like southwest USA, drain to inland basins. A large part of water falling as precipitation on the land reaches rivers only after infiltrating and flowing through the soil.
+
+- After infiltrating the soil, water under gravity may percolate into permeable rocks or aquifers. This groundwater eventually reaches the surface as springs or seepage and contributes to run-off.
+
+## Slow Carbon Cycle
+
+- Carbon stored in rocks, sea-floor sediments, and fossil fuels is locked away for millions of years.
+
+- The total amount of carbon circulated by this cycle is between 10 and 100 million tonnes per year.
+
+- Carbon dioxide diffuses from the atmosphere into the oceans where marine organisms, such as clams and corals, make their shells and skeletons by fixing dissolved carbon together with calcium to form calcium carbonate. On death, the remains of these organisms sink to the ocean floor. There they accumulate and over millions of years, heat and pressure convert them to carbon-rich sedimentary rocks.
+
+## Influences on the Slow Carbon Cycle
+
+## Sedimentary Rocks
+
+- Typical residence times for carbon held in rocks are around 150 million years.
+
+- Some carbon-rich sedimentary rocks, subducted into the upper mantle at tectonic plate boundaries, are vented to the atmosphere in volcanic eruptions. Others, exposed at or near the surface, by erosion and tectonic movements are attacked by chemical weathering.
+
+## Chemical Weathering
+
+- Chemical weathering processes such as carbonation are the result of precipitation charged with carbon dioxide from the atmosphere, which forms a weak acid. The acid attacks carbonate minerals in rocks, releasing carbon dioxide to the atmosphere, and in dissolved form to streams, rivers, and oceans.
+
+## Partly-Decomposed Organic Material
+
+- On land, partly decomposed organic material may be buried beneath younger sediments to form carbonaceous rocks such as coal, lignite, oil, and natural gas. Like deep-ocean sediments, these fossil fuels act as carbon sinks that endure for millions of years.
+
+## Fast Carbon Cycle
+
+Carbon circulates most rapidly between the atmosphere, the oceans, living organisms, and soils. These transfers are between 10 and 1000 times faster than those in the slow carbon cycle.
+
+## Influences on the Fast Carbon Cycle
+
+## Phytoplankton
+
+- Land plants and microscopic plankton in the oceans are the key components of the fast carbon cycle.
+
+- Through photosynthesis, they absorb carbon dioxide from the atmosphere and combine it with water to make carbohydrates.
+
+## Respiration
+
+- Respiration by plants and animals is the opposite process of photosynthesis and results in the release of carbon dioxide.
+
+## Decomposition
+
+Decomposition of dead organic material also returns carbon dioxide to the atmosphere.
+
+## Oceans
+
+Carbon exchange also takes place between the atmosphere and the oceans.
+
+- Atmospheric carbon dioxide dissolves in ocean surface waters while the oceans ventilate carbon dioxide back to the atmosphere.
+
+- Through this exchange individual carbon atoms are stored by natural sequestration in the oceans for, on average, about 350 years.
+
+## Water Balance
+
+## Precipitation = Evapotranspiration + Streamflow ± Storage
+
+The water balance equation summarises the flows of water in a drainage basin over time. It states that precipitation is equal to evapotranspiration and streamflow, plus or minus water entering or leaving storage.
+
+The principal flows in the water cycle that link the various stores are precipitation, evaporation, transpiration, run-off, infiltration, percolation, and throughflow.
+
+## Precipitation
+
+- Precipitation is water and ice that falls from clouds towards the ground. It takes several forms: most commonly rain and snow, but also hail, sleet and drizzle. Precipitation forms when vapour in the atmosphere cools to its dew points and condenses into tiny water droplets or ice particles to form clouds. Eventually these droplets or ice particles aggregate, reach a critical size, and leave the cloud as precipitation.
+
+- Most rain on reaching the ground flows quickly into streams and rivers. However, in high latitudes and mountainous catchments, precipitation often falls as snow and may remain on the ground for several months. Thus there may be a considerable time lag between snowfall and run-off.
+
+- Intensity is the amount of precipitation falling in a given time. High-intensity precipitation (e.g. 10-15 millimetres per hour) moves rapidly overland into streams and rivers.
+
+- Duration is the length of time that a precipitation event lasts. Prolonged events, linked to depressions and frontal systems, may deposit exceptional amounts of precipitation and cause river flooding.
+
+- In some parts of the world, such as East Africa and the Mediterranean, precipitation is concentrated in a rainy season. During this season river discharge is high and flooding is common. In the dry season, rivers may cease to flow altogether.
+
+## Transpiration
+
+- Transpiration is the diffusion of water vapour from the leaf pores (stomata) of plants. It is responsible for around 10% of moisture in the atmosphere. Like evaporation, transpiration is influenced by temperature and wind speed. It is also influenced by water availability to plants. For example, deciduous trees shed their leaves in climates with either dry or cold seasons to reduce moisture loss through transpiration.
+
+## Condensation
+
+- Condensation is the phase change of vapour to liquid water. It occurs when air is cooled to its dew point. At this critical temperature, air becomes saturated with vapour, resulting in condensation. Clouds form through condensation in the atmosphere.
+
+- Condensation near the ground produces dew and fog. Both types of condensation deposit large amounts of moisture on vegetation and other surfaces.
+
+## Clouds
+
+## Cumuliform Clouds
+
+Flat bases and considerable vertical development.
+
+- Most often form when air is heated locally through contact with the Earth's surface. This causes heated air parcels to rise freely through the atmosphere by convection, expand due to the fall in pressure with altitude, and cool.
+
+As cooling reaches the dew point, condensation begins and clouds form.
+
+## Stratiform Clouds
+
+- Develop where an air mass moves horizontally across a cooler surface, often the ocean.
+
+- This process, together with some mixing with turbulence, is known as advection.
+
+## Wispy, Cirrus Clouds
+
+- Form at high altitude.
+
+- Consist of tiny ice crystals.
+
+- Unlike cumuliform and stratiform clouds, they do not produce precipitation and therefore have little influence on the water cycle.
+
+## Cooling of Water Vapour
+
+- Air warmed by contact with the ground or sea surface, rises freely through the atmosphere. As the air rises and pressure falls, it cools by adiabatic expansion. This vertical movement of air is known as convection.
+
+- Air masses move horizontally across a relatively cooler surface, known as advection.
+
+- Air masses rise as they cross a mountain barrier or as turbulence forces their ascent.
+
+- A relatively warm air mass mixes with a cooler one.
+
+## Lapse Rates
+
+Lapse rates describe the vertical distribution of temperature in the lower atmosphere, and the temperature changes that occur within a parcel of air as it rises vertically away from the ground.
+
+## Environmental Lapse Rate (ELR)
+
+- The ELR is the vertical temperature profile of the lower atmosphere at any given time. On average, the temperature falls by 6.5°C for every kilometre of height gained.
+
+## Dry Adiabatic Lapse Rate (DALR)
+
+- The DALR is the rate at which a parcel of dry air (i.e. less than 100% humidity) cools. Cooling, caused by adiabatic expansion, is approximately 10°C per kilometre.
+
+## Saturated Adiabatic Lapse Rate (SALR)
+
+- The SALR is the rate at which a saturated parcel of air (one in which condensation is occurring) cools as it rises through the atmosphere. As condensation releases latent heat, the SALR - at around 7°C per kilometre - is lower than the DALR.
+
+## Catchment Hydrology
+
+## Evaporation
+
+- Evaporation is the phase change of liquid water to vapour and is the main pathway by which water enters the atmosphere. Heat is needed to bring about evaporation and break the molecular bonds of water. However, this energy input does not produce a rise of temperature in the water. Instead, the energy is absorbed as latent heat and released later in condensation. This process allows huge quantities of heat to be transferred around the planet from the oceans to the continents, and from the tropics to the poles.
+
+## Interception
+
+- Vegetation intercepts a proportion of precipitation, storing it temporarily on branches, leaves, and stems. Eventually, this moisture either evaporates (interception loss), or falls to the ground.
+
+- Rainwater that is briefly intercepted before dripping to the ground is known as throughfall. During periods of prolonged or intense rainfall, intercepted rainwater may flow to the ground along branches and leads to stemflow.
+
+## Infiltration, Throughflow, Groundwater Flow, and Run-Off
+
+- Rain falling to the ground and not entering storage follows one of two flow paths to streams and rivers.
+
+- Infiltration by gravity into the soil and lateral movement or throughflow to stream and river channels. Overland flow across the ground surface either as a sheet or as trickles and rivulets to streams and rivers.
+
+## Conflicting Ideas
+
+Two conflicting ideas explain the flow paths followed by rainwater. One relates overland flow to the soil's infiltration capacity, or the maximum rate it can absorb rain. Thus, it is argued that when rainfall intensity exceeds infiltration capacity, overland flow occurs. The second idea states that rainfall, regardless of its intensity, always infiltrates the soil.
+
+Overland flow only occurs when soil becomes saturated and the water table rises to the surface. This process is known as saturated overland flow.
+
+## Permeable Rocks
+
+Where soils are underlain by permeable rocks, water seeps or percolates deep underground. This water then migrates slowly through the rock pores and joints as groundwater flow, eventually emerging at the surface as springs or seepages.
+
+Groundwater levels on the chalk in southern England follow a distinct pattern. By late October, the water table is beginning to rise as temperatures and evapotranspiration fall. This recharge continues until late January. Groundwater levels then decline throughout the late winter, spring, and summer, reaching their lowest point in early Autumn.
+
+## Cryospheric Processes
+
+Ablation is the loss of ice from snow, ice sheets, and glaciers due to a combination of melting, evaporation, and sublimation. Meltwater is an important component of river flow in high latitudes and mountain catchments in Spring and Summer.
+
+Rapid thawing of snow in upland Britain in Winter is a common cause of flooding in adjacent lowlands (e.g. Welsh uplands and the Lower Severn Valley, Pennines and the Vale of York).
+
+## Processes of the Carbon Cycle
+
+## Precipitation
+
+- Atmospheric carbon dioxide dissolves in rainwater to form weak carbonic acid. This is a natural process. However, rising concentrations of carbon dioxide in the atmosphere, due to anthropogenic emissions, have increased the acidity of rainfall. This has contributed to increased acidity of ocean surface waters with potentially harmful effects on marine life.
+
+## Photosynthesis
+
+- The flux of carbon from the atmosphere to land plants and phytoplankton via photosynthesis averages around 120 gigatonnes per year. Using the Sun's energy, carbon dioxide from the atmosphere and water, green plants, and marine phytoplankton convert light energy to chemical energy through the process of photosynthesis.
+
+- Plants use energy in the form of glucose to maintain growth, reproduction, and other life processes. In doing so, they release carbon dioxide to the atmosphere in respiration.
+
+## Weathering
+
+- Weathering is the in-situ breakdown of rocks at or near the Earth's surface by chemical, physical, and biological processes. Most weathering involves rainwater, which contains dissolved carbon dioxide, derived from the soil as well as the atmosphere. As we have seen, rainwater is a weak carbonic acid, which slowly dissolves limestone, and chalk in a process known as carbonation.
+
+## Respiration
+
+- Respiration is the process in which carbohydrates fixed photosynthesis are converted to carbon dioxide and water.
+
+- Plants and animals absorb oxygen which burns these carbohydrates and provides the energy needed for metabolism and growth. Respiration is the reverse of photosynthesis. Whereas photosynthesis absorbs carbon dioxide and emits oxygen, respiration absorbs oxygen and releases carbon dioxide.
+
+- Respiration and photosynthesis are the two most important processes in the fast carbon cycle. The volume of carbon exchanged by respiration and photosynthesis each year is 1000 times greater than that moving through the slow carbon cycle.
+
+## Decomposition
+
+- Decomposer organisms, such as bacteria and fungi, breakdown dead organic matter, extracting energy and releasing carbon dioxide to the atmosphere, and mineral nutrients to the soil. Rates of decomposition depend on climatic conditions.
+
+- The fastest rates occur in warm, humid environments, such as the tropical rainforest. In contrast, decomposition is slow in cold environments, such as the tundra, or drylands, such as tropical deserts.
+
+## Combustion
+
+- Combustion occurs when organic material reacts or burns in the presence of oxygen. The combustion process releases carbon dioxide as well as other gases, such as sulphur dioxide and nitrogen oxides.
+
+- Combustion is a natural fuel used in many ecosystems. Wildfires caused by lightning strikes are essential to the health of some ecosystems, such as the coniferous forests of the Rocky Mountains.
+
+- Long, cold winters slow the decomposition of forest litter, which builds up on the forest floor. Fire shifts this log jam, freeing carbon and nutrients previously inaccessible to forest trees. It also opens up the forest canopy, creating new habitats and increasing biodiversity.
+
+- Combustion also results from human activities such as the deliberate felling of forests and grassland in order to clear land for cultivation or improve the quality of grazing. More important is the combustion of fossil fuels.
+
+- Despite international efforts to curb carbon dioxide emissions, oil, coal, and natural gas power the global economy and their consumption continues to grow. Currently, the burning of fossil fuels transfer nearly 10 gigatonnes of carbon dioxide per year from the geological store to the atmosphere, oceans, and biosphere.
+
+## Carbon Sequestration in the Ocean
+
+## Physical Pump
+
+- The physical carbon pump involves the mixing of surface and deep ocean waters by vertical currents, creating a more even distribution of carbon - both geographically and vertically - in the oceans. Initially, carbon dioxide enters the oceans from the atmosphere by diffusion.
+
+- Surface ocean currents then transport the water and its dissolved carbon dioxide polewards where it cools, becomes more dense, and sinks.
+
+- Downwelling occurs in only a handful of places in the oceans. One of these places is in the North Atlantic between Greenland and Iceland.
+
+- Downwelling carries dissolved carbon to the ocean depths where individual carbon molecules may remain for centuries. Eventually, deep ocean currents transport the carbon to areas of upwelling. There, cold, carbon-rich water rises to the surface and carbon dioxide diffuses back into the atmosphere.
+
+## Biological Pump
+
+- Carbon is also exchanged between the oceans and atmosphere through the actions of marine organisms. Globally, nearly half of all carbon fixation by photosynthesis takes place in the oceans. Around 50 gigatonnes of carbon is drawn from the atmosphere by the biological pump each year.
+
+- Land plants, especially trees in the rainforests and boreal forests, contain huge stores of carbon. Most of this carbon, extracted from atmospheric carbon dioxide through photosynthesis, is locked away for decades.
+
+## Change in the Water and Carbon Cycles
+
+## Dynamic Equilibrium and the Water and Carbon Cycles
+
+Most natural systems, unaffected by human activity, exist in a state of dynamic equilibrium. They are dynamic in the sense that they have continuous outputs and variable stores of energy and materials. In the short term, inputs, outputs, and stores of water or carbon will fluctuate from year to year.
+
+In the long term, however, flows and stores usually maintain a balance, allowing a system to retain its stability. Negative feedback loops within systems restore balance. In a drainage basin, unusually heavy rainfall will increase the amount of water stored in aquifers. This, in turn, will raise the water table, increasingly flow from springs until the water table reverts to normal levels.
+
+In the carbon cycle, burning fossil fuels increase atmospheric carbon dioxide, but at the same time stimulates photosynthesis. This negative feedback response should remove excess carbon dioxide from the atmosphere and restore equilibrium.
+
+## Land Use Changes
+
+## Urbanisation
+
+- Urbanisation is the conversion of landuse from rural to urban. Farmland and woodland are replaced by housing, offices, factories, and roads; natural surfaces, such as vegetation and soil, give way to concrete, brick, or tarmac.
+
+- These artificial surfaces are largely impermeable so they allow little or no infiltration and provide minimal water storage capacity to buffer run-off.
+
+## Drainage Systems
+
+- Urban areas also have drainage systems designed to remove surface water rapidly (e.g. pitched roofs, gutters, sewage systems). As a result, a high proportion of water from precipitation flows quickly into streams and rivers, leading to a rapid rise in water level.
+
+## Floodplains
+
+- In addition to changing landuse, urbanisation also encroaches on floodplains. Floodplains are natural storage areas for water. Urban development on floodplains reduces water storage capacity in drainage basins, increasing river flow and flood risks.
+
+## Farming
+
+- Farming brings changes to vegetation and soils which have implications for the carbon and water cycles.
+
+- Changes to the carbon cycle are less apparent on pasture land or where farming replaces natural grasslands. For instance, in North America, the net primary production of annual crops, such as wheat, on the Great Plains exceeds that of the original Prairie grasslands. However, carbon exchanges through photosynthesis are generally lower than in natural ecosystems. This is, in part, explained by a lack of biodiversity in farmed systems, and the growth cycle of crops often compressed into just 4 or 5 months.
+
+- Interception of rainfall by annual crops is less than in forest and grassland ecosystems . So too is evaporation and transpiration from leaf surfaces. Ploughing increases evaporation and soil moisture loss, and furrows ploughed downslope act as drainage channels, accelerating run-off, and soil erosion.
+
+- Infiltration due to ploughing is usually greater in farming systems, while artificial under-drainage increases the rate of water transfer to streams and rivers. Surface run-off increases where heavy machinery compacts soils. Thus, peak flows on streams draining farmland are generally higher than in natural ecosystems.
+
+- Farming also modifies the natural water cycle. Crops irrigation diverts surface water from rivers and groundwater to cultivated land. Some of this water is extracted by crops from soil storage and released by transpiration; but most is lost to evaporation and in soil drainage.
+
+## Forestry
+
+- Forest management in plantations modifies the local water and carbon cycles. Changing land use from farmland, moorland, and heath to forestry increases carbon stores. In a typical plantation in the UK, mature forest trees contain around 170 to 200 tonnes of carbon per hectare. This is 10 times higher than grassland, and 20 times higher than heathland.
+
+## Deforestation
+
+- The clearance of forest for farming reduces carbon storage in both the above and below-ground biomass. Soil carbon storage is also reduced by ploughing and the exposure of soil organic matter to oxidation. Further losses occur through the harvesting of crops with only small amounts of organic matter turned to soils. Soil erosion invariably accompanies arable farming. Erosion by wind and water is most severe when crops have been lifted and soils have little protective cover.
+
+## Water Extraction
+
+Water is extracted from surface and groundwater to meet public, industrial, and agricultural demand. Direct human intervention in the water cycle changes the dynamics of river flow and groundwater storage.
+
+## River Kennet
+
+The River Kennet in southern England drains an area of around 1200 square kilometres in Wiltshire and Berkshire. The upper catchment mainly comprises chalk, which is highly permeable. This groundwater contributes most of the Kennet's flow.
+
+As a chalk stream, the river supports a diverse range of habitats and wildlife. Its water, filtered through the chalk, has exceptional clarity, high oxygen levels, and is fast-flowing. Among the native fauna are Atlantic Salmon, brown trout, water voles, otters, and white-clawed crayfish.
+
+Rates of groundwater extraction have exceeded rates of recharge, and the falling water table has reduced flows in the River Kennet by 10-14%.
+
+During the 2003 drought, flows fell by 20%, and in the dry conditions of the early 1990s by up to 40%.
+
+Lower flows have reduced flooding and temporary areas of standing water and wetlands on the Kennet's floodplain.
+
+Lower groundwater levels have caused springs and seepages to dry up and reduced the incidence of saturated overland flow on the chalk.
+
+## Aquifers
+
+Aquifers are permeable or porous water-bearing rocks, such as chalk and New Red Sandstone. Groundwater is abstracted for public supply from aquifers by wells and boreholes. Emerging in springs and seepages, groundwater feeds rivers and makes a major contribution to their base flow.
+
+## Artesian Basins
+
+When sedimentary rocks form a syncline or basin-like structure, an aquifer confined between impermeable rock layers may contain groundwater, which is under artesian pressure. If this groundwater is tapped by a well or borehole, water will flow to the surface under its own pressure.
+
+This is known as an artesian aquifer. The level to which the water will rise - the potentiometric surface - is determined by the height of the water table in areas of recharge on the edges of the basin.
+
+## Impact of Fossil Fuels on the Carbon Cycle
+
+For the past two centuries, fossil fuels - coal, oil, and natural gas - have driven global industrialisation and urbanisation. Despite the development of nuclear power and renewable energy, the global economy remains overwhelmingly dependent on fossil fuels. In 2013, they accounted for 87% of global energy consumption.
+
+The combustion of fossil fuels and the transfer of carbon from the geological store to the atmosphere and oceans is the main driver of present-day global warming. One possible solution to this problem is to capture and store carbon dioxide released by power plants and industry. This new technology of carbon sequestration is known as carbon capture and storage.
+
+## Feedback in the Water Cycle
+
+Feedback is an automatic response to changes which disturb a system's balance or equilibrium. Change in natural systems can produce either positive or negative feedback responses. Positive feedback occurs when an initial change causes further change - a kind of "snowball" effect. Negative feedback is the opposite; it counters system change and restores equilibrium.
+
+Rising temperatures affect the water cycle at the global scale. In a warmer world, evaporation increases and the atmosphere holds more vapour. The result is greater cloud cover and more precipitation. These changes create a positive feedback effect. As water vapour is a greenhouse gas, more vapour in the atmosphere increases the absorption of long-wave radiation from the Earth, causing further rises in temperature.
+
+The global carbon cycle is currently in a state of disequilibrium. Human activity, primarily through burning fossil fuels, has increased the concentration of carbon dioxide in the atmosphere, the acidity of the oceans, and the flux of carbon between the major stores. Within the carbon cycle, there are feedback loops which could either restore equilibrium or induce further disequilibrium.
+
+## Monitoring Changes to the Global Water and Carbon Cycles
+
+Giving the potentially damaging impact of climate change, accurate monitoring of changes in global air temperatures, sea surface temperatures, sea ice thickness, and rates of deforestation is essential. As groundbased measurements of environment change at the global scale are impractical, monitoring relies heavily on satellite technology and remote sensing.
+
+Continuous monitoring by satellite on day-to-day, month-to-month, or year-to-year basis allows changes to be observed on various time scales. Using GIS techniques, the data can be mapped and analysed to show areas of anomalies and trends, and regions of greatest change.
+
+## Diurnal Changes
+
+Significant changes occur within a 24-hour period in the water cycle.
+
+For instance, lower temperatures at night reduce evaporation and transpiration. Convectional precipitation, dependent on direct heating of the ground surface by the sun, is a daytime phenomenon often falling in the afternoon, when temperatures reach a maximum.
+
+This is particularly significant in climatic regions in the tropics, where the bulk of precipitation is from convectional storms.
+
+## Seasonal Changes
+
+Ultimately, the seasons are controlled by variations in the intensity of solar radiation.
+
+In the UK, solar radiation intensity pursed in mid-June. A typical solar input in June in southern England is around 800 Watts per square metre; in December the input falls to little more than 150 Watts per square metre.
+
+As a result, evapotranspiration is highest in the summer months and lowest in winter. In the driest parts of lowland England, up to 80% of precipitation may be lost to evapotranspiration.
+
+## Long-Term Changes
+
+The climate record over the last million years shows the Earth's climate has been highly unstable, with large fluctuations in global temperatures occurring at regular intervals. In the past 400,000 years, there have been four major glacial cycles, with cold glacials followed by warmer inter-glacials. Each cycle lasted around 100,000 years.
+
+At the height of the last glacial - 20,000 years ago - average annual temperatures in the British Isles were 5°C lower than today, and Scotland, Wales, and most of northern England and Ireland were submerged by ice up to 1 kilometre thick.
+
+## Interdependence of the Water and Carbon Cycles
+
+## Water Cycle
+
+During glacial periods, the water cycle undergoes a number of changes. The most obvious is the net transfer of water from the ocean reservoir to storage in ice sheets, glaciers, and permafrost. As a result, in glacials the sea level worldwide falls by 100-130 metres; and ice sheets and glaciers expand to cover around 1/3 of the continental landmass.
+
+As ice sheets advance towards the equator, they destroy extensive tracts of forest and grassland.
+
+## Carbon Cycle
+
+The most striking feature of the carbon cycle during glacial periods is the dramatic reduction of carbon dioxide in the atmosphere. There has been a correlation between temperature and atmospheric carbon dioxide over the past 400,000 years.
+
+At times of glacial maxima, carbon dioxide concentrations fall to around 180 parts per million, while in warmer inter-glacial periods, they are 100 parts per million higher.
+
+## Impact of Human Activities
+
+The rapid population and economic growth, deforestation, and urbanisation in the past 100 years have modified the size of water and carbon stores and rates of transfer between stores in the water and carbon cycles. The impact and scale of these changes is most apparent at regional and local scales.
+
+The human impact on the water cycle is most evident in rivers and aquifers. Rising demand for water for irrigation, agriculture, and public supply, especially in arid and semi-arid environments, has created acute shortages. For example, in the Colorado Basin, USA.
+
+Human activity alters the carbon cycle, depleting some carbon stores and increasing others. The world relies on fossil fuels for 87% of its primary energy consumption.
+
+The exploitation of coil, oil, and natural gas has removed billions of tonnes of carbon from the geological store - a process that has gathered momentum in the past 30 years, with the rapid industrialisation of China and India.
+
+Massive deforestation has reduced the planet's forest cover by nearly 50%. Thus, the amount of carbon stored in the biosphere, and fixed by photosynthesis, has declined steeply.
+
+## Interlinkages
+
+## Atmosphere
+
+- Atmospheric carbon dioxide has a greenhouse effect. Carbon dioxide plays a vital role in photosynthesis by terrestrial plants and phytoplankton. Plants, which are important carbon stores, extract water from the soil and transpire it as part of the water cycle. Water is evaporated from the oceans to the atmosphere, and carbon dioxide is exchanged between the two stores.
+
+## Oceans
+
+- Ocean acidity increases when exchanges of carbon dioxide are not in balance. The solubility of carbon dioxide in the oceans increases with lower sea surface temperatures. Atmospheric carbon dioxide levels influence sea surface temperatures and the thermal expansion of oceans; air temperatures; the melting of ice sheets and glacials; and sea levels.
+
+## Vegetation and Soil
+
+- Water availability influences rates of photosynthesis, net primary productivity, inputs of organic litter to soils, and transpiration. The water-storage capacity of soils increases with organic content. Temperatures and rainfall affect decomposition rates and the release of carbon dioxide to the atmosphere.
+
+## Cryosphere
+
+- Carbon dioxide levels in the atmosphere determine the intensity of the greenhouse effect and melting of ice sheets, glaciers, sea ice, and permafrost. Melting exposes land and sea surfaces, which absorb more solar radiation and raise temperatures further. Permafrost melting exposes organic material to oxidation and decomposition, which releases carbon dioxide and methane. Run-off, river flow, and evaporation respond to temperature changes.
+
+## Impact of Long-Term Climate Change
+
+## Water Cycle
+
+- Climate change is already modifying the global water cycle. Global warming has increased evaporation and, therefore, the amount of water vapour in the atmosphere.
+
+## Carbon Cycle
+
+- The impact of global climate change on the carbon cycle is complex. It depends not just on rising temperatures, but also on geographical differences in rainfall amounts.
+
+- Higher global temperatures will, in general, increase rates of decomposition and accelerate transfers of carbon from the biosphere and soil to the atmosphere.
+
+## Management of the Global Carbon Cycle
+
+## Wetland Restoration
+
+- Wetlands include freshwater marshes, salt marshes, peatlands, floodplains, and mangroves. Their common feature is a water table at or near the surface, causing the ground to be permanently saturated.
+
+- Wetlands are important in the carbon cycle: they occupy 6-9% of the Earth's land surface, and contain 35% of the terrestrial carbon pool.
+
+- Population growth, economic development, and urbanisation have placed huge pressure on wetland environments. In the continental United States, the wetland area has halved since 1600. Apart from loss of biodiversity and wildlife habitats, destruction of wetlands transfers huge amounts of stored carbon dioxide and methane to the atmosphere.
+
+- Climate change and the need to reduce carbon dioxide emissions have led to a re-evaluation of the importance of wetlands as carbon sinks. In the 20th century, Canada's Prairie provinces lost 70% of their wetlands.
+
+- Restoration programmes in this area have shown that wetlands can store on average 3.25 tonnes of carbon per hectare per year. Now 112,000 hectares have been targeted for restoration in the Canadian Prairies, which should eventually sequester 364,000 tonnes of carbon per year.
+
+## Afforestation
+
+- Afforestation is the planting of trees back into deforested areas and areas which did not have trees before. Trees are carbon sinks, so they reduce the level of carbon in the atmosphere.
+
+- Trees also reduce flooding, soil erosion, and increase biodiversity.
+
+- Protecting the forests from deforestation is a cheap way of reducing the greenhouse effect.
+
+- The UN have an organisation called REDD, which gives money to developing countries to conserve their rainforests and replant them. (The Red Scheme, Amazonia; Lower Mississippi).
+
+- In 1978, China afforested 14,000 square kilometres. They planted fast growing trees, such as birch. They had soil issues - particularly desertification - so the aim was to improve this.
+
+## Agricultural Practices
+
+- Unsustainable agriculture practices, such as overgrazing, result in soil erosion and the release of large amounts of carbon dioxide released into the atmosphere.
+
+- Overgrazing and under-cultivating the land removes nutrients, leading to the drying-out of the land.
+
+- Intensified livestock farming releases 100 million tonnes of methane per year.
+
+- Ways to reduce emissions include growing crops without ploughing soil, which decreases the amount of soil erosion, with zero-tillage; polyculture, which is growing annual crops in disperse with trees as trees provide protecting from wind erosion; controlling the amount of manure that livestock produce; contour ploughing, which is ploughing across the land, so gullies are not creates and rainwater gets trapped, which stops the soil from being eroded and, therefore, holds the carbon in the ground.
+
+## International Agreements
+
+- International cooperation is needed to combat the impacts of climate change.
+
+- Historically, countries have not wanted to cooperate as by polluting they are boosting their economy.
+
+- The Kyoto Protocol (1997) was an international agreement to combat climate change.
+
+- Under the protocol, most rich countries agreed to legally reduce carbon dioxide emissions, though developing countries and some of the biggest polluters (e.g. China and India) were exempted. Several rich countries refused to ratify the treaty, such as the USA and Australia.
+
+- The Kyoto Protocol expired in 2012 but a new international agreement was reached at the Paris Climate Convention in 2015 for implementation in 2020.
+
+- The Paris agreement aims to reduce global carbon dioxide emissions below 60% of 2010 levels by 2050, and keep global warming below 2°C.
+
+- However, countries will set their own voluntary targets, which are not legally binding and a timetable for implementing them has yet to be agreed. Rich countries will transfer significant funds and technologies to help poorer countries achieve their targets.
+
+## Cap and Trade
+
+- Known as a market based approach to limit carbon dioxide emissions.
+
+- Under this scheme, businesses are allocated an annual quota for their carbon dioxide emissions.
+
+- If businesses emit less than their quota, they receive carbon credits, which can be traded on international markets.
+
+- Businesses that exceed their quotas must purchase additional credits or incur financial penalties.
+
+- Carbon offsets are credits awarded to countries and companies for schemes, such as afforestation, renewable energy, and wetland restoration. They can be bought to compensate for excessive emissions elsewhere.
+
+## Management of the Global Water Cycle
+
+## Forestry
+
+- The crucial role of forests in the global water cycle is recognised by multilateral agencies, such as the UN and the World Bank.
+
+- The UN and the World Bank, together with other organisations and governments, fund programmes to protect tropical forests.
+
+- The UN's Reducing Emissions from Deforestation and Forest Degradation (REDD) programme and the World Bank's Forest Carbon Partnership Facility (FCPF) fund over 50 partner countries in Africa, the Asia-Pacific, and South America.
+
+- Financial incentives to protect and restore forests are a combination of carbon offsets and direct funding.
+
+- Brazil has received support from the UN, World Bank, WWF, and the German Development Bank to protect its forests.
+
+- The Amazon Regional Protected Areas (ARPA) programme now covers nearly 10% of the Amazon Basin. Areas included in the programme are strictly protected.
+
+- The benefits are significant: stabilising the regional water cycle; offsetting 430 million tonnes of carbon per year; supporting indigenous forest communities; promoting ecotourism; and protecting the genetic bank provided by thousands of plant species in the forests.
+
+## Water Allocations
+
+- In countries of water scarcity, governments have to make difficult decisions on the allocation of water resources.
+
+- Agriculture is by far the biggest consumer. Globally, it accounts for 70% of water withdrawals and 90% of consumption.
+
+- Wastage of waters occurs through evaporation and seepage through inefficient water management (e.g. over-irrigating crops).
+
+- Improved management techniques which minimise water losses to evaporation including mulching, zero soil disturbance, and drip irrigation.
+
+- Losses to run-off on slopes can be reduced by terracing, contour ploughing, and the insertion of vegetative strips.
+
+- Meanwhile, better water harvesting, with storage in ponds and reservoirs, provides farmers with extra water resources.
+
+- Recovery and recycling of waste water from agriculture, industry, and urban populations is technically feasible, but as yet little used outside the developed world.
+
+- In semi-arid regions of water scarcity, such as the Lower Indus Valley in Pakistan, and the US Colorado Basin, water agreements divide up resources between downstream states.
+
+- In Pakistan, the Pubjab and Sindh receive 92% of the Indus' flow; in the Colorado Basin, water resources are allocated to California, Arizona, Nevada, Utah, and New Mexico. In both regions, the vast bulk of water is used for irrigation.
+
+## Drainage Basin Planning
+
+- The management of water resources is most effective at the drainage basin scale. At this scale, it is feasible to adopt an integrated or holistic management approach to accommodate the often conflicting demands of different water users: agriculture, industry, domestic use, wildlife habitats, biodiversity, etc.
+
+- Specific targets for drainage basin planning include run-off, surface water storage, and groundwater. Rapid run-off is controlled by reforestation programmes in upland catchments, reducing artificial drainage and extending permeable surfaces (e.g. gardens, green roofs) in urban areas.
+
+- Surface water storage is improved by conserving and restoring wetlands, including temporary storage on floodplains. Groundwater levels are maintained by limiting abstraction (e.g. for public supply, farming, and industry) and by artificial recharge, where water is injected into aquifers through boreholes.
+
+- In England and Wales, drainage basin management is well advanced. Under the EU Water Directive Framework, 10 river basin districts have been defined.
+
+- The districts comprise major catchments, such as the Severn, Thames, and Humber. Each district has its own River Basin Management Plan published jointly by the Environment Agency and DEFRA. The plan sets targets in relation to, for example, water quality, abstraction rates, groundwater levels, flood control, floodplain development, and the status of habitats and wildlife.
+

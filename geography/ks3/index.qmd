@@ -1,0 +1,34 @@
+---
+title: "KS3 Geography"
+subtitle: "Foundations in Physical, Human, and Regional Geography"
+toc: true
+---
+
+Welcome to the Key Stage 3 (KS3) Geography section. These notes cover core geographical skills, physical processes, human development, and regional case studies from around the world.
+
+## Foundations & Skills
+
+* **[Chapter 1: What is a geographer?](ch01-what-is-a-geographer.qmd)** — Explores the physical, human, and environmental worlds, the history of cartography, latitude and longitude, GPS, and reading Ordnance Survey (OS) maps using symbols, grid references, and contour lines.[cite: 1]
+* **[Chapter 2: Is Earth running out of natural resources?](ch02-natural-resources.qmd)** — Examines the Earth's four spheres, renewable versus non-renewable resources, rock types and weathering, soil profiles, rainforests, water scarcity, oil, electricity generation, and sustainability.[cite: 2]
+* **[Chapter 3: What is an economy?](ch03-what-is-an-economy.qmd)** — Covers employment sectors (primary to quaternary), farming and manufacturing systems, the rise of the tertiary sector and tourism, global trade and ports, transnational corporations, globalisation, and containerisation.[cite: 3]
+
+## Physical Geography
+
+* **[Chapter 4: What is weather and climate?](ch04-weather-and-climate.qmd)** — Details how weather is measured and recorded, cloud and rainfall formation (relief, convectional, and frontal), air pressure, anticyclones, depressions, UK climate graphs, and global climate factors.[cite: 4]
+* **[Chapter 6: Why are rivers important?](ch06-rivers.qmd)** — Follows the water cycle and drainage basins from source to mouth, river erosion, transportation, and deposition, landforms such as waterfalls and meanders, the causes of flooding in York, and flood management strategies.[cite: 6]
+* **[Chapter 9: What happens where the land meets the sea?](ch09-coasts.qmd)** — Investigates coastal geology, weathering, erosion, waves, and longshore drift, erosional and depositional landforms, the Holderness coast case study, and hard versus soft engineering at Mappleton.[cite: 9]
+* **[Chapter 11: Can we ever know enough about earthquakes and volcanoes to live safely?](ch11-earthquakes-and-volcanoes.qmd)** — Traces continental drift, sea-floor spreading, Earth's structure, and plate boundaries, alongside earthquake and volcano case studies (including Nepal 2015) and hazard prediction, planning, and preparation.[cite: 11]
+* **[Chapter 13: How does ice change the world?](ch13-ice.qmd)** — Explains glacier formation and movement, glacial erosion, transportation, and deposition, landforms (corries, arêtes, U-shaped valleys, fjords, moraines), human uses in the Lake District and Norway, and glaciology monitoring.[cite: 13]
+* **[Chapter 15: What is the future for the planet?](ch15-future-for-the-planet.qmd)** — Reviews evidence for climate change, natural and human causes, the greenhouse effect, global and UK consequences, and international mitigation efforts including the SDGs and the Paris Agreement.[cite: 15]
+
+## Human Geography
+
+* **[Chapter 7: What is development?](ch07-development.qmd)** — Defines quality of life and extreme poverty, measures development using GNI per capita, HDI, and ecological footprint, compares the UK and BRICS, and examines inequality, Nepal, gender inequality, aid, NGOs, and the UN Sustainable Development Goals.[cite: 7]
+* **[Chapter 8: One planet, many people: how are populations changing?](ch08-populations.qmd)** — Analyzes global population distribution, the Demographic Transition Model, population pyramids, population control policies in Russia and China, migration models and routes (Mexico to the USA), and urbanisation in Southampton.[cite: 8]
+
+## Regional Studies
+
+* **[Chapter 5: Is the geography of Russia a curse or a benefit?](ch05-russia.qmd)** — Looks at Russia's physical landscape, continental climate, taiga and tundra biomes, population distribution, natural resources and transport, GIS, and the geopolitics and environmental impacts of the Arctic.[cite: 5]
+* **[Chapter 10: Diverse and dynamic: how is Asia being transformed?](ch10-asia.qmd)** — Covers the monsoon climate and flooding in Southern Asia, Asian biomes and deforestation in Nepal, population distribution, rapid urbanisation in Karnataka (Bangalore), China's economic growth, and shifting global trade.[cite: 10]
+* **[Chapter 12: What are the challenges and opportunities facing Africa?](ch12-africa.qmd)** — Explores Africa's physical landscape and resources, colonial history and its legacy, savanna biomes, desertification in the Sahel, population growth, urbanisation in Ethiopia (Addis Ababa), and China–Africa trade.[cite: 12]
+* **[Chapter 14: Why is the Middle East an important world region?](ch14-middle-east.qmd)** — Surveys the physical geography, climate, and cultural diversity of the Middle East, oil reserves, economic diversification in the UAE, poverty and conflict in Yemen, regional tensions, and the Syrian war and refugee crisis.[cite: 14]

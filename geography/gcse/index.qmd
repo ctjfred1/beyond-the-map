@@ -1,0 +1,48 @@
+---
+title: "GCSE Geography"
+subtitle: "Structured notes, case studies, and exam preparation"
+---
+
+Welcome to the GCSE Geography hub. Notes are organised by exam paper and topic, following the standard physical, human, and geographical applications framework.
+
+---
+
+## Paper 1: Living with the Physical Environment
+
+### The Challenge of Natural Hazards
+* [Natural Hazards](natural-hazards.qmd)
+* [Tectonic Hazards](tectonic-hazards.qmd)
+
+### The Living World
+* [Tropical Rainforests](tropical-rainforests.qmd)
+* [Hot Deserts](hot-deserts.qmd)
+
+### Physical Landscapes in the UK
+* [The Physical Diversity of the UK](the-physical-diversity-of-the-uk.qmd)
+* [River Landscapes](river-landscapes.qmd)
+* [Glacial Landscapes](glacial-landscapes.qmd)
+
+---
+
+## Paper 2: Challenges in the Human Environment
+
+### Urban Issues and Challenges
+* [Global Pattern of Urban Change](global-pattern-of-urban-change.qmd)
+* [Urban Growth in Nigeria](urban-growth-in-nigeria.qmd)
+* [Urban Challenges in the UK](urban-challenges-in-the-uk.qmd)
+* [Sustainable Development of Urban Areas](sustainable-development-of-urban-areas.qmd)
+
+### The Changing Economic World
+* [Global Development Gap](global-development-gap.qmd)
+
+### The Challenge of Resource Management
+* [Global Resource Management](global-resource-management.qmd)
+* [Resources in the UK](resources-in-the-uk.qmd)
+* [Food](food.qmd)
+
+---
+
+## Paper 3: Geographical Applications
+
+### Issue Evaluation
+* [Issue Evaluation](issue-evaluation.qmd)

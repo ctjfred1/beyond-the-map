@@ -1,0 +1,447 @@
+---
+title: "Exploring Oceans"
+---
+
+# Exploring Oceans
+
+## Main Characteristics of Oceans
+
+## The World's Oceans
+
+## Arctic Ocean
+
+- Average depth: 1.2 kilometres.
+
+Area: 14.1 million square kilometres.
+
+- Greatest known depth: 5.6 kilometres.
+
+## Pacific Ocean
+
+Average depth: 4 kilometres.
+
+Area: 155.6 million square kilometres.
+
+Greatest known depth: Mariana Trench - 11 kilometres.
+
+## Atlantic Ocean
+
+Average depth: 3.9 kilometres.
+
+Area: 76.8 million square kilometres.
+
+Greatest known depth: Puerto Rico Trench - 9.3 kilometres.
+
+## Indian Ocean
+
+Average depth: 3.9 kilometres.
+
+Area: 68.6 million square kilometres.
+
+Greatest known depth: Sunda Trench: 7.5 kilometres.
+
+## Southern Ocean
+
+Average depth: 4-5 kilometres.
+
+Area: 20.3 million square kilometres.
+
+- Greatest known depth: South Sandwich Trench - 7.2 kilometres.
+
+## Continental Shelf
+
+The continental shelf is the area of continent that extends into the ocean. Geologically and tectonically part of the continent and submerged as sea levels change.
+
+## Continental Slope
+
+The continental slope marks the ends of continental shelves. They are steep slopes that descend to the abyssal plain. The continental slope is relatively narrow and steep, approximately 16 kilometres. The slope angle increases to 70 metres per kilometre.
+
+## Continental Rise
+
+The continental slope then gives way to the continental rise, a wide and very gently sloping zone.
+
+## Abyssal Plain
+
+The abyssal plain is a relatively flat, featureless expanse of the deep ocean floor. It is adjacent to the continental slope at depths between 3-6 kilometres. Abyssal plains appear flat due to the accumulation of sediments in some areas up to 1 kilometre thick. They make up approximately half the Earth's surface.
+
+## Seamounts and Guyots
+
+Seamounts are large geological landforms that rise from the ocean floor, but do not reach the surface. Guyots once rose above the surface of the ocean, but erosion reduced their height to below sea level. Guyots are usually more than 200 metres below the surface. Through geological time, many guyots have sunk well below sea level as the weight of the guyot on the oceanic crust makes it subside into the upper mantle. The Earth's oceans contain over 15,000 seamounts and guyots, covering an area of 8.75 million square kilometres. Guyots are important for the fishing industry because they have a high level of biodiversity, making them one of the most common marine ecosystems in the world.
+
+## Ocean Ridges
+
+Oceanic ridges are often found in the middle of oceans and are large underwater mountain ranges. They are known to be on constructive plate boundaries. They consist of discontinuous chains of basaltic mountains broken by long faults running at right angles to the ridges. At the Mid-Atlantic Ridge, one side of the abyssal plain flows eastwards and the other westwards at a rate of 1 centimetres per year, known as seafloor spreading.
+
+## Ocean Rifts
+
+Ocean rifts are found in the middle of ridges as steep-sided notches. Magma rises up from the upper mantle along the rift valley, causing the crust to be pushed apart.
+
+## Hydrothermal Vents
+
+Hydrothermal vents can be found on ocean ridges and produce heated water and minerals.
+
+## Ocean Trenches
+
+Ocean trenches are long, narrow depressions formed on the seafloor and home to some of the deepest places on Earth. They vary in depth. However, they can be 7-11 kilometres deep. They form by subduction at a convergent plate boundary, commonly where denser oceanic plate is subducted below a continental plate. They have temperatures just above freezing. There is no sunlight for processes such as photosynthesis and pressure is more than 100 times greater than on the surface.
+
+## Salinity
+
+Salinity is a measure of the concentration of sodium chloride in the water. It is expressed as grams of sodium chloride per 1000 grams of water. Freshwater salinity is usually less than 0.5 parts per thousand. In comparison, seawater salinity is typically around 35 parts per thousand.
+
+High salinity makes water denser. High temperature makes water less dense. As it gets colder, it becomes denser. Most chemicals get denser when they turn from a liquid to a solid, but water is different. When liquid water freezes into solid ice, it becomes less dense. When ice forms, water molecules arrange themselves into a rigid but open pattern. This structure is less dense than the liquid water, so ice floats.
+
+Deep water is denser than shallow water because of the weight of the overlying water. Differences in density affect water movements, such as the flow of ocean currents that move heat from the tropics to the poles and affect global climate. Just as significant are density changes in different layers of water. The main contribution to oceanic salinity is from rivers discharging water, along with mineral-rich sediment that includes salts held in solution.
+
+## Temperature
+
+As oceans absorb, store, transfer, and release heat in vast quantities, they are very important in controlling climate and influencing weather, from global to local scales. Water has a very high specific heat capacity. Much energy is needed to raise water temperature. By contrast, land heats up and cools down relatively quickly.
+
+Water temperature decreases rapidly as depth increases close to the surface. This is known as the
+
+thermocline. The depth of the warm surface layer varies both with season and location. Generally below 1 kilometre, water temperature hardly changes with increasing depth.
+
+## Warm and Cold Ocean Currents
+
+There are two types of ocean current. Firstly, the movement of surface water, approximately the top 400 metres. Secondly, the other 90% of deeper ocean water. For surface currents, solar heating causes water to expand. Equatorial ocean levels are about 80 millimetres higher than middle latitude levels, simply because they are warmer, which creates a very slight slope which water responds to by flowing down.
+
+Winds blowing over the ocean surface will push the water, thus a dominant wind blowing in one direction for 10 hours or more will cause the surface water to flow at around 2% of the wind speed, piling up water in the direction of the wind. Then gravity will play a role in moving water down the slope.
+
+This is affected, as with the movement of air, by the Coriolis effect which causes the water movement to be deflected by the spin of the Earth; to the right in the northern hemisphere and to the left in the southern hemisphere. These piles of water and the large circular currents are called gyres. Towards polar regions, the surface currents become colder and more saline, and hence they sink; these deep currents flow back towards the equator, setting up the thermohaline circulation.
+
+## North Atlantic Circulation
+
+- Relatively warm saline water flows from off the coast of Florida to the northeast as the Gulf Stream. Measuring around 200 kilometres across and up to 1000 metres deep, it transfers vast quantities of heat energy to the mid-latitudes, where it has a significant impact on the weather and climate of western Europe. The current, called the North Atlantic Drift in its northern course, tracks all the way to the Norwegian course, tracks all the way to the Norwegian coast and on into the Arctic. As the water cools, it increases in density and so starts to sink. This is one of the two most important locations in the oceans, where deep-water currents form.
+
+- The far north of the northwest Atlantic is where the cold Labrador current flows southwards from the Arctic. It is responsible for the harsh, cold winters of northeast Canada and the USA. A northward branch of the warmer Gulf Stream flows along the western coast of Greenland. This has the effect of helping to keep this coastline relatively ice-free.
+
+- The North Atlantic also receives a major inflow of water from the Mediterranean. This water is warm (13°C) and salty (37.3 ppt) as it passes through the Strait of Gibraltar and moves out into the Atlantic. Eventually, its density matches that of the surrounding water and mixing occurs.
+
+- Much monitoring and research are being carried out on open circulation in the North Atlantic in the context of climate change. It has been suggested that if vast quantities of freshwater were released from melting ice in and around the Arctic, salinity in the region would be significantly reduced. Exacerbated by rising temperatures, some models predict that the resulting reduction in seawater density could be sufficient enough to prevent water sinking in the North Atlantic, thus disrupting the ocean conveyor belt, which, in turn, would alter weather and climate.
+
+## Changes in Light Levels
+
+Incoming long-wave light energy from the Sun is not evenly distributed across the oceans, nor with depth. Light is at its most intense in the equatorial regions and the Sun's rays strike the surface at angles close to 90°. With increasing distance from the Equator, these angles progressively reduce, so an equivalent amount of light energy is spread over a greater surface area.
+
+Light is able to penetrate water but with increasing depth, light levels decrease. The layer of water where there is enough light for photosynthesis to take place is known as the photic zone.
+
+Sunlight penetrates the ocean surface to an average depth of around 200 metres, creating the photic zone, consisting of the sunlight zone and twilight zone. All marine organisms that photosynthesise require sunlight for food and are therefore limited to the photic zone.
+
+In the midnight zone, there is not enough light for photosynthesis, so despite the zone making up the majority of the ocean, it has relatively little life, both in biodiversity and in numbers. At depths below where light reaches, some organisms use bioluminescence.
+
+Ocean temperatures are largely the result of the energy transfer from sunlight to water molecules. Global sea surface temperatures are closely related to variations in sunlight. As a result, with increasing depth, temperatures decrease. Occasionally, regional sea temperatures are influenced by strong winds blowing away surface water, allowing deeper cold water to rise to the surface, for example, along the Pacific coast of South America.
+
+## Changes in Nutrient Levels
+
+A variety of nutrients such as nitrogen, iron, and zinc are needed by all organisms. Dissolved nutrients from weathered rocks are transported by rivers into the oceans and from dust carried by winds. Plankton incorporate nutrients into their tissues and these are then passed through ecosystems as consumer organisms feed on plankton and each other. Nutrients are returned to the water when organisms die and via waste products.
+
+Nutrient levels are relatively low at the surface, especially away from continents where rivers flow into the ocean, bringing dissolved minerals. Warm waters in equatorial regions are also low in nutrients. This contrasts with terrestrial environments which are most productive in equatorial regions. Any nutrients that are deposited at the surface are soon used up or sink to the ocean floor. As there is a strong decrease in temperature with depth, deeper water which is cooler and denser cannot rise to the surface through the thermocline. Nutrients from deeper down are therefore not generally brought to the surface, except where upwelling takes place, such as the Southern Ocean around Antarctica.
+
+The Sun's energy is transferred down from the surface by "marine snow" falling. This is made up of small particles, the remains of organisms living near the surface. Various organisms capture the "snow" and this provides the basis of food chains and webs for deep-water ecosystems.
+
+Hydrothermal vents at mid-oceanic ridges, sometimes reaching temperatures as high at 380°C, are rich in silica, manganese, hydrogen, sulphur, and methane. Specialised bacteria fix the energy from these erupting "smokers" and communities develop that are unlike any other on Earth. As they are not dependent on organic matter from the surface, they are not powered by the Sun's energy. Instead, organisms such as tube worms, shrimp, and small crabs obtain their energy from the chemical energy in the hot water.
+
+Cold seeps, for example, in the Gulf of Mexico, are low-temperature flows of water found in shallower water than hydrothermal vents, but are similar in that their communities are dependent on chemical rather than solar energy. Hydrocarbons, such as methane or hydrogen sulphide supply the energy.
+
+## Biodiversity
+
+80% of all life on Earth is found in the oceans, with over 250,000 different marine species having been identified.
+
+As with life on land, ocean ecosystems start with organisms capable of trapping sunlight. Producer organisms convert sunlight to chemical energy and organic matter by photosynthesis. Phytoplankton are the key oceanic producers.
+
+As with ecosystems on land, it is useful to consider net primary productivity. Total annual NPP is approximately 100 billion tonnes of carbon. Just under half of this occurs in the oceans and is a key part of the carbon cycle. Remote sensing from satellites has allowed much more accurate information to be obtained about oceanic productivity.
+
+The highest productivity regions are in locations where the supply of nutrients is greatest. Therefore, coastal regions are the most productive and deep water ecosystems are sometimes completely unproductive. In temperate coastal areas, kelp forests can have levels of NPP approaching those found in tropical rainforests. Meadows of seagrasses such as eel grass play important roles in near-shore ecosystems. Floating seaweeds such as sargassum are key producers in some locations. Pelagic ecosystems exist away from the coastal zone in the deep-waters of the open seas.
+
+## Antarctic Marine Ecosystem
+
+- Despite the low temperatures, the waters around Antarctica are one of the more productive ocean regions. Antarctica is surrounded by the Antarctic circumpolar surface current. The cold water temperature allows more oxygen to dissolve in the ocean, which is an advantage for marine life. Phytoplankton productivity is high during the summer (November to March), when there are never fewer than 12 hours of sunlight and more than 20 hours for several weeks. Therefore, the surface waters in the ocean around Antarctica are rich in nutrients.
+
+- For example, vast numbers of squid live in the Southern Ocean, feeding on primary consumers such as zooplankton and krill. Squid are very important food for a wide variety of organisms such as sperm whales, seals, penguins, fish, and seabirds. At the end of the Antarctic winter, some 100 million seabirds breed along the coast and offshore islands of Antarctica. Their chicks develop quickly to take advantage of the brief summer and then migrate north.
+
+- The physical environment greatly influences the ecosystem. For example, in February, sea ice usually extends to around 3 million square kilometres, and by late September this has grown to some 20 million square kilometres.
+
+- Compared with many other ecosystems, marine food webs and food chains in the Antarctic are relatively simple and biodiversity is comparatively low. For example, one food chain starts with phytoplankton; krill feed on these; and are, in turn, eaten by filter-feeding, baleen whales.
+
+## Salt Marsh Ecosystem
+
+Salt marshes are coastal wetlands where the ocean meets the land and are particularly common in the mid to high latitudes. The zone between low and high tide is a dynamic one. Large volumes of salt water move backwards and forwards across it, leaving the zone alternately flooded or exposed. Organisms living in this zone have evolved to cope with the sometimes rapid and frequent changes in environmental conditions.
+
+- Accumulation of sediment is a crucial factor in salt marsh development. Weathered and eroded material from inland is carried into the coastal zone by rivers. Sands and clays are deposited any may develop into a salt marsh.
+
+- Despite initial impressions, salt marshes are one of the more productive ecosystems on Earth, rivalling arable land in terms of productivity. Dissolves and solid nutrients are transported by rivers down to the coast, while regular tidal movements of water mix the water and nutrients. In this way, there is always plenty of food for the ecosystem. Light levels vary seasonally, but are a limiting factor only during the winter period.
+
+- The rhythm of the tides has a strong influence on the marsh. A clear arrangement of zones usually evolves, extending from the low tide area which is covered by salt water most of the time to the part of the marsh where only occasionally the very highest tides reach. This zonation can be see in vegetation change and is called plant succession. As vegetation changes, so do other organisms, such as insects, birds, and animals.
+
+## Ocean Resources
+
+## Non-Renewable Ocean Resources
+
+Oil and gas are non-renewable, finite resources. Since the 1950s, increasing demand for oil and gas has stimulated the extension of exploration and production to the edge of the continental shelf. Geology, especially the location of sedimentary basins, determines the location of oil and gas reserves on the continental shelf.
+
+Oil and gas prices are highly volatile, being very sensitive to changing demand in the global economy. Investment in infrastructure, both offshore and onshore, is needed to service the oil and gas industry. This includes terminals where oil and gas are transferred, storage tanks, pipelines, and refineries.
+
+Oil and gas exploitation has both positive and negative economic, social, and environmental impacts.
+
+|**Positive Impacts**|**Negative Impacts**|
+|---|---|
+|Employment opportunities.|Local communities becoming overdependent on one industry for jobs.|
+|Wealth creation.|Visual impact|
+|Raw materials for a wide range of products such as fertilisers, paints, plastics, medicines, fibres, which enable a higher standard of living.|Ecosystem disturbance such as noise and stirring up the seabed, and pollution from oil spills.|
+|The rigs act as artifical reefs underwater, increasing local populations of some organisms, such as red snapper in the Gulf of Mexico.|Contribution to greenhouse gases and therefore global warming by producing more fossil fuels.|
+
+## Gulf of Mexico
+
+- The Gulf of Mexico region is one of the most important regions in the world for oil and gas production and processing. The undersea geology of the Gulf of Mexico is rich in hydrocarbons. Offshore drilling has operated for the past 70 years, first in shallow water using rigs resting on the seabed, then into deeper waters as floating rigs were developed and shallower wells became exhausted.
+
+- Both the USA and Mexico have substantial oil fields in current production and have extended production into ever deeper water. The oil is not cheap to produce, with the marginal cost of producing another barrel put at $57, which is $20 cheaper than shale oil production but $54 more expensive than Saudi Arabian oil. Around 75% of the US's production of oil comes from wells at depths of more than 300 metres.
+
+- Supporting oil and gas production is more than 40,000 kilometres of active pipelines across the sea floor, and more than 29,000 kilometres of defunct pipeline. In addition, 45% of the US's oil refining capacity and 50% of its natural gas processing capacity are located along the Gulf Coast.
+
+- As a result of the multiplier effect, jobs in the energy industry create additional employment, which in turn attracts more employment, services, and wealth. In total, around 240,000 jobs are directly linked to US energy industry in the Gulf, and New Orleans and Houston are among the top 10 ports in the world in terms of weight of cargo handled.
+
+## Renewable Ocean Resources
+
+Tidal energy makes use of the flow of water with the rise and fall of tides. This is not new as mills driven by water wheels turned by tides have existed for centuries.
+
+As with hydroelectric power, tidal power potential is dependent on local physical geography, for example, the shape of the coastline and tidal range. Tides are reliable, regular, and predictable. Most coastlines experience two high and two low tides approximately every 24 hours.
+
+One way to obtain tidal energy is to use a barrage by constructing a dam-like structure across part of the coast, usually an estuary. Gates in the barrage open as the tide rises. At high tide the gates close, creating a tidal lagoon. As the tide falls, this stored water is then released through the barrage's turbines and back out to sea, generating electricity.
+
+The Shiwa Lake scheme in South Korea is the world's largest tidal power station, generating 254 megawatts of power at its maximum output. It became operational in 2011, making use of an earlier sea wall built for flood defence and agricultural purposes. Water is released at low tides in controlled ways so as to flush out pollution and help improve water quality. One fundamental problem with all such schemes is that they cannot provide base power. They cannot generate power throughout 24 hours and so will always need a back-up source of energy.
+
+## Swansea Bay Tidal Lagoon
+
+- A 320 megawatt tidal power station was planned for Swansea Bay in South Wales. A 9.5 kilometre long breakwater would have enclosed an area of 11.5 square kilometre and 16 turbines would spin using both the incoming and outgoing tides. This would be enough to power about 155,000 homes. The Swansea Bay scheme was based on large-scale, advanced engineering and was intended to pave the way for other schemes both in the UK and elsewhere. The estimated cost was put at £1 billion.
+
+- The developers argued that there were a number of advantages to the scheme, such as the renewable flow energy source; low carbon dioxide emissions; estimated working life of 120 years; and the creation of recreation and tourism opportunities, such as fishing and sailing.
+
+- However, there were concerns, particularly sediment movements within Swansea Bay; worsened water quality due to more limited flows; disturbances to the marine ecosystem; and damaging effects for stone quarries in Cornwall.
+
+- Ultimately, the plan was scrapped in 2018. The UK government argued that the cost of the scheme was too high for its benefits. As yet, the UK generates no energy from tides, despite having many locations with high tidal ranges.
+
+## Sea Floor Mining
+
+Discoveries of mineral deposits, ferrous and non-ferrous, on the seabed opened up the possibilities of underwater mining.
+
+Until about 40 years ago, the sea floor was regarded as an unrewarding environment for discovering mineral deposits. Then, potato-sized manganese nodules were found covering large areas of the central Pacific. However, operations to recover them were unprofitable. Increases in the prices of minerals, such as gold, silver, copper, lead, iron, and zinc have reignited commercial interest in sea floor mining.
+
+The growth in the use of Rare Earth Elements in electronic technology has also given a boost to sea floor mining. Their unique properties are essential to miniaturisation in electronic products such as smartphones.
+
+There is also a geopolitical dimension relevant to mining REEs as they have a strategic importance, for example, in telecommunications and military hardware such as missiles. Currently, production of REEs is dominated by China. The reliance on source for the supply of these vital commodities is a significant concern for the USA, Japan, and the EU.
+
+Seabed mining is not without concerns. Mining is focused in and around the mid-ocean ridges and hydrothermal vents which are sources of some minerals. Given the absence of knowledge about the environment and ecosystems in the ocean deeps, it is difficult to assess potential damage from mining. Different vent sites have ecosystems unique to them. So little of the deep ocean has been systemically researched that mining could severely damage these sensitive locations before they have been fully investigated.
+
+## Governance of the Oceans
+
+In 1968, the American ecologist Garrett Hardin published an article entitled "The Tragedy of the Commons". He argued that tension exists between the interests of everyone and self-interest. This is particularly so when a resource belongs to all - the global commons. He argued that people tend to exploit the resource without considering their impact on it.
+
+Various frameworks for managing oceans as a common resource have been developed. The United Nations Convention on the Law of the Sea (UNCLOS) is an international agreement that attempts to define the rights and responsibilities of countries with regard to the coastal zone and beyond. Most but not all countries have signed the convention. The USA is the most obvious non-signatory. Landlocked countries are given free right of access to and from the sea under UNCLOS rules.
+
+The system of coastal zones can be disputed by countries and is difficult to implement. For instance, the UK claims the tiny island of Rockall, some 460 kilometres west of the Outer Hebrides. Part of the UK's EEZ gives legal access to the seabed around it. Countries can extend their EEZ if they show that the continental shelf extends beyond the 200 nautical mile limit. This can lead to significant overlaps and international disputes, notably in the Arctic and the South China Sea.
+
+Concerns also focus on the existence of separate treaties governing other uses of the ocean. Laying sea floor cables, dumping waste, and fishing are governed in different ways.
+
+The International Seabed Authority was created by the UN as part of UNCLOS. It is intended to oversee the exploitation of seabed resources in the oceans. However, hydrothermal vents, their minerals, and unique ecosystems had not been discovered when UNCLOS was negotiated, so are not included.
+
+## Marine Reserves
+
+Like national parks on land, marine reserves are intended to protect marine habitats and ecosystems. It is recognised that some marine locations have unique biological, geological, historic, and cultural features, which should be protected in their entirety. Marine reserves are also seen as an important means of increasing the ocean's resilience to the challenges of climate change, including water warming and acidification.
+
+Around the UK, there are 207 Marine Protected Areas (MPAs) of different types. Some are for conservation, for example, around Lundy Island in the Bristol Channel. Others protect underwater reefs such as those around St Kilda in the Western Isles of Scotland or estuaries such as the Exe in Devon.
+
+A persistent problem of international management is the lack of any means of enforcement. Governments can sign treaties and make promises, but punishing those that break treaties is beyond the remit of the UN.
+
+## Chagos Marine Reserve
+
+- Sovereignty over the Chagos Archipelago in the Indian Ocean is disputed between Mauritius, a former colony of the UK, and the UK. Mauritius has repeatedly argued that the archipelago is part of its territory and that the UK claim is a violation of UN resolutions banning the breaking up of colonial territories before independence.
+
+- In 2010, the UK designated more than 640,000 square kilometres to be a complete no fishing marine protected area. Within the reserve are tropical islands, coral reefs, ocean trenches, abyssal plains, and seamounts. The archipelago is comparable in its contribution of marine environments and biodiversity to the Great Barrier Reef or the Galapagos Islands. All extractive activities, such as industrial scale fishing and ocean seabed mining, are prohibited.
+
+- Although the Chagos coral reefs have been damaged by the effects of global warming (e.g. coral bleaching), because the human impact is small, they have recovered strongly. Most of the reefs are healthy and the advantage of some of the cleanest seawater in the world. Marine species benefiting from protection are fish, including migratory species, such as yellowfin, bigeye tuna, and silky sharks. Turtles (green and hawksbill) and many seabirds (sooty terns and red-footed boobies) use the islands for breeding. Habitat recovery includes the removal of coconut trees introduced for commercial plantations.
+
+- Whatever the environmental impact, the international legal dispute has not gone away. In 2015, the Permanent Court of Arbitration in the Hague unanimously held that the MPA which the UK created was in violation of international law.
+
+## Human Pollution of Oceans
+
+Pollution occurs when human activity adds a substance to the environment that affects organisms adversely and at a rate greater than that at which it can be rendered harmless. Point source pollution is the release of pollutants from a single, clearly identifiable location such as a leaking seabed pipeline. Non-point source pollution is the release of pollutants from several, widely dispersed origins, such as exhaust fumes from a ship's diesel engines.
+
+Many pollutants originate far inland and are transported to the ocean via rivers or through fallout and absorption from the atmosphere. Pollutants of particular concern include petroleum, nitrate and phosphate fertilisers, pesticides such as DDT, and industrial contaminants such as heavy metals. Even noise pollution, from activities such as shipping, seismic exploration, and sonar, can affect the behaviour and health of marine mammals like whales and dolphins.
+
+## Fossil Fuel Burning
+
+The combustion of fossil fuels produces several pollutants, such as carbon dioxide, sulphur dioxide, nitrogen oxides, and particulates. Shipping of all types relies on fossil fuels for power. Ocean routes account for a very great tonnage of goods and distances can be long, total emissions by shipping are significant at the global scale.
+
+Overall, sea transport is responsible for 9% of annual sulphur dioxide emissions and 15-30% of nitrous oxide pollution. Moreover, shipping accounts for 3.5-4% of all greenhouse gas emissions from human activities. Most air pollution from ships is released in the northern hemisphere where the busiest international shipping routes are concentrated.
+
+Long Beach in Los Angeles, San Francisco, Galveston, and Pittsburgh are examples of major US ports where air pollution from ships can be a serious hazard. Long Beach port is ranked second in the USA and tenth in the world in terms of tonnage handled, around 78 million tonnes per year. With around 30,000 jobs directly linked with the port and some 300,000 connected indirectly to southern California, port operations are vital to the region's economy.
+
+Diesel fuel is linked to pollution as it produces nitrogen oxide emissions, which have been linked to respiratory disease and lunge cancer. Their high sulphur content is also harmful to the environment since sulphur, when mixed with water and air, forms sulphuric acid, the main component of acid rain. Recently, the International Maritime Organisation announced that all vessels must switch to a cleaner fuel with a lower sulphur content by 2020, but little progress has been made.
+
+## Algal Blooms
+
+Pollutants such as nitrates and phosphates in lakes and seas create a rich soup of nutrients which stimulate blooms of algae. This can lead to the reduction in the level of dissolved oxygen in the water and the consequent death of fish.
+
+Many of the impacts are unintended but the externalities can be very negative. For example, the development of golf courses in coastal resorts in Jamaica involves management strategies that use fertilisers and pesticides to maintain the greens and fairways. The nitrates used in fertilisers inevitably run-off into the sea where they help feed the algae that, in turn, reduces sunlight and thus photosynthesis of coral.
+
+## Radioactive Waste
+
+The nuclear industry expanded rapidly after the Second World War in Europe, China, and the USA, with its increased application to energy production, medical, and industrial purposes of large quantities of nuclear waste. At first, the oceans were seen as the ideal dumping ground as radioactivity would be dispersed throughout the vast volume of water.
+
+From 1946 to 1993, 13 countries with nuclear industries disposed of radioactive liquids and solids including reactor vessels that still contained nuclear fuel in the oceans. In addition, 8 nuclear submarines have sunk or were scuttled. The Russia K-27 was sunk in 1981 and is lying on the floor of the Kara Sea in 33 metres of water. Its nuclear reactor with its enriched uranium fuel remains on board. However, seawater is very corrosive and in time, the submarine's structure will weaken and eventually release high-level radioactive material into the sea.
+
+The Fukushima nuclear power plant in Japan leaked substantial quantities of radioactive material following damage caused by the effects of the tsunami in 2011. Radiation is known to accumulate in the marine food chain. Strict bans have been imposed by the Japanese government on the catching and consumption of shellfish and fish in the immediate vicinity of the Fukushima plant. Given that leaks of radioactive water continue to seep into the sea, these bans are likely to be in place for a long time. Air-borne radiation has been carried much further afield. Low-level radiation originating from Fukushima has been identified off the coast of the northwest USA.
+
+## Climate Change
+
+## Ocean Acidification
+
+Within the Earth's carbon cycle, the oceans are a significant sink for carbon. It has been estimated that 30% of the anthropogenic carbon dioxide produced over the past 250 years has been absorbed by the oceans. Without this absorption in the oceans, the level of atmospheric carbon dioxide would probably have already gone past a critical tipping point.
+
+Present-day ocean chemistry has been changing due to the addition of carbon dioxide. The fundamental and rapid change in the ocean's pH has far-reaching consequences for marine organisms, ecosystems, and potentially for human societies. Average global surface ocean pH has already falling from a pre-industrial level of 8.2 to 8.1, but the process is known as acidification.
+
+As oceans become more acidic, molluscs and crustacea needing to build a shell or coral needing to built its mineral skeleton are less able to accumulate calcium carbonate. These members of the lower trophic levels are more susceptible to predation and less likely to reach maturity and breed. If these organisms reduce in numbers, the higher trophic levels in marine ecosystems are put at risk. Beyond a loss in biodiversity, acidification threatens fisheries and aquaculture, for example, fish farms. Food security for millions of people is thereby jeopardised, as is eco-tourism, for example, to coral reefs.
+
+Some of the countries most dependent on seafood for protein in people's diets include LIDCs and EDCs such as The Gambia, Bangladesh, and island states in the Pacific such as Fiji. In some countries, seafood can account for around 50% of dietary protein and many of these countries have limited agricultural alternatives for protein production. By 2050, both population increases and the impact of ocean acidification on marine ecosystems are likely to cause greatest stress on fishing in the tropics.
+
+Although changes to fish stocks are being strongly linked to ocean acidification, the overall picture is not clear. Some predatory species switch prey and seem to show few negative effects but then such behaviour puts them in conflict with other predatory species which decline.
+
+## Warming Oceans
+
+Corals are marine polyps, a type of invertebrate. Each polyp is a sac-like animal typically only a few millimetres in diameter and a few centimetres in length. They secrete a protective skeleton around themselves made up of calcium carbonate. Some corals catch their food by using small stinging tentacles, but most live in symbiosis with algae known as zooxanthellae. In return, the algae are sheltered within the hard coral skeleton and obtain some minerals from the coral. The algae contain pigments which give coral its colours.
+
+Coral requires particular environmental conditions:
+
+## Temperature
+
+Mean annual water temperature not less than around 18°C, ideally around 26°C.
+
+## Salinity
+
+Corals require salinity levels greater than 30-32 ppt.
+
+## Water Depth
+
+- 25 metres or less. However, corals die if exposed to the air for too long so grow only as high as the lowest tides.
+
+## Light
+
+Algae require light for photosynthesis.
+
+## Clear Water
+
+Sediment reduces the light available for photosynthesis. It can also cover the coral and clog up the feeding tubes.
+
+## Wave Action
+
+The water needs to be well oxygenated so some wave action is needed, but not so much that it might physically damage the coral.
+
+If temperatures exceed coral's tolerance, the relationship between coral polyp and algae is disturbed. At its most extreme, many of the algae are expelled, depriving the coral of colour. These coral bleaching episodes have been noticed all around the tropics. Intensive studies are indicating that bleaching is a highly complex event. It is also associated with changes in salinity, for example, a sudden flood of freshwater run-off from the land.
+
+## The Great Barrier Reef, Australia
+
+- Coral reefs are known as the "rainforests of the oceans", due to the similarities between the two ecosystems. Their features include:
+
+   - Very high biodiversity - more than 25% of all marine life live on coral reefs. The Great Barrier Reef is home to approximately 1500 fish species; 350 coral species; 4000 mollusc species; 500 algae species; 6 of the 7 turtle species in the world; 24 seabird species; over 30 species of whale, dolphin, and the dugong.
+
+   - Efficient recycling of energy and matter, with the vast majority of nutrients tied up in reef organisms.
+
+- Many fish and molluscs such as limpets eat algae growing on the coral, thereby preventing the coral being smothered. Predatory fish such as sharks and groupers eat smaller fish, keeping populations in balance. Many animals such as sea squirts and marine worms filter seawater, removing organic particles that would soon turn the water cloudy. Throughout any coral reef, complex food chains and webs sustain what is one of the most diverse ecosystems on the planet.
+
+- The dangers posed to the biodiversity of coral reefs from climate change include increased sea water temperatures which lead to coral bleaching events; sea level rise increasing the depth of water over corals thereby reducing light levels; increased wave energy from greater number of more intense tropical storms; ocean acidification reduces coral's ability to build carbonate structure.
+
+- In 2017, researchers found that 91% of the coral reef had been bleached at least once during 3 bleaching events of the past 20 years, the most serious event occurring in 2016. Another major bleaching event occurred in 2017 after the report was published.
+
+- Threats to coral ecosystems represent both direct and indirect impacts for human communities. Coral reefs provide provisioning, regulating, cultural, and supporting ecosystem services. They directly act as a buffer for coastlines from high energy waves such as during a tropical storm or from a tsunami. Without them, losses of life, property, and amenities such as beaches would be greater. The global economic value of shoreline protection from coral reefs has been estimated at about $10 billion per year.
+
+- Coral reefs play a significant role in acting as "nursery locations" for many fish species which are then harvested by humans. Loss of this local supply of fresh protein would be extremely detrimental to communities in LIDCs and some EDCs already suffering from undernourishment.
+
+- Recreational fishing also generates significant employment and income for some communities, which spreads through the area due to the multiplier effect. Other recreational activities such as scuba diving and snorkelling also attract visitors. The white-sand beaches often associated with coral reefs are made up of broken-down fragments of coral. It is not just tourists who value the cultural services of coral reefs; they have long played a significant role in the songs, poetry, art, and folklore of local communities.
+
+## Sea Level Change
+
+The key factors that are responsible for present-day rises in sea levels are:
+
+## Thermal Expansion of Water
+
+- Global warming is resulting in an increase in surface water temperatures. As its temperature rises, the density of seawater decreases, which brings about an increase in the volume of water in ocean basins. This thermal expansion of water causes a rise in sea level.
+
+## Melting of Glaciers and Ice Caps
+
+- Global warming is resulting in an increase in air temperatures. As a result, glaciers and small ice caps such as in the Andes and Himalayas are melting. The water released flows via rivers into the oceans, thereby contributing to rising sea level.
+
+## Melting of the Greenland and Antarctic Ice Sheets
+
+- A complex picture exists for these vast areas. In general, the central portion of the ice sheets are thickening slightly as ice accumulates. The margins of the ice sheets are, however, ablating and thinning rapidly, and flows of ice towards the sea are accelerating.
+
+## Socio-Economic and Political Factors Influencing Oceans
+
+## Globalisation
+
+Oceans have always been important as a means of transportation. Both goods and people have travelled over increasing distances. Since the growth of intercontinental air travel, people now tend to travel mainly short distances by sea, for example, ferries between the UK and Europe.
+
+Globalisation in the 21st Century differs significantly from earlier activities such as gold and silver shipping from South America to Europe in the 1500s, or the slave trade. Total world trade has more than trebled to 45% of global GDP since the 1950s. Global connections affect the everyday lives of billions of people, with global brands recognised in most countries and billions of people purchasing products made outside their own country.
+
+Oceans have a role in time-space compression. This refers to the world being considered a "smaller place" as interconnections increase, allowing significant parts of the global economy to operate as an integrated production line. Developments in ocean transport have increased the speed and reliability of delivery.
+
+## Global Shipping Routes
+
+The principal shipping routes follow a relatively simple pattern. An east-west corridor links North America, Europe, and Pacific Asia through the Suez Canal, Malacca Straits, and the Panama Canal. A major route also extends from Europe to eastern South America and then various secondary routes, such as between Brazil and South Africa.
+
+The vast majority of trade and therefore shipping takes place between the 3 hubs of the global economy: East Asia, Europe, and North America. The relative absence of trade routes in the Global South is both a cause and an effect of the relative development status of the many LIDCs and EDCs in South America and Africa.
+
+## Canal Routes
+
+The Suez Canal opened in 1869. The Panama Canal was completed and opened in 1914 under USA control. These engineering projects are two of the most significant maritime shortcuts ever built and have had far reaching consequences for trade and politics. The accidental blockage of the Suez Canal for a week in March 2021 is estimated to have cost the global economy about $10 billion. Around 12% of global trade passes through the Suez Canal.
+
+China has recently renewed the idea of helping to construct the Kra Canal through the Malay Peninsula, linking the Gulf of Thailand and the Andaman Sea. It will provide a shorter route between the Indian Ocean and the Pacific Ocean, presently served by the Malacca Straits, by 1200 kilometres. Currently, around 15-20% of global trade and 30% of global crude oil shipments travel through these waters annually, but they are very narrow and difficult to navigate, creating a bottleneck.
+
+The physical geography of the coast is an important influence on port location. Depth of water, tidal range, and shelter are key factors. Natural harbours such as Sydney, San Francisco, and Singapore are longestablished ports. However, with increasingly ambitious engineering, harbours can be developed in previously unused locations. For example, extensive dredging and dock construction have allowed Europoort to develop at the mouth of the River Rhine in the Netherlands.
+
+## Marine Technology
+
+Technological changes in ocean shipping, including ports, have revolutionised movement of all types of products by sea. Containerisation is fundamental to the process of globalisation. By using standard-sized metal boxes to move a wide variety of goods, costs have been reduced dramatically. The elimination of loose cargo handling, reduces costs at every stage of a journey from factory to final distribution centre. Ocean freight rates have reduced as a result, and the time taken for goods to travel around the globe has greatly reduced.
+
+Bulk carries of goods such as oil, mineral ores, and grains have also increased in size and achieved similar scale economies. The largest oil tankers carry some 3 million barrels of oil, equivalent to some 440,000 tonnes. Iron ore carriers can be nearly as big at 400,000 tonnes. Cruise ships have also been a growing presence. The largest of these are up to 225,000 tonnes, 360 metres long, and can carry around 6000 passengers and 2300 crew.
+
+Until 2005, Singapore was the world's busiest port in terms of total tonnage handled. It is now second after Shanghai. However, Singapore remains the world's largest trans-shipment port in terms of goods in and out.
+
+## Submarine Cables
+
+Oceans can also be crossed below the surface. The first submarine cables were laid in the second half of the 1800s, notably the first trans-Atlantic telegraph cable in 1866. By the early 1900s, a global telegraphic network had been laid. Telephone cables were laid during the 1950s. Today, fibre optic cables cover the oceans, forming an essential part of the globalisation telecommunications network, especially between London, New York, and Tokyo.
+
+When laying a new cable route, several cables are laid at the same time so that if one were to fail, traffic can be swiftly re-routed. In the past 20 years, the greatest amount of cable laying has been in Pacific Asia. A submarine link across the Arctic is also being developed between locations such as London and Tokyo.
+
+## Conflict via Oceans
+
+Rival countries have long argued about the right of their ships to sail freely across the seas and to have access to ocean resources. The establishment of sea areas in international law such as the "exclusive economic zone" has not been straightforward. In some locations, marine boundaries continue to be disputed. Geopolitics can be especially contentious in ocean settings. The Arctic is likely to witness increasing tensions as the region warms and the Arctic Ocean becomes more accessible.
+
+Over the centuries, gaining naval supremacy has been important to the political and economic ambitions of countries. Almost all empires in modern times have relied on naval power. Today naval power remains a significant element for many countries wishing to preserve or expand their spheres of influence. A superpower such as the USA and emerging powers such as India and China either maintain or are growing their ability to exert power via the oceans.
+
+## Piracy
+
+Piracy has various legal definitions but essentially it is the act of boarding any vessel with intent to commit theft or any other crime, and with an intent or capacity to use force in furtherance of that act. Piracy takes place not just out at sea but also close to shore and in harbours.
+
+With the rise in transcontinental shipping associated with globalisation has come a rise in piracy. This has occurred recently and more than a century after the virtual disappearance of marine pirates.
+
+There are two areas where significant and recent piracy activities have occurred: the western Indian Ocean and Southeast Asia. The former includes the strategically important route through the Gulf of Aden and Red Sea, which leads to the Suez Canal. In Southeast Asia, the Malacca and Singapore Straits are maritime choke points, adding to the vulnerability of shipping. The Gulf of Guinea in West Africa is the other main location where piracy has been taking place.
+
+Pirates have tended to attack large vessels such as bulk carriers, container, and cargo ships. The ship and its crew have then been held for ransom. There is a clear seasonal pattern to attacks in the western Indian Ocean. The monsoon seasons, and in particular the summer one, register fewer incidents.
+
+The threat posed by the sharp increase in attacks in the last 20 years has resulted in international action. A substantial maritime coalition involving the EU, NATO, the USA and a hot of countries such as Russia, India, China, Japan, and South Korea patrolled the most vulnerable areas. As a result of military surveillance, attacks in the Indian Ocean have reduced significantly in the past few years. Military deterrence has also been stepped up in the Gulf of Guinea as "petrol-piracy" has increased. Tankers, drilling platforms, and supply vessels have become targets.
+
+The reasons behind the rise in piracy are complex. Piracy often has strong links to organised crime networks. The profits from piracy are channelled through various economic systems, such as land and house purchases. The fishermen of Somalia link the growth of piracy to the loss of their traditional fisheries due to industrial scale fishing in the area by boats from outside the region.
+
+## Ocean Routes for Refugees
+
+A refugee is a person who owing to a well-founded fear of being persecuted for reasons of race, religion, nationality, membership of a particular social group, or political opinion, is outside the country of his or her nationality.
+
+Migrants crossing the Mediterranean from Africa to Europe are not new. The relatively wealth countries of western Europe have long attracted migrants from North Africa, especially if strong historic links exist between countries such as Algeria and France, and Morocco and Spain. Continuing political instability and a lack of progress in raising standards of living mean that in several countries, traffickers find plenty of desperate people willing to pay substantial sums of money to be smuggled.
+
+Refugees head towards the Mediterranean from a number of different countries in sub-Saharan Africa and the Middle East; many as the result of a surge in armed conflict, for example, Syrians fleeing civil war, or Eritreans escaping from a country with one of the worst human rights records. By the time some migrants have reached the Mediterranean, they would have survived crossing the Sahara.
+
+Refugees travelling by boat target various destinations. Australia is often the intended destination for Vietnamese boat people or Tamils fleeing from Sri Lanka. People leaving Bangladesh and Myanmar tend to travel south, ending up in Thailand, Indonesia, and Malaysia.
+
+Taking advantage of the desperation of these refugees, people traffickers control the smuggling routes to the coast and onto boats. The perils of sea crossings and the poor physical conditions of the boats have resulted in many migrant deaths.
+
+As with piracy, the response to marine-based migration is international. Global governance is playing an increasing role in dealing with both the causes and consequences of flows of refugees using the ocean as escape routes. The UNHCR and the EU, for example, try to manage the flows of forced migrants. Maritime patrols in the Mediterranean rescue refugees adrift in unseaworthy boats and resettlement programmes try to avoid refugee camps becoming permanent homes for displaced people.
+

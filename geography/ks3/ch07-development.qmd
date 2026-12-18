@@ -1,0 +1,138 @@
+---
+title: "Chapter 7 - What is development?"
+---
+
+
+Development is a complex term. Most simply, development means people reaching an acceptable standard of living or quality of life. Quality of life means the general wellbeing of people, which includes income, health, education, employment, and the environment. The access people have to quality sanitation will impact their health and therefore will affect their quality of life.
+
+Every country in the world is at a different stage of development. If a country is developing, it is changing for the better. This is a complex process to achieve and maintain, often with many barriers and setbacks to overcome.
+
+The World Bank uses a wealth indicator to define poverty. It has set a poverty line of $1.90 or £1.40 per person per day - those receiving less than that are said to be living in extreme poverty. The World Bank believes that, in 2013, an estimated 767 million people lived below this poverty line figure. That's almost 11 people in every 100 in the world or 10.7% of the world's population.
+
+**Development Compass Rose**
+
+Understanding and questioning the idea of development involves thinking about a variety of factors. The Development Compass Rose (DCR) is a tool to support this thinking. The DCR encourages you to ask a range of questions and explore links between 4 areas - Natural, Social, Economic, and Political. 
+
+![Screenshot 2026-07-02 at 11.37.18.png](chapter-7-what-is-development.assets/Screenshot%202026-07-02%20at%2011.37.18.png)
+
+#### Distribution of Money
+
+The World Bank is an international organisation which provides loans, advice, and research to countries to support economic development. The World Bank uses one main indicator to measure development, Gross National Income (GNI) per capita. This is the dollar value of a country's final income in a year, divided by its population. It can be used to compare development at a global scale.
+
+![Screenshot 2026-07-02 at 11.40.19.png](chapter-7-what-is-development.assets/Screenshot%202026-07-02%20at%2011.40.19.png)
+
+#### Different Measures of Development
+
+**Human Development Index**
+
+There are things to consider, other than just GNI per capita, when measuring development. In 1990, the Human Development Index (HDI) was created to better measure development. HDI combines three elements:
+
+- **Living Standards**: GNI per capita.
+- **Health**: Life expectancy.
+- **Education**: Average number of years of schooling.
+
+HDI has a value between 0 and 1. The higher the number, the greater the level of development.
+
+![Screenshot 2026-07-02 at 11.42.36.png](chapter-7-what-is-development.assets/Screenshot%202026-07-02%20at%2011.42.36.png)
+
+**Environmental Impact**
+
+Some development experts believe that development should consider the impact of human activities on nature, or its ecological footprint. This is a measurement of how many natural resources a country consumes and how many planets would be required to support the world if every country consumed that amount.
+
+![Screenshot 2026-07-02 at 11.43.44.png](chapter-7-what-is-development.assets/Screenshot%202026-07-02%20at%2011.43.44.png)
+
+#### Changing Development
+
+The UK economy has changed a lot in the last 200 years. The Industrial Revolution led to change. Other countries, such as Germany and the USA, went through a similar process. People began to leave the countryside for new jobs in growing cities. New ideas and inventions transformed the country. This growth happened at a relatively slow rate compared to other countries.
+
+| **UK in 1791**                                                                                                                                                  | **UK in 2011**                                                                                                                            |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Population: 11 million. 80% lived in the countryside.                                                                                                           | Population: 65 million. 17% lived in the countryside.                                                                                     |
+| Work: 75% employed in primary sector, 15% in the secondary industry, and 10% in the tertiary industry.                                                          | Work: 1% employed in primary sector, 18% in the secondary industry, and 57% in the tertiary industry. 24% in the new quaternary industry. |
+| Education: Only a select few children were allowed to attend school.                                                                                            | Education: Legal requirement for children to attend school from 5 to 16.                                                                  |
+| Health: 25% of people died before they were 5 years old. Average life expectancy was 40 years. However, people could live to over 50 if they reached adulthood. | Health: 5 in every 1,000 children born in the UK die before the age of 5. Life expectancy is 79 years for a man and 83 for a woman.       |
+| Travel: It took 10 days to travel from London to Edinburgh by road.                                                                                             | Travel: It takes 80 minutes to fly from London to Edinburgh.                                                                              |
+| Voting: Only 5% of the male population could vote in elections.                                                                                                 | Voting: From the age of 18, all UK citizens can vote in elections.                                                                        |
+
+![Screenshot 2026-07-02 at 11.52.18.png](chapter-7-what-is-development.assets/Screenshot%202026-07-02%20at%2011.52.18.png)
+
+**BRICS**
+
+Today, 5 countries (Brazil, Russia, India, China, and South Africa) are considered to be at a similar stage in a process of rapid economic development. These are called BRICS. These countries are developing at a rapid rate, all at once, as they benefit from global inventions and ideas. Countries like the UK developed more slowly. The inventions and discoveries were made more slowly, leading to a slower rate of development.
+
+In some ways, China is becoming more developed than countries like the UK.
+
+- In 2010, China became the world's largest exporter of manufactured goods.
+- China is now the second largest economy in the world, after the USA.
+- In the last 35 years, China has lifted 800 million people out of poverty.
+
+![Screenshot 2026-07-02 at 11.54.20.png](chapter-7-what-is-development.assets/Screenshot%202026-07-02%20at%2011.54.20.png)
+
+#### Inequality in Development
+
+Inequality also occurs within countries and even within cities or neighbourhoods. We now need to zoom between the scales, from global to local, to look at internal patterns of development.
+
+![Screenshot 2026-07-02 at 11.58.05.png](chapter-7-what-is-development.assets/Screenshot%202026-07-02%20at%2011.58.05.png)
+
+Household surveys are used to measure poverty around the world. However, difficulties in measuring how many people live in certain areas mean that many individuals are not included in their results. People such as the homeless, migrants, and those living in slums may be unrepresented as they are not able to participate in the surveys. An estimated 350 million people worldwide are thought to be excluded from the household surveys and these are likely to be the poorest and most in need of help.
+
+#### Poverty
+
+The World Bank estimates that 767 million people live on less than $1.90 per day - that's 10.7% of the world's population living in extreme poverty. Poverty, however, means more than just money. Lacking access to basic resources such as clean water, shelter, food, work, healthcare, sanitation, and education are all significant.
+
+![Screenshot 2026-07-02 at 12.02.00.png](chapter-7-what-is-development.assets/Screenshot%202026-07-02%20at%2012.02.00.png)
+
+> **Nepal**
+>
+> - Nepal is the 12th poorest country in the world.
+> - 2.4 million people live in extreme poverty.
+> - Nepal is a landlocked country: it is surrounded by India to the east, south, and west, and by the great Himalayan range to the north.
+> - Mountains and hills cover almost 75% of Nepal's land area, which is unsuitable for farming and makes building roads and bridges extremely difficult.
+> - About 80% of the population live in rural areas and depend on subsistence farming for their livelihoods.
+> - According to a UNESCO report in 2011, the literacy rate of Nepal is 56.6%, with a huge variation between male and female. Male: 71.6%; Female: 44.5%.
+> - Gender inequality is a major issue. Rather than attending school, girls are expected to marry at an early age and work in the fields and at home.
+> - Nepal suffers from natural disasters. In 2015, an earthquake devastated buildings, roads, and bridges. Over 3,000 people were killed and many more lost their homes.
+
+#### Gender Inequality
+
+Gender inequality occurs when people are treated differently and given different opportunities just because they are male or female. In many places throughout the world, girls do not experience the same rights as boys. This can take many forms including being deprived of education, forced into early marriage, or held back from opportunities at work. This inequality often takes place because of cultural beliefs or economic factors, but it results in half a country's population being held back.
+
+> **World Factors**
+>
+> - One in five teenage girls around the world is denied access to education.
+> - One in three girls in lower income countries will be married by her 18th birthday.
+> - Difficulties in pregnancy and childbirth are the leading cause of death for girls aged 15 to 19 in developing countries.
+> - Between 2009 and 2013, there were attacks on schools in at least 70 different countries. A number of these attacks were directed at girls, parents, and teachers who argued for gender equality in education.
+> - In the UK, there is also inequality. For every £1 earned by a man, a woman earns £0.81.
+> - In the largest 350 UK companies, women only represent 23.5% of the top positions.
+
+#### Supporting Development
+
+International aid is the voluntary donation of money, goods, or knowledge from one country to another, often a developed country supporting developing countries. There are two main types of aid:
+
+- **Bilateral Aid**: A government in one country provides aid to the government of a foreign country.
+- **Non-Governmental Aid**: Charities called non-governmental organisations (NGOs) raise money from the public to support development projects in other countries.
+
+**Bilateral Aid**
+
+The Foreign, Commonwealth, and Development Office (FCDO) is responsible for administering bilateral aid from the UK. 
+
+![Screenshot 2026-07-02 at 12.18.12.png](chapter-7-what-is-development.assets/Screenshot%202026-07-02%20at%2012.18.12.png)
+
+**NGOs**
+
+ActionAid is an international NGO which works for over 15 million people in 45 countries. It has been working for a world free from poverty and injustice for over 40 years. Today, ActionAid uses a Human Rights Based Approach (HRBA) to reduce poverty in the world.
+
+| **Project Theme**                                                                                            | **Examples**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Defending women's rights                                                                                     | In Nigeria, many families may only pay for boys to go to school. By encouraging girls clubs in Nigeria, it gets the community to understand the importance of education and fewer girls drop out early to marry.                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| Tackling violence against women and girls and securing women's economic justice                              | In Rwanda, ActionAid provides cows and seeds to women in rural areas. This means they can fertilise their gardens and provide milk for their children. Any food that is sold can provide money to reinvest into the community.                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| Encouraging action by the people and responsibility by governments to create female-friendly public services | In Brazil, there are many slums, known as  *favelas*, which house poor people on the edge of big cities. Many are built without any planning, so lack basic infrastructure. One *favela*, Heliopolis, was particularly dangerous because it had little or no street lighting. Women and girls, in particular, were afraid to go out at night. ActionAid helped organise a candlelit march through Heliopolis to draw attention to the problem. As a result, broken street lights were replaced and the City Hall made a commitment to provide better LED lighting, allowing people to move more freely at night, for work, education, family activities, or socialising. |
+
+#### Sustainable Development Goals
+
+The United Nations (UN) is an organisation of 192 countries. It was set up in 1945 following the end of the Second World War. It aimed to bring nations together to prevent future conflict.
+
+From 2001 to 2015, the UN set up 8 Millennium Development Goals. They focused on reducing global poverty. In 2015, a new set of 17 targets - Sustainable Development Goals - were created. These goals call for action by all countries and aim to end poverty, fight inequality and injustice, and tackle climate change by 2030. The goals are not legally binding, but governments are monitored to see if they are working towards them.
+
+![Screenshot 2026-07-02 at 12.25.19.png](chapter-7-what-is-development.assets/Screenshot%202026-07-02%20at%2012.25.19.png)
