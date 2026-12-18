@@ -1,45 +1,36 @@
 ---
-title: "Geography"
+title: "Education"
 page-layout: full
 title-block-banner: false
 ---
 
 <section class="welcome-section" id="resources" style="margin-top: 65px; margin-bottom: 35px;">
-  <p class="eyebrow">STUDY &amp; REVISION HUB</p>
-  <h2>Notes by key stage</h2>
-  <p>
-    Browse topic explainers, case studies, and exam-focused summaries organised by level.
-  </p>
+<p class="eyebrow">STUDY & REVISION HUB</p>
+<h2>Notes by key stage</h2>
+<p>Browse topic explainers, case studies, and exam-focused summaries organised by level.</p>
 </section>
 
 <div class="feature-grid" style="margin-bottom: 60px;">
-  <div class="feature-card">
-    <p class="eyebrow">FOUNDATIONS OF GEOGRAPHY</p>
-    <h3>Key Stage 3</h3>
-    <p>
-      Core physical and human chapters covering development, rivers, coasts,
-      ecosystems, population, and global regions.
-    </p>
-    <a href="geography/ks3/index.html">Explore KS3 notes →</a>
-  </div>
 
-  <div class="feature-card">
-    <p class="eyebrow">EXAM NOTES &amp; CASE STUDIES</p>
-    <h3>GCSE Geography</h3>
-    <p>
-      Paper 1, Paper 2, and Paper 3 notes covering natural hazards, living world,
-      UK landscapes, urban issues, and resource management.
-    </p>
-    <a href="geography/gcse/index.html">Explore GCSE notes →</a>
-  </div>
+<div class="feature-card">
+<p class="eyebrow">FOUNDATIONS OF GEOGRAPHY</p>
+<h3>Key Stage 3</h3>
+<p>Core physical and human chapters covering development, rivers, coasts, ecosystems, population, and global regions.</p>
+<a href="geography/ks3/index.html">Explore KS3 notes →</a>
+</div>
 
-  <div class="feature-card">
-    <p class="eyebrow">SYSTEMS, INTERACTIONS &amp; DEBATES</p>
-    <h3>A-Level Geography</h3>
-    <p>
-      In-depth notes on coastal systems, water and carbon cycles, changing places,
-      migration, borders, oceans, and hazardous earth.
-    </p>
-    <a href="geography/a-level/index.html">Explore A-Level notes →</a>
-  </div>
+<div class="feature-card">
+<p class="eyebrow">EXAM NOTES &amp; CASE STUDIES</p>
+<h3>GCSE Geography</h3>
+<p>Paper 1, Paper 2, and Paper 3 notes covering natural hazards, living world, UK landscapes, urban issues, and resource management.</p>
+<a href="geography/gcse/index.html">Explore GCSE notes →</a>
+</div>
+
+<div class="feature-card">
+<p class="eyebrow">SYSTEMS, INTERACTIONS &amp; DEBATES</p>
+<h3>A-Level Geography</h3>
+<p>In-depth notes on coastal systems, water and carbon cycles, changing places, migration, borders, oceans, and hazardous earth.</p>
+<a href="geography/a-level/index.html">Explore A-Level notes →</a>
+</div>
+
 </div>

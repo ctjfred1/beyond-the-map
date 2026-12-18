@@ -5,39 +5,39 @@ title-block-banner: false
 ---
 
 <div class="hero">
-  <div class="hero-content">
-    <p class="eyebrow">TRAVEL · GEOGRAPHY · EXPLORATION</p>
-    <h1>There is more to the world than meets the eye.</h1>
-    <p class="hero-description">
-      Exploring places, discovering cultures and understanding
-      the geographical forces that shape our world.
-    </p>
-    <a href="travel.html" class="hero-button">Explore the journal →</a>
-  </div>
+<div class="hero-content">
+<p class="eyebrow">TRAVEL · GEOGRAPHY · EXPLORATION</p>
+<h1>There is more to the world than meets the eye.</h1>
+<p class="hero-description">
+Exploring places, discovering cultures and understanding
+the geographical forces that shape our world.
+</p>
+<a href="travel.html" class="hero-button">Explore the journal →</a>
+</div>
 </div>
 
 <div class="intro-section">
-  <p class="eyebrow">WELCOME TO BEYOND THE MAP</p>
-  <h2>A different perspective on the world.</h2>
-  <p>Beyond the Map is a personal exploration of the world through travel, geography and discovery. From unfamiliar cities and distant landscapes to the processes that shape our planet, this is a place to look a little closer.</p>
+<p class="eyebrow">WELCOME TO BEYOND THE MAP</p>
+<h2>A different perspective on the world.</h2>
+<p>Beyond the Map is a personal exploration of the world through travel, geography and discovery. From unfamiliar cities and distant landscapes to the processes that shape our planet, this is a place to look a little closer.</p>
 </div>
 
 <div class="feature-grid">
-  <div class="feature-card">
-    <p class="eyebrow">01 — DISCOVER</p>
-    <h3>Travel journals</h3>
-    <p>Stories, experiences and observations from journeys around the world.</p>
-    <a href="travel.html">Explore travel →</a>
-  </div>
-  <div class="feature-card">
-    <p class="eyebrow">02 — UNDERSTAND</p>
-    <h3>Education</h3>
-    <p>Exploring landscapes, environments, societies and the geographical connections between them.</p>
-    <a href="education.html">Explore education →</a>
-  </div>
+<div class="feature-card">
+<p class="eyebrow">01 — DISCOVER</p>
+<h3>Travel journals</h3>
+<p>Stories, experiences and observations from journeys around the world.</p>
+<a href="travel.html">Explore travel →</a>
+</div>
+<div class="feature-card">
+<p class="eyebrow">02 — UNDERSTAND</p>
+<h3>Education</h3>
+<p>Exploring landscapes, environments, societies and the geographical connections between them.</p>
+<a href="education.html">Explore education →</a>
+</div>
 </div>
 
 <div class="closing-section">
-  <p class="eyebrow">THE WORLD IS WAITING</p>
-  <h2>Look closer. Go further. Think differently.</h2>
+<p class="eyebrow">THE WORLD IS WAITING</p>
+<h2>Look closer. Go further. Think differently.</h2>
 </div>
