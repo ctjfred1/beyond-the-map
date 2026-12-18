@@ -4,7 +4,6 @@ page-layout: full
 title-block-banner: false
 ---
 
-```{=html}
 <section class="welcome-section" id="resources" style="margin-top: 65px; margin-bottom: 35px;">
   <p class="eyebrow">STUDY &amp; REVISION HUB</p>
   <h2>Notes by key stage</h2>

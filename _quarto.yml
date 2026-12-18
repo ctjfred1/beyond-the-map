@@ -23,13 +23,13 @@ website:
         text: Home
       - href: travel.qmd
         text: Travel
-      - href: geography.qmd
+      - href: education.qmd
         text: Education
       - href: about.qmd
         text: About
 
   page-footer:
-    center: "© 2026 Beyond the Map · Exploring places. Understanding the world. · [Privacy Policy](/privacy.qmd)"
+    center: "© 2026 Beyond the Map · Exploring places. Understanding the world. · [Privacy Policy](privacy.html)"
 
 format:
   html:

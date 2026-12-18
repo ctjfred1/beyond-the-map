@@ -4,7 +4,6 @@ page-layout: full
 title-block-banner: false
 ---
 
-```{=html}
 <div class="hero" style="min-height: 40vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
   <div class="hero-overlay">
     <div class="hero-content">
@@ -39,7 +38,7 @@ title-block-banner: false
 
   <div style="margin-top: 32px; display: flex; gap: 14px; flex-wrap: wrap;">
     <a href="travel.html" style="background: #1d3129; color: #f8f6f1; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: 600;">Explore Itineraries</a>
-    <a href="geography.html" style="border: 1px solid #1d3129; color: #1d3129; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: 500;">Geography Notes</a>
+    <a href="education.html" style="border: 1px solid #1d3129; color: #1d3129; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: 500;">Geography Notes</a>
   </div>
 </section>
 
@@ -47,4 +46,3 @@ title-block-banner: false
   <p class="eyebrow">EXPLORE</p>
   <h2>Look closer. Go further. Think differently.</h2>
 </section>
-```
