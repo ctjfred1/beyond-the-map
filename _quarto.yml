@@ -1,16 +1,22 @@
 project:
   type: website
   output-dir: _site
-  resources:
-    - ads.txt
 
 website:
   title: "Beyond the Map"
   description: "Travel, geography and exploration."
+  site-url: https://beyond-the-map.co.uk
+  favicon: favicon.svg
+  image: og-preview.png
+  open-graph: true
+  twitter-card: true
+  search: true
+  back-to-top-navigation: true
 
   navbar:
     background: "#f8f6f1"
     foreground: "#1d3129"
+    logo: favicon.svg
     title: "BEYOND THE MAP"
     left:
       - href: index.qmd
