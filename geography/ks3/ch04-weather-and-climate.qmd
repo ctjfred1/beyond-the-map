@@ -32,7 +32,6 @@ Meteorology is the scientific study of the atmosphere. Most countries have a dev
 
 As technology has evolved, weather data is now collected and processed in a far greater variety of ways than traditional weather stations. Millions of observations and measurements of weather are constantly recorded all over the world. Data logging weather stations have been developed that automatically collect and transmit weather data, from remote locations. Satellites orbit the Earth, constantly sending back images of evolving weather systems.
 
-![Screenshot 2026-06-29 at 14.31.47.png](chapter-4-what-is-weather-and-climate.assets/Screenshot%202026-06-29%20at%2014.31.47.png)
 
 **Presenting Weather Data**
 
@@ -40,13 +39,11 @@ Special symbols, called the synoptic code, are used all over the world, to show 
 
 Observations at each individual station are placed around the circle, at a certain point, using the synoptic code as shown.
 
-![Screenshot 2026-06-29 at 14.33.13.png](chapter-4-what-is-weather-and-climate.assets/Screenshot%202026-06-29%20at%2014.33.13.png)
 
 #### Clouds and Rain
 
 Precipitation is any form of water - liquid or solid - falling from the sky. It includes rain, sleet, snow, hail, and drizzle. Water is present in the atmosphere in three forms: as a liquid; as a solid such as snow and ice; and as an invisble gas called water vapour. Clouds are made up of millions of water droplets and ice particles floating in the sky.
 
-![Screenshot 2026-06-29 at 14.35.32.png](chapter-4-what-is-weather-and-climate.assets/Screenshot%202026-06-29%20at%2014.35.32.png)
 
 **Formation of Rain**
 
@@ -95,7 +92,6 @@ The UK is influenced by a number of air masses because it is almost halfway betw
 
 The arrival of anticyclones over the UK is influenced by the movement of air masses. In summer, tropical continental air moves northwards. In winter, polar continental air moves southwards.
 
-![Screenshot 2026-06-29 at 16.59.26.png](chapter-4-what-is-weather-and-climate.assets/Screenshot%202026-06-29%20at%2016.59.26.png)
 
 > **Summer Anticyclones**
 >
@@ -115,7 +111,6 @@ Eventually, the cold fron catches up with the warm front lifting the warm sector
 
 Depressions appear on satellite images as great swirls of clouds. Depressions that move over the UK are formed over the Atlantic Ocean. They move in a west to east direction.
 
-![Screenshot 2026-06-29 at 17.04.49.png](chapter-4-what-is-weather-and-climate.assets/Screenshot%202026-06-29%20at%2017.04.49.png)
 
 #### UK Climate
 
@@ -125,7 +120,6 @@ The difference between weather and climate is a measure of time. Weather is the 
 
 Geographers investigate the climate of different places by comparing the average monthly temperature and rainfall, presented in a climate graph. There is a standard method for drawing climate graphs. The temperature is shown as a red line graph, measured in °C, using the left-hand vertical axis to read off the values. Rainfall is shown with blue bars, measured in millimetres, read off the right-hand vertical axis.
 
-![Screenshot 2026-06-29 at 17.07.44.png](chapter-4-what-is-weather-and-climate.assets/Screenshot%202026-06-29%20at%2017.07.44.png)
 
 **UK Climate**
 
@@ -137,7 +131,6 @@ The climate of the UK is variable - it changes a lot, day to day. The UK has coo
 
 The world can be divided into different climate zones. These zones are based on the work of Wladimir Köppen, a climatologist born in Russia in 1846. Each climate zone has its own distinctive pattern of temperature and rainfall. These climate zones arise due to a range of factors, in particular because the Sun heats tropical areas more strongly than polar areas. This variation in heat leads to the circulation of air in the atmosphere. Air masses move around the Earth creating different weather and influencing climate.
 
-![Screenshot 2026-06-29 at 17.10.26.png](chapter-4-what-is-weather-and-climate.assets/Screenshot%202026-06-29%20at%2017.10.26.png)
 
 **Factors Affecting Climate**
 
@@ -145,7 +138,6 @@ The world can be divided into different climate zones. These zones are based on 
 >
 > Places nearer the equator are much warmer than places nearer the poles. This is because of the angle at which the Sun shines. At the equator, the Sun is at a high angle and shines directly at a small area, making it very hot. As a result, equatorial areas remain hot all year around.
 
-![Screenshot 2026-06-29 at 17.11.42.png](chapter-4-what-is-weather-and-climate.assets/Screenshot%202026-06-29%20at%2017.11.42.png)
 
 > **Distance From The Sea**
 >

@@ -19,11 +19,9 @@ To compare the level of economic development for different countries:
 2. This is then converted into US dollars to help make the comparison clearer.
 3. Each figure can be adjusted for each country based on prices. In LICs, goods often cost less, meaning that wages go further than might be expected in an HIC.
 
-![Screenshot 2026-07-19 at 10.45.19.png](economic-development-and-quality-of-life.assets/Screenshot%202026-07-19%20at%2010.45.19.png)
 
 Countries are classified according to their level of economic development based on GNI.
 
-![Screenshot 2026-07-19 at 10.46.00.png](economic-development-and-quality-of-life.assets/Screenshot%202026-07-19%20at%2010.46.00.png)
 
 **World Map of Development**
 
@@ -43,7 +41,6 @@ The global pattern of economic development has changed radically. In the 1980s, 
 - The GNI per capita of some EU members, including Greece and Bulgaria, is lower than that of Malaysia and South Korea.
 - Large numbers of millionaires and billionaires can be found in every populated continent, including Africa.
 
-![Screenshot 2026-07-19 at 10.49.52.png](economic-development-and-quality-of-life.assets/Screenshot%202026-07-19%20at%2010.49.52.png)
 
 #### Measures of Development
 
@@ -63,19 +60,16 @@ Additionally:
 
 'Development' is linked with the idea of progress and civilisation: there is more to this than just money. There is always a strong correlation between social development measures and economic measures like GNI per capita.
 
-![Screenshot 2026-07-19 at 10.54.10.png](economic-development-and-quality-of-life.assets/Screenshot%202026-07-19%20at%2010.54.10.png)
 
 **Human Development Index**
 
 All social development measures ought to be factored in to calculate a country's overall level of development. Human rights and even happiness could also be considered. Some studies rank the world's countries according to their level of political corruption and gender inequality. With so many lists to think about, we use composite measures instead. These combine several development measures into one easy-to-use formula. The most widely used and reliable of these is the Human Development Index or HDI. The three 'ingredients' are processed to produce a number between 0 and 1.
 
-![Screenshot 2026-07-19 at 10.56.59.png](economic-development-and-quality-of-life.assets/Screenshot%202026-07-19%20at%2010.56.59.png)
 
 #### Demographic Transition Model
 
 A country's birth rate and death rate can be used to measure as social development. Over time, HICs have progressed from high rates to low rates of both. Based on the historical record of these changes, the population dynamics of LICs and NEEs can be studied according to a timeline: the demographic transition model or DTM.
 
-![Screenshot 2026-07-19 at 10.59.57.png](economic-development-and-quality-of-life.assets/Screenshot%202026-07-19%20at%2010.59.57.png)
 
 - LICs are in Stage 2 of the DTM. Even the world's very poorest countries have experienced a fall in death rate due to global efforts to tackle hunger and diseases like smallpox. In Sierra Leone, the death rate fall from 33 people out of every 1000 per year in the 1960s to 11 people out of every 1000 per year in 2018. Like other Stage 2 countries, Sierra Leone's birth rate is still very high (37 births per 1000 people per year in 2018).
 - NEEs are mostly in Stage 3 of the DTM. Compared with LICs, far fewer families in NEEs still live by subsistence means. This means that parents do not need to have large numbers of children to help farm the land. Improved healthcare means that contraception may be widely available. Independent working women in NEEs are choosing to have fewer children. In Bangladesh, the fertility rate in 2018 was just 2.1 children per woman on average. In 1970, it was 7.1 per woman. In India, women's lives have changed similarly. This is a staggering developmental change in such a short period of time.
@@ -92,7 +86,6 @@ Global population growth is slowly as more countries gain higher levels of devel
 
 Rapid population growth can lead to overpopulation, where there are too many people for the available land and resources.
 
-![Screenshot 2026-07-19 at 11.06.57.png](economic-development-and-quality-of-life.assets/Screenshot%202026-07-19%20at%2011.06.57.png)
 
 Population growth is rarely the sole cause of overpopulation and its problems. When famine occurred in Ethiopia in the 1980s, population growth was a contributing factor. However, the physical cause of drought played a role. So did the ongoing civil war and lack of government assistance. To say that the cause of the famine was 'too many people' is a dangerous oversimplification. Most European countries did not suffer from overpopulation, despite rapid population growth in the 1800s. This was partly because they had extensive overseas empires. As their own populations grew, they took the resources they needed from other countries.
 
@@ -122,7 +115,6 @@ In contrast, NEEs have benefited from global trade. China's leaders in particula
 
 Physical factors undoubtedly play a role in hindering development. However, it is wrong to place the blame entirely on physical factors. Physical factors do not explain a country's development. All challenges can be overcome with human ingenuinty and money.
 
-![Screenshot 2026-07-19 at 11.18.08.png](economic-development-and-quality-of-life.assets/Screenshot%202026-07-19%20at%2011.18.08.png)
 
 #### Consequences of Uneven Development
 
@@ -132,7 +124,6 @@ These internal disparities can be studied using the Gini coefficient. This is a 
 
 Another global-scale consequence of uneven development is how LICs have become dependent on HICs and some NEEs for aid. Many LICs have had to borrow money from the World Bank to pay for hospitals and healthcare and are now heavily in debt. The shortcomings of healthcare in some West African countries was shown by the Ebola outbreak of 2014-16, which resulted in over 11,000 people dying from the virus. Most deaths were in Sierra Leone, Guinea, and Liberia. Sierra Leone's hospitals have deteriorated over time due to the country's low income, indebtedness, and its civil war. This reminds us that many of the problems experienced by LICs are connected with one another.
 
-![Screenshot 2026-07-19 at 11.22.13.png](economic-development-and-quality-of-life.assets/Screenshot%202026-07-19%20at%2011.22.13.png)
 
 **International Migration**
 
@@ -147,4 +138,3 @@ It is now only poor and desperate people from LICs who cross borders. The UK emp
 
 However, there is a positive consequence that stems from migration caused by unequal development. Migrants from poorer countries send home remittances.
 
-![Screenshot 2026-07-19 at 11.27.02.png](economic-development-and-quality-of-life.assets/Screenshot%202026-07-19%20at%2011.27.02.png)

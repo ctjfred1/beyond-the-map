@@ -16,7 +16,6 @@ The world's largest cities, with populations over 10 million, are known as megac
 
 The world's largest city is Tokyo, with a population of around 38 million. Unlike many other cities, its population is no longer growing. Other cities are expected to overtake it eventually. Globally, megacities are home to about 12% of the world's urban population - over 4 billion people. Most urban dwellers live in cities with less than 5 million people. Many of those cities are growing rapidly.
 
-![Screenshot 2026-07-17 at 09.59.57.png](global-pattern-of-urban-change.assets/Screenshot%202026-07-17%20at%2009.59.57.png)
 
 **Rates of Urbanisation**
 
@@ -26,7 +25,6 @@ There are lower rates of urbanisation in richer, high-income countries (HICs) in
 
 One exception to this pattern is South America, with many newly emerging economies like Brazil. Here, urbanisation happened earlier and has slowed down, even though these countries are not yet among the richer, high-income countries.
 
-![Screenshot 2026-07-17 at 10.02.51.png](global-pattern-of-urban-change.assets/Screenshot%202026-07-17%20at%2010.02.51.png)
 
 #### Urbanisation
 
@@ -41,7 +39,6 @@ Recent urbanisation has led to the large numbers of megacities in Asia:
 - Asia is where over half the world's population lives. China and India both have more than a billion people.
 - The majority of Asia's population is still rural, although this is changing as people move to cities. Over 50% of China's population now live in cities compared to just 20% in 1980.
 
-![Screenshot 2026-07-17 at 10.06.02.png](global-pattern-of-urban-change.assets/Screenshot%202026-07-17%20at%2010.06.02.png)
 
 **Growth of Megacities**
 
@@ -51,4 +48,3 @@ By 2050, the world's largest megacity is likely to be one that does not even exi
 
 Many of the world's fastest growing cities are now in Africa, where population growth and rural-urban migration rates are still high. Most cities with low growth rates are in Europe, North America, and Japan.
 
-![Screenshot 2026-07-17 at 10.10.15.png](global-pattern-of-urban-change.assets/Screenshot%202026-07-17%20at%2010.10.15.png)

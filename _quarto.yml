@@ -37,4 +37,6 @@ format:
     css: styles.css
     toc: false
     smooth-scroll: true
-    include-in-header: adsense.html
+    include-in-header:
+      - adsense.html
+      - gtm.html

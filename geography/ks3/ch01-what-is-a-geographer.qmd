@@ -22,15 +22,12 @@ A good geographer:
 
 Cartography, or mapmaking, has been an important aspect of human history for over 8,000 years. Geographers define a map as a graphic representation, presenting a spatial understanding of places, ideas, or events in the human and physical worlds. An accurate map of the world could not be constructed before the fourteenth century, because half of the planet had yet to be explored, or discovered.
 
-![Screenshot 2026-06-26 at 15.00.16.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.00.16.png)
 
 Eratosthenes, a Greek scholar, was the first person to use the term 'geography'. He was also the first person to calculate the circumference of the Earth, with amazing accuracy. His original map was drawn about 194 B.C. It was lost long ago.
 
-![Screenshot 2026-06-26 at 15.02.34.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.02.34.png)
 
 This map was published in 1658 by the Dutch cartographer, Nicolaes Visscher. It shows more of the world because by the seventeenth century, new areas of the world had been discovered and explored. Sailing ships had allowed explorers from Europe to travel across the oceans and discover new lands in North and South America, and parts of Australia. Coastlines of these continents suddenly stop, as though the map is unfinished.
 
-![Screenshot 2026-06-26 at 15.04.32.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.04.32.png)
 
 A new age of exploration began in the 1960s, leading to the NASA Apollo 11 space mission landing a man on the Moon for the first time, in 1969. The images they sent back of Earth from space changed human perspectives about our planet. Space travel has become more commonplace today. Many satellites now circle the Earth sending back real-time images that are used to accurately map the planet. They are also used to monitor the changing environment and weather systems. Google Earth uses massive amounts of data to allow us to view the planet in great detail.
 
@@ -38,7 +35,6 @@ A new age of exploration began in the 1960s, leading to the NASA Apollo 11 space
 
 **Continents and Oceans by Area**
 
-![Screenshot 2026-06-26 at 15.08.47.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.08.47.png)
 
 **Continents by Land Area**
 
@@ -88,7 +84,6 @@ Latitude is always found and written before longitude (e.g. Libreville, Gabon is
 
 Today, Global Positioning Systems (GPS) provide a worldwide navigation system made up of 24 satellites and their ground stations. These 'artificial stars' are used as reference points to work out a precise position on Earth. Navigation around the world is now much easier.
 
-![Screenshot 2026-06-26 at 15.25.43.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.25.43.png)
 
 #### Why do we use OS maps to investigate places?
 
@@ -106,9 +101,7 @@ A large-scale map shows a lot of detail, but not much area; a small-scale map sh
 
 To be able to identify and label different features, such as buildings or roads, on a map, we use symbols. Using symbols means we can find features quickly and clearly without the map being too cluttered or confusing. OS has developed a wide range of symbols using different colours, shapes, lines, drawings, and abbreviations to represent different features. There are different symbols for each scale of OS map.
 
-![Screenshot 2026-06-26 at 15.32.47.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.32.47.png)
 
-![Screenshot 2026-06-26 at 15.32.52.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.32.52.png)
 
 **Grid References**
 
@@ -116,7 +109,6 @@ OS maps are covered in a series of numbered blue lines that make up a grid. Thes
 
 There are two main types of grid reference: four-figure and six-figure. The grid reference is always for the bottom left-hand corner of the grid square you are locating.
 
-![Screenshot 2026-06-26 at 15.35.11.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.35.11.png)
 
 **Four-Figure Grid References**
 
@@ -147,11 +139,9 @@ Height on OS maps is always shown in metres above sea level. There are three way
     - Thicker contour lines appear every 50 m.
     - The numbers on contour lines are always displayed in ascending height; if the numbers increase it indicates an uphill slope, and if they decrease it indicates a downhill slope.
 
-![Screenshot 2026-06-26 at 15.42.26.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.42.26.png)
 
 **Visualising Contours**
 
-![Screenshot 2026-06-26 at 15.44.55.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.44.55.png)
 
 A map is flat, but the land it is representing is three dimensional. The three ways OS maps show height allow you to get a mental picture from the map of what the landscape looks like.
 
@@ -159,6 +149,5 @@ A map is flat, but the land it is representing is three dimensional. The three w
 
 Aerial photographs show what the land looks like from above. They are taken from an aeroplane, or more commonly from satellites. It is possible to view vertical photographs of most places in the world, using computer software such as Google Earth.
 
-![Screenshot 2026-06-26 at 15.47.08.png](chapter-1-what-is-a-geographer.assets/Screenshot%202026-06-26%20at%2015.47.08.png)
 
 You can use maps and photos like these to identify both physical and human geographical features. It is also possible to identify different land uses, such as buildings, roads, fields and industry.

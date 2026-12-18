@@ -10,7 +10,6 @@ title: "Weather Hazards"
 
 Global atmospheric circulation helps to explain the location of world climate zones and the distribution of weather hazards. Earth's climate zones govern the pattern of global ecosystems.
 
-![Screenshot 2026-07-11 at 16.43.31.png](weather-hazards.assets/Screenshot%202026-07-11%20at%2016.43.31.png)
 
 The most important influence on worldwide variations in climate is latitude. Because of the curve surface of thee Earth, the equator receives much higher insolation than the polar latitudes. The parallel rays of the Sun are spread thinly when they strike the Earth's surface at high latitudes, whereas at low latitudes sunlight is most highly concentrated.
 
@@ -20,7 +19,6 @@ Meanwhile, the low insolation received at polar latitudes results in colder, den
 
 Taken together, the low pressure belt at the equator and the high pressure belt at the poles provide the basis for a simple convection cell to operate. Global atmospheric circulation, however, is a little more complicated.
 
-![Screenshot 2026-07-11 at 16.46.39.png](weather-hazards.assets/Screenshot%202026-07-11%20at%2016.46.39.png)
 
 There are three convection cells, not just one. As well as pressure belts at the poles, there are areas of high pressure at the Tropics of Cancer and Capricorn. As the air sinks towards the ground, it warms up. The result is high pressure and hot, dry desert conditions. This circulation of air between the Tropics and the equator is called the Hadley cell.
 
@@ -28,7 +26,6 @@ Global circulation involves three cells because the Earth rotates on its axis, g
 
 The exact position of the jet streams and convection cells changes with the seasons, which take place because the Earth is tilted on its axis. Each year, as the planet journeys around the Sun, insolation rises and falls at each latitude. In high polar latitudes, the Sun does not even rise during the winter. In Southern Europe, temperatures rise steeply in summer before falling in winter.
 
-![Screenshot 2026-07-11 at 16.50.15.png](weather-hazards.assets/Screenshot%202026-07-11%20at%2016.50.15.png)
 
 **Precipitation**
 
@@ -67,7 +64,6 @@ The distribution of tropical storms is dependent on a number of conditions.
 - A low wind shear (wind which remains constant and does not vary with height). This means the tropical storm clouds can rise to high levels without being torn apart.
 - The Coriolis effect is not strong enough along the equator for tropical storms to spin.
 
-![Screenshot 2026-07-11 at 18.31.06.png](weather-hazards.assets/Screenshot%202026-07-11%20at%2018.31.06.png)
 
 **Formation of Tropical Storms**
 
@@ -81,7 +77,6 @@ Tropical storm formation follows a particular sequence:
 6. The tropical storm travels across the ocean in the prevailing wind.
 7. When the tropical storm meets land it is no longer fuelled by the source of moisture and heat from the ocean, so it loses power and weakens.
 
-![Screenshot 2026-07-11 at 18.34.22.png](weather-hazards.assets/Screenshot%202026-07-11%20at%2018.34.22.png)
 
 **Structure and Features of a Tropical Storm**
 
@@ -93,7 +88,6 @@ Tropical storms travel from east to west due to the direction in which the Earth
 >
 > Winds blow from areas of high pressure to areas of low pressure. They do not blow in straight lines across the Earth but are affected by the Coriolis effect. As the Earth rotates, it causes the wind to bend. This is because the Earth has a curvature, with the equator far wider than the poles. Therefore, the Earth has to spin faster at the equator. This difference in speed means that wind bends as it blows across the Earth. This is known as the Coriolis effect.
 
-![Screenshot 2026-07-11 at 18.37.32.png](weather-hazards.assets/Screenshot%202026-07-11%20at%2018.37.32.png)
 
 #### Climate Change and Tropical Storms
 
@@ -113,7 +107,6 @@ As heavy rainfall is expected to increase, this will mean there is likely to be 
 
 The number and intensity of tropical storms varies greatly from year to year. This makes it more challenging for scientists to detect trends in the future frequency and intensity of tropical storms due to climate change. Since the 1970s, satellite technology has made it possible to track tropical storm frequency and intensity more consistently. Longer-term trends are more complicated, although scientists use hurricane models to project future trends.
 
-![Screenshot 2026-07-11 at 18.47.11.png](weather-hazards.assets/Screenshot%202026-07-11%20at%2018.47.11.png)
 
 **Intensity**
 
@@ -159,7 +152,6 @@ Distributing emergency food and water is essential for survivors in the aftermat
 
 Governments, non-governmental organisations (NGOs), and charities aim for sustainable development after the initial relief effort has saved lives. Projects range from repairing damage to existing buildings, infrastructure, and businesses, to ensuring the country is capable of managing a future hazard by investing in methods of protection and prediction of tropical storms, such as a new early-warning system for storm surges or new sea defences. The speed to start and complete long-term responses will depend on how much destruction was caused, the wealth of the country to pay for the work, and the help available from other countries, organisations, and charities.
 
-![Screenshot 2026-07-11 at 19.03.59.png](weather-hazards.assets/Screenshot%202026-07-11%20at%2019.03.59.png)
 
 **Measuring Tropical Storms**
 
@@ -189,7 +181,6 @@ An oil barge ran aground at Estancia, causing an 800,000 litre oil leak. Most of
 
 The flooding caused surface and groundwater to be contaminated with seawater, chemicals from industry and agriculture, and sewage systems. This meant fishing had to stop in Estancia. The likelihood of infectious diseases spreading increased.
 
-![Screenshot 2026-07-11 at 19.29.28.png](weather-hazards.assets/Screenshot%202026-07-11%20at%2019.29.28.png)
 
 **Immediate Responses**
 
@@ -272,7 +263,6 @@ Often, flooding is caused by heavy or persistent rainfall, or strong waves broug
 
 Flooding may also trigger landslides as a secondary hazard. At Ockley in southern England, in 2013, more than 40 metres of a major railway embankment collapsed after heavy rainfall. This brought weeks of disruption for London commuters and financial costs for their employers.
 
-![Screenshot 2026-07-12 at 11.13.15.png](weather-hazards.assets/Screenshot%202026-07-12%20at%2011.13.15.png)
 
 **Droughts and Heatwaves**
 
@@ -294,7 +284,6 @@ Scientists say the floods that hit northern England during Storm Desmond in Dece
 
 More than 4,000 homes were affected by river flooding and surface water flooding in the settlements of Kendal, Carlisle, Appleby, Keswick, and Cockermouth. The cause was a very deep Atlantic depression called Storm Desmond. Many places received over one month's worth of precipitation in just two days, on 5 and 6 December. Wind speeds reached 220 km/hour in upland areas.
 
-![Screenshot 2026-07-12 at 11.21.58.png](weather-hazards.assets/Screenshot%202026-07-12%20at%2011.21.58.png)
 
 Storm Desmond was just part of a longer period of unusually warm, wet, and stormy weather during the winter of 2015-16. Warm conditions in the North Atlantic Ocean helped feed moisture-laden air and storms towards the UK, following a stronger-than-normal jet stream. As Storm Desmond travelled north-eastwards over the mountains of Cumbria, large quantities of rainfall were released. Cumbria had already received prolonged heavy rainfall before the arrival of Storm Desmond, due to previous storms. The soil was therefore already very wet and new rainfall could not soak in. It flowed straight down the steep slopes of the Lake District into its rivers.
 
@@ -331,7 +320,6 @@ Some bottom-up steps are focused on reducing individual exposure to harm. In the
 
 Additionally, some homeowners in flood-prone areas 'future-proof' their homes by very sensibly having stone tiles rather than carpets in their ground floor and basement rooms. They know that although their insurance policy will cover any damage to carpets, it could take a very long (and stressful) time to get the problem sorted - especially if the insurance companies are dealing with thousands of similar claims.
 
-![Screenshot 2026-07-12 at 11.48.10.png](weather-hazards.assets/Screenshot%202026-07-12%20at%2011.48.10.png)
 
 #### Storm Frequency in the UK
 
@@ -347,9 +335,7 @@ Some weather experts at the UK's Hadley Centre for Climate Prediction and Resear
 
 UK temperatures have increased by about 1°C since 1980. There certainly appears to be an upward trend beginning with 1976, the year of the famous drought. However, high temperatures alone do not cause drought; there must also be rainfall deficiency. Not all of the temperature spikes correspond with a period of drought. IPCC scientists admit that future rainfall trends for a warming world are hard to predict, as there are so many variables to consider.
 
-![Screenshot 2026-07-12 at 11.53.32.png](weather-hazards.assets/Screenshot%202026-07-12%20at%2011.53.32.png)
 
-![Screenshot 2026-07-12 at 11.53.40.png](weather-hazards.assets/Screenshot%202026-07-12%20at%2011.53.40.png)
 
 **Future Extreme Weather**
 
@@ -359,4 +345,3 @@ There are also long-term cyclical changes in the temperature of the Atlantic Oce
 
 Taking the highest scenario, a global average temperature rise of 4°C would cause widespread melting of land and sea ice in the Arctic. Colder water would pour into the North Atlantic, with unknown effects for the movement of the air masses and ocean currents that regulate the UK's climate. In a warmer world, the Uk could be left facing more extremes of cold weather.
 
-![Screenshot 2026-07-12 at 11.57.35.png](weather-hazards.assets/Screenshot%202026-07-12%20at%2011.57.35.png)

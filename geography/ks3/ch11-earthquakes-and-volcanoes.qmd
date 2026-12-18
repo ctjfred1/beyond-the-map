@@ -15,7 +15,6 @@ As explorers set out to discover more about the world, mapmakers began to draw m
 
 In 1912, Alfred Wegener, a German meteorologist, put forward a theory known as continental drift. Other scientists had mentioned this possibility of this idea as early as the 16th century. In 1915, Wegener published his ideas in a book, *Origins of the Continents and Oceans*. He argued that millions of years ago, the continents that we know today were joined together into one supercontinent called Pangea. Wegener proposed that Pangea formed about 299 million years ago and over time it split into smaller land masses. These continents have been drifting apart and together ever since.
 
-![Screenshot 2026-07-06 at 16.57.40.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-06%20at%2016.57.40.png)
 
 **Wegener's Evidence**
 
@@ -25,7 +24,6 @@ Wegener argued that the following evidence supported his theory that the contine
 - Evidence that there had been an Ice Age at the same time in the past across parts of the continents, even the hottest ones.
 - A pattern in the formation of some of the old mountain ranges and matching fossil remains on different continents.
 
-![Screenshot 2026-07-06 at 16.59.40.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-06%20at%2016.59.40.png)
 
 **Reactions to Wegener's Theory**
 
@@ -37,15 +35,12 @@ Before the 19th century, the depths of the ocean floor were unexplored and most 
 
 In 1960, US scientist Harry Hess used his studies of the ocean floor to propose a new theory of sea-floor spreading. He believed Wegener was partly right and that the continents had spread due to the growing sea floor. The key discovery came through studying the magnetic patterns in rocks either side of mid-ocean ridges. Scientists determined that the oldest rocks were furthest from the ridge. This proved that new ocean floor forms at the ridges and slowly moves away. Geographers and scientists began to consider the global distribution of these mid-ocean ridges, with those of earthquakes, volcanoes, and mountain belts.
 
-![Screenshot 2026-07-06 at 17.05.42.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-06%20at%2017.05.42.png)
 
-![Screenshot 2026-07-06 at 17.05.52.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-06%20at%2017.05.52.png)
 
 **Mountain Belts**
 
 Mountain belts are found in many parts of the world: they are often made of sedimentary rocks that have been folded upwards and fractured by forces in the lithosphere. The world's main mountain belts are the most recently created. Some are still rising, folding, and fracturing.
 
-![Screenshot 2026-07-06 at 17.07.18.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-06%20at%2017.07.18.png)
 
 #### Structure of the Earth
 
@@ -57,7 +52,6 @@ In 1965, the term 'plate tectonics' was first used to explain how the continents
 
 There are 2 types of lithospheric plates: oceanic plates (50 to 100 km) are thinner than continental plates (up to 200 km). Some plates are large enough to consist of both continental lithosphere and oceanic lithosphere, for example, the African or South American plates, while the Pacific plates is almost entirely oceanic. These plates are constantly moving and meet in various ways along their edges - these are the 'plate boundaries', where most volcanoes, earthquakes, and mountain belts occur. Explaining how plates move is still a highly controversial subject among Earth scientists.
 
-![Screenshot 2026-07-06 at 22.51.13.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-06%20at%2022.51.13.png)
 
 #### Plate Boundaries
 
@@ -69,23 +63,19 @@ These occur when lithospheric plates move together. The results are different de
 
 If an oceanic lithospheric plate moves towards a continental lithospheric plate, the heavier oceanic plate sinks beneath the continental plate, into the mantle. This often causes ocean trenches to form. The continental plate is forced up by the impact and the folding and faulting forms mountain belts. This area of movement of oceanic plate below the continental plate is called a subduction zone. As it sinks, pressure increases, which can trigger violent earthquakes. At the same time, partial melting of the rock produces magma, which rises towards the surface of the continental plate, forming a line of volcanoes.
 
-![Screenshot 2026-07-07 at 16.47.10.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-07%20at%2016.47.10.png)
 
 Where two continental plates collide, they buckle, fracture, and push upwards to form high mountain belts. The pressure pushing them together can cause severe earthquakes, but not volcanoes.
 
-![Screenshot 2026-07-07 at 16.47.55.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-07%20at%2016.47.55.png)
 
 **Divergent**
 
 These occur where two lithospheric plates are forced apart. Magma rises and the hot rocks melt, forming a ridge of volcanoes and new oceanic lithosphere. As the plates move further apart, new ocean lithosphere is continually being created and the ocean floor gets wider. As this builds up, it forms a mid-ocean ridge.
 
-![Screenshot 2026-07-07 at 16.49.08.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-07%20at%2016.49.08.png)
 
 **Conservative**
 
 At these boundaries, two plates slide slowly past each other. Friction causes the two plates to stick together and pressure builds up. When the friction is overcome, the sudden movement at the boundary creates a severe earthquake. As crust is neither created nor destroyed, there are no volcanoes at these boundaries.
 
-![Screenshot 2026-07-07 at 16.50.37.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-07%20at%2016.50.37.png)
 
 **Plate Movement**
 
@@ -99,11 +89,9 @@ The key force is slab pull. As the oceanic lithosphere sinks at a subduction zon
 
 The work of discovery is continuing and how plate movement operates, in detail, remains highly controversial.
 
-![Screenshot 2026-07-07 at 16.53.36.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-07%20at%2016.53.36.png)
 
 #### Earthquakes
 
-![Screenshot 2026-07-07 at 20.38.50.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-07%20at%2020.38.50.png)
 
 An earthquake is a sudden violent movement of the Earth's surface. It occurs when two plates suddenly move past each other. The area where they slip is called a fault.
 
@@ -133,7 +121,6 @@ In other countries that are within earthquake zones, a lot can also be done to r
 
 A building falling down is much less likely in a high-income country than in a low-income country. In earthquake areas in high-income countries, there are strict building codes, which make it very unlikely buildings will collapse. Unfortunately, in a low-income country, the government and the people often do not have the money to make all buildings earthquake proof.
 
-![Screenshot 2026-07-07 at 20.45.27.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-07%20at%2020.45.27.png)
 
 #### Volcanoes
 
@@ -150,7 +137,6 @@ With successive eruptions over prolonger periods of time, many of the world's vo
 
 Different types of volcanoes occur at converging and diverging plate boundaries.
 
-![Screenshot 2026-07-07 at 20.48.43.png](chapter-11-can-we-ever-know-enough-about-earthquakes-and-volcanoes-to-live-safely.assets/Screenshot%202026-07-07%20at%2020.48.43.png)
 
 | **Volcano Type**  | **Characteristics**                                                                                                                                                                 | **Example**       |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |

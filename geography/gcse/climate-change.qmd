@@ -22,7 +22,6 @@ The Holocene epoch began when the last glacial expansion ended and the current i
 
 Figure 4.2 shows average global temperatures during the last 400,000 years. The spikes represent interglacials (warmer times with less ice) and the troughs show glacials (colder times with more ice).
 
-![Screenshot 2026-07-12 at 15.53.31.png](climate-change.assets/Screenshot%202026-07-12%20at%2015.53.31.png)
 
 **Evidence for Climate Change**
 
@@ -66,7 +65,6 @@ The distribution of the sun's energy on the Earth changes due to the Earth's orb
 
 Together, these three orbital changes vary the distribution of the sun's energy on the Earth. This can mean a significant impact on climate change.
 
-![Screenshot 2026-07-12 at 16.11.12.png](climate-change.assets/Screenshot%202026-07-12%20at%2016.11.12.png)
 
 **Volcanic Activity**
 
@@ -74,7 +72,6 @@ Volcanic eruptions can temporarily cause climate change. In June 1991, Mount Pin
 
 Carbon dioxide (a greenhouse gas) also erupted from Mount Pinatubo. Carbon dioxide should help trap the sun's heat in the Earth's atmosphere. Instead, the temperature dropped, as the cooling effect of the sulphate aerosols was greater.
 
-![Screenshot 2026-07-12 at 16.14.20.png](climate-change.assets/Screenshot%202026-07-12%20at%2016.14.20.png)
 
 #### Anthropogenic Climate Change
 
@@ -90,7 +87,6 @@ Scientists have measured and proved that natural causes are responsible for clim
 
 Despite volcanoes naturally releasing carbon dioxide, it is thought that humans generate more than 130 times the volume of carbon dioxide than volcanoes. Greenhouse gases consist of 77% carbon dioxide, 14% methane, 8% nitrous oxide, and 1% chlorofluorocarbons (CFCs). Each methane molecule has 25 times the global warming potential over 100 years of carbon dioxide. Nitrous oxide is worse, at 125 times. This is despite carbon dioxide making up the majority of greenhouse gases.
 
-![Screenshot 2026-07-12 at 16.20.51.png](climate-change.assets/Screenshot%202026-07-12%20at%2016.20.51.png)
 
 **Fossil Fuels**
 
@@ -115,11 +111,9 @@ There are several reasons why forests are cut down:
 
 During the process of photosynthesis, trees absorb carbon dioxide, which reduces the amount of carbon dioxide in the atmosphere. The process of deforestation leaves fewer trees to absorb carbon dioxide. Therefore, the enhanced greenhouse gases contribute to rapid climate change. When trees are burnt to clear an area, such as with slash and burn, the carbon dioxide that has been stored is also released, which again contributes to climate change.
 
-![Screenshot 2026-07-12 at 16.26.58.png](climate-change.assets/Screenshot%202026-07-12%20at%2016.26.58.png)
 
 #### Effects of Climate Change
 
-![Screenshot 2026-07-12 at 16.28.35.png](climate-change.assets/Screenshot%202026-07-12%20at%2016.28.35.png)
 
 #### Mitigation of Climate Change
 

@@ -15,7 +15,6 @@ In order to develop and improve the quality of life of the people in a country, 
 
 Population distribution is the pattern of where people live and how populations are spread out. Population is not evenly spread across Russia. This is the same at a global scale - some areas of the world are densely populated and others are sparsely populated.
 
-![Screenshot 2026-07-03 at 18.29.42.png](Chapter%208%20-%20One%20planet,%20many%20people_%20how%20are%20populations%20changing%3F.assets/Screenshot%202026-07-03%20at%2018.29.42.png)
 
 **Uneven Distribution**
 
@@ -31,7 +30,6 @@ A demographer is someone who studies population data collected from the census a
 
 After studying industrialised societies over the last 200 years, demographers discovered that a country's population growth rate passes through 5 different stages as it develops economically. Demographers have created a Demographic Transition Model (DTM) to describe these different stages. This is a generalised picture of population change in the countries studied. Whether or not it applies to less developed societies today, that are currently developing, remains to be seen.
 
-![Screenshot 2026-07-03 at 18.33.48.png](Chapter%208%20-%20One%20planet,%20many%20people_%20how%20are%20populations%20changing%3F.assets/Screenshot%202026-07-03%20at%2018.33.48.png)
 
 **Population Pyramids**
 
@@ -39,7 +37,6 @@ Demographers use graphs called population pyramids to analyse the structure of p
 
 These pyramids are useful for governments to better understand the composition of their population. They can use them to make predictions about the types of services that the population will need in the future, for example, the number of schools, hospitals, and homes. Countries with a large proportion of older people must develop retirement systems and medical facilities to serve them. Therefore, as a population ages, needs change from childcare and schools to jobs, housing, and medical care.
 
-![Screenshot 2026-07-03 at 18.36.19.png](Chapter%208%20-%20One%20planet,%20many%20people_%20how%20are%20populations%20changing%3F.assets/Screenshot%202026-07-03%20at%2018.36.19.png)
 
 #### Population Control
 
@@ -87,19 +84,16 @@ Migration is not new. Humans have migrated for at least 60,000 years. Scientists
 
 In 1966, E.S. Lee devised a model to help explain the reasons why people migrate. People make the decision to move based on positive and negative factors about where they are living, their origin, and where they decide to move to, their destination. Lee called these push and pull factors. The pushes are things that make people want to leave, the pulls are the good things that attract them to a new place. These factors must be strong enough to overcome the barriers or intervening obstacles to move.
 
-![Screenshot 2026-07-03 at 18.51.24.png](Chapter%208%20-%20One%20planet,%20many%20people_%20how%20are%20populations%20changing%3F.assets/Screenshot%202026-07-03%20at%2018.51.24.png)
 
 #### Migration Routes
 
 In 2017, the number of international migrants worldwide - people living in a country other than their country of birth - was the highest ever recorded, at 258 million. If all of the world's international migrants lived in a single country, it would be the world's 5th largest. As of 2015, the United Nations estimates that 46.6 million people living in the United States were not born there. This means that about one in five international migrants (19%) live in the USA. The US immigrant population is nearly 4 times that of the world's next largest immigrant destination - Germany - which has about 12 million immigrants.
 
-![Screenshot 2026-07-03 at 18.53.38.png](Chapter%208%20-%20One%20planet,%20many%20people_%20how%20are%20populations%20changing%3F.assets/Screenshot%202026-07-03%20at%2018.53.38.png)
 
 **Migration from Mexico to the USA**
 
 The number of Mexican-born immigrants living in the USA soared from 760,000 in 1970 to a peak of 12.6 million in 2007, including many entering the country illegally. Crossing the border illegally is very dangerous and migrants risk being captured by US border patrols and deported back to Mexico. But the reasons for this migration are easy to understand. The USA is a rich and attractive nation, bordering a much poorer country with rapidly growing population. Mexico has problems with crime rates, drug use, and corruption, as well as poor education opportunities. The Mexicans who have migrated to the USA have filled jobs as farm labourers at harvest time, in factories, or as cleaners and maids in large cities such as Los Angeles. These dirty, poorly-paid jobs, often with long or unsociable hours, are often jobs which most Americans do not want to do. The migrants on the other hand, are happy to do any available work. Problems have arisen as many Mexicans have stayed in the USA, even though it was initially assumed that they would return to Mexico after a short period.
 
-![Screenshot 2026-07-03 at 18.57.01.png](Chapter%208%20-%20One%20planet,%20many%20people_%20how%20are%20populations%20changing%3F.assets/Screenshot%202026-07-03%20at%2018.57.01.png)
 
 #### Urbanisation
 
@@ -115,7 +109,6 @@ There was a mass movement of people from the countryside to new, rapidly growing
 > - 828 million people currently live in slums and the number keeps rising.
 > - Rapid urbanisation puts pressure on freshwater supplies, sewage, the living environment, and public health.
 
-![Screenshot 2026-07-03 at 19.01.38.png](Chapter%208%20-%20One%20planet,%20many%20people_%20how%20are%20populations%20changing%3F.assets/Screenshot%202026-07-03%20at%2019.01.38.png)
 
 #### Urbanisation in Southampton
 
@@ -133,4 +126,3 @@ New industrial cities such as Southampton couldn't cope with the massive influx 
 
 Geographers are interested in geographical patterns. The pattern of land use in UK cities like Southampton has developed through time, as a result of urbanisation. Although no two towns have exactly the same pattern of land use, most have similar patterns. This has led geographers to devise models to simplify patterns so that they are easier to understand. In 1925, Burgess developed the concentric ring model, after investigating land-use patterns in Chicago, USA. In this model, the oldest part of the city is in the middle, and as a town grows, newer areas of housing are built at its edge.
 
-![Screenshot 2026-07-03 at 19.09.25.png](Chapter%208%20-%20One%20planet,%20many%20people_%20how%20are%20populations%20changing%3F.assets/Screenshot%202026-07-03%20at%2019.09.25.png)

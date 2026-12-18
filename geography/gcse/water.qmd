@@ -16,11 +16,9 @@ Freshwater is needed for a range of different things including:
 - Energy use.
 - Leisure use.
 
-![Screenshot 2026-07-24 at 11.21.17.png](water.assets/Screenshot%202026-07-24%20at%2011.21.17.png)
 
 **Areas of Water Surplus and Deficit**
 
-![Screenshot 2026-07-24 at 11.21.54.png](water.assets/Screenshot%202026-07-24%20at%2011.21.54.png)
 
 The map shows the areas of water surplus - areas where the water supply exceeds the water demand - and areas of water deficit - areas where water demand exceeds water supply. Areas with a water surplus, such as North America, Europe, and Asia, have a plentiful supply of water due to either high rainfall or low population densities. Areas with a water deficit, such as North Africa, the Middle East, or Australia, do not have sufficient water which may be due to either low rainfall or high population densities. Occasionally, areas with low rainfall and low demand may have a water surplus.
 
@@ -44,7 +42,6 @@ Climate change is expected to increase the number of people living in areas of w
 
 Although the rate of population growth has been declining for some 50 years, the world's population continues to grow. It is now approaching the 7.7 billion mark. It is hardly surprising that, for example, the consumption of water for domestic use is rising.
 
-![Screenshot 2026-07-24 at 11.30.28.png](water.assets/Screenshot%202026-07-24%20at%2011.30.28.png)
 
 **Economic Development**
 
@@ -72,7 +69,6 @@ Globally, this is the single most important factor affecting the availability of
 
 This is important in terms of creating aquifers or groundwater stores. Particularly useful are basin-like areas (known as synclines) where a thick layer of porous rock is sandwiches between layers of non-porous rocks. These basins can vary enormously in size.
 
-![Screenshot 2026-07-24 at 11.33.34.png](water.assets/Screenshot%202026-07-24%20at%2011.33.34.png)
 
 **Pollution**
 
@@ -122,7 +118,6 @@ Today, tensions over water are inevitable where large river basins and inland wa
 
 We need to look elsewhere in the world for the likely flash points of the first 'water wars'. For example, the River Jordan provides the boundary between Israel and Jordan. Upstream, the river runs through Syria and Lebanon. All four countries suffer from water insecurity and are competing for the River Jordan's water.
 
-![Screenshot 2026-07-24 at 13.42.54.png](water.assets/Screenshot%202026-07-24%20at%2013.42.54.png)
 
 #### Strategies to Increase Water Supply
 
@@ -147,7 +142,6 @@ However, there are also some disadvantages:
 - **Environmental Costs**: There are many, for example, ecosystems are destroyed by the flooding.
 - **Physical Costs**: A major disadvantage of reservoirs is that there are huge losses of water, not so much by water seeping into the ground, but from direct sunlight and wind causing evaporation from the surface of the reservoir.
 
-![Screenshot 2026-07-24 at 14.20.48.png](water.assets/Screenshot%202026-07-24%20at%2014.20.48.png)
 
 **Desalination**
 
@@ -157,7 +151,6 @@ Today, countries making most use of treated seawater are still Middle Eastern on
 
 As well as the cost, other disadvantages include the vast amounts of energy needed to runs the plants, contributing to carbon emission, as well as the environmental impacts of the salt deposited back into the sea.
 
-![Screenshot 2026-07-24 at 14.25.24.png](water.assets/Screenshot%202026-07-24%20at%2014.25.24.png)
 
 ### SNWTP, China - A Large-Scale Transfer Scheme
 
@@ -171,7 +164,6 @@ Given the shortage of rainfall, the North China Plain obtains much of its water 
 
 The SNWTP came into being because of two mismatching distributions in China: water availability and water demand.
 
-![Screenshot 2026-07-24 at 14.29.20.png](water.assets/Screenshot%202026-07-24%20at%2014.29.20.png)
 
 #### The Project
 
@@ -197,7 +189,6 @@ The growth of the Chinese economy is slowing down. Maybe this will persuade the 
 
 #### Advantages and Disadvantages of the SNWTP
 
-![Screenshot 2026-07-24 at 14.36.27.png](water.assets/Screenshot%202026-07-24%20at%2014.36.27.png)
 
 #### More Sustainable Use of Water
 
@@ -259,13 +250,10 @@ Grey water is used water from sinks, showers, baths, and washing machines. Grey 
 
 At the moment, grey water reuse systems are not common because they are expensive to install and maintain. Also, if water is left too long in a grey water storage tank, water quality can decline.
 
-![Screenshot 2026-07-24 at 14.44.59.png](water.assets/Screenshot%202026-07-24%20at%2014.44.59.png)
 
 ### Hitosa, Ethiopia - A Local Sustainable Water Supply Scheme
 
-![Screenshot 2026-07-24 at 14.47.08.png](water.assets/Screenshot%202026-07-24%20at%2014.47.08.png)
 
-![Screenshot 2026-07-24 at 14.46.54.png](water.assets/Screenshot%202026-07-24%20at%2014.46.54.png)
 
 Hitosa is a largely rural area located 160 km south of Addis Ababa, the capital city of Ethiopia. Ethiopia, in northeast Africa, is one of the poorest countries in the world with a GNI of $790 per capita.
 

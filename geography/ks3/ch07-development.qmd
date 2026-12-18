@@ -13,13 +13,11 @@ The World Bank uses a wealth indicator to define poverty. It has set a poverty l
 
 Understanding and questioning the idea of development involves thinking about a variety of factors. The Development Compass Rose (DCR) is a tool to support this thinking. The DCR encourages you to ask a range of questions and explore links between 4 areas - Natural, Social, Economic, and Political. 
 
-![Screenshot 2026-07-02 at 11.37.18.png](chapter-7-what-is-development.assets/Screenshot%202026-07-02%20at%2011.37.18.png)
 
 #### Distribution of Money
 
 The World Bank is an international organisation which provides loans, advice, and research to countries to support economic development. The World Bank uses one main indicator to measure development, Gross National Income (GNI) per capita. This is the dollar value of a country's final income in a year, divided by its population. It can be used to compare development at a global scale.
 
-![Screenshot 2026-07-02 at 11.40.19.png](chapter-7-what-is-development.assets/Screenshot%202026-07-02%20at%2011.40.19.png)
 
 #### Different Measures of Development
 
@@ -33,13 +31,11 @@ There are things to consider, other than just GNI per capita, when measuring dev
 
 HDI has a value between 0 and 1. The higher the number, the greater the level of development.
 
-![Screenshot 2026-07-02 at 11.42.36.png](chapter-7-what-is-development.assets/Screenshot%202026-07-02%20at%2011.42.36.png)
 
 **Environmental Impact**
 
 Some development experts believe that development should consider the impact of human activities on nature, or its ecological footprint. This is a measurement of how many natural resources a country consumes and how many planets would be required to support the world if every country consumed that amount.
 
-![Screenshot 2026-07-02 at 11.43.44.png](chapter-7-what-is-development.assets/Screenshot%202026-07-02%20at%2011.43.44.png)
 
 #### Changing Development
 
@@ -54,7 +50,6 @@ The UK economy has changed a lot in the last 200 years. The Industrial Revolutio
 | Travel: It took 10 days to travel from London to Edinburgh by road.                                                                                             | Travel: It takes 80 minutes to fly from London to Edinburgh.                                                                              |
 | Voting: Only 5% of the male population could vote in elections.                                                                                                 | Voting: From the age of 18, all UK citizens can vote in elections.                                                                        |
 
-![Screenshot 2026-07-02 at 11.52.18.png](chapter-7-what-is-development.assets/Screenshot%202026-07-02%20at%2011.52.18.png)
 
 **BRICS**
 
@@ -66,13 +61,11 @@ In some ways, China is becoming more developed than countries like the UK.
 - China is now the second largest economy in the world, after the USA.
 - In the last 35 years, China has lifted 800 million people out of poverty.
 
-![Screenshot 2026-07-02 at 11.54.20.png](chapter-7-what-is-development.assets/Screenshot%202026-07-02%20at%2011.54.20.png)
 
 #### Inequality in Development
 
 Inequality also occurs within countries and even within cities or neighbourhoods. We now need to zoom between the scales, from global to local, to look at internal patterns of development.
 
-![Screenshot 2026-07-02 at 11.58.05.png](chapter-7-what-is-development.assets/Screenshot%202026-07-02%20at%2011.58.05.png)
 
 Household surveys are used to measure poverty around the world. However, difficulties in measuring how many people live in certain areas mean that many individuals are not included in their results. People such as the homeless, migrants, and those living in slums may be unrepresented as they are not able to participate in the surveys. An estimated 350 million people worldwide are thought to be excluded from the household surveys and these are likely to be the poorest and most in need of help.
 
@@ -80,7 +73,6 @@ Household surveys are used to measure poverty around the world. However, difficu
 
 The World Bank estimates that 767 million people live on less than $1.90 per day - that's 10.7% of the world's population living in extreme poverty. Poverty, however, means more than just money. Lacking access to basic resources such as clean water, shelter, food, work, healthcare, sanitation, and education are all significant.
 
-![Screenshot 2026-07-02 at 12.02.00.png](chapter-7-what-is-development.assets/Screenshot%202026-07-02%20at%2012.02.00.png)
 
 > **Nepal**
 >
@@ -117,7 +109,6 @@ International aid is the voluntary donation of money, goods, or knowledge from o
 
 The Foreign, Commonwealth, and Development Office (FCDO) is responsible for administering bilateral aid from the UK. 
 
-![Screenshot 2026-07-02 at 12.18.12.png](chapter-7-what-is-development.assets/Screenshot%202026-07-02%20at%2012.18.12.png)
 
 **NGOs**
 
@@ -135,4 +126,3 @@ The United Nations (UN) is an organisation of 192 countries. It was set up in 19
 
 From 2001 to 2015, the UN set up 8 Millennium Development Goals. They focused on reducing global poverty. In 2015, a new set of 17 targets - Sustainable Development Goals - were created. These goals call for action by all countries and aim to end poverty, fight inequality and injustice, and tackle climate change by 2030. The goals are not legally binding, but governments are monitored to see if they are working towards them.
 
-![Screenshot 2026-07-02 at 12.25.19.png](chapter-7-what-is-development.assets/Screenshot%202026-07-02%20at%2012.25.19.png)

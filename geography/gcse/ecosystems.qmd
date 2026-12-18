@@ -4,7 +4,6 @@ title: "Ecosystems"
 
 # Ecosystems
 
-![Screenshot 2026-07-13 at 11.38.41.png](ecosystems.assets/Screenshot%202026-07-13%20at%2011.38.41.png)
 
 An ecosystem is made up of plants, animals, and their surrounding physical environment, including soil, rainwater, and sunlight. Important interrelationships link together the biotic (living) and abiotic (non-living) parts of the ecosystem. These interrelationships consist of:
 
@@ -33,7 +32,6 @@ The interrelationships between these feeding groups are shown in a food chain. T
 
  
 
-![Screenshot 2026-07-13 at 11.49.58.png](ecosystems.assets/Screenshot%202026-07-13%20at%2011.49.58.png)
 
 For instance, in Brazil's tropical rainforests, there are only 5 kg of animal biomass per 40 kg of plant biomass. There are two important reasons for this reduction:
 
@@ -46,11 +44,9 @@ The decomposers are the organisms that, over time, break down dead organic matte
 
 All plants and animals depend on nutrients in food for their health and vitality. Nutrients occur naturally in their environment and are constantly recycled in every ecosystem.
 
-![Screenshot 2026-07-13 at 11.53.39.png](ecosystems.assets/Screenshot%202026-07-13%20at%2011.53.39.png)
 
 #### Epping Forest, UK
 
-![Screenshot 2026-07-13 at 11.59.18.png](ecosystems.assets/Screenshot%202026-07-13%20at%2011.59.18.png)
 
 - Located east of London, Epping Forest is all that remains of a larger forest that colonised England at the end of the last Ice Age.
 - Bogs and ponds in the forest have their own unique species, including 20 kinds of dragonfly.
@@ -66,7 +62,6 @@ Epping Forest is home to:
 - A lower shrub layer of holly and hazel at 5 m, overlying a field layer of grasses, brambles, bracken, fern, and flowering plants; 177 species of mass and lichen grow here. Altogether, there is great diversity of producer species.
 - Many insect, mammal, and bird consumer species are supported, including 9 amphibian and reptile species and 38 bird species. Studies have also found 700 species of fungi, which are important decomposers.
 
-![Screenshot 2026-07-13 at 11.58.03.png](ecosystems.assets/Screenshot%202026-07-13%20at%2011.58.03.png)
 
 **Interdependence**
 
@@ -84,7 +79,6 @@ In a deciduous forest nutrient cycle, the biomass store is large because of the 
 
 The high flow rates between the litter, soil, and biomass stores reflect the vigorous cycle of new growth that takes place each year. The forest also loses a lot of nutrients each year, via leaching, during episodes of heavy rainfall.
 
-![Screenshot 2026-07-13 at 12.07.00.png](ecosystems.assets/Screenshot%202026-07-13%20at%2012.07.00.png)
 
 #### Ecosystem Balance
 
@@ -103,7 +97,6 @@ Many species have been hunted to extinction, without a full understanding of how
 
 Many scientists believe that 'rewilding' or 'ecosystem restoration' is the best way to restore ecosystem balance. Grey wolves were reintroduced into Yellowstone National Park in the USA in 1995, which has resulted in numerous impacts. The wolves have restored balance to the ecosystem and landscape.
 
-![Screenshot 2026-07-13 at 12.14.43.png](ecosystems.assets/Screenshot%202026-07-13%20at%2012.14.43.png)
 
 #### Distribution and Characteristics of Global Ecosystems
 
@@ -147,4 +140,3 @@ Although latitude and distance from the sea are the main factors affecting distr
 - **Mountain Ranges**: In the USA and Asia, inland areas isolated from the sea suffer from low rainfall. This is because winds blowing off the oceans quickly lose their moisture when air is forced to rise upwards over a high mountain range. The drier lands found east of the USA's Rocky Mountains are in a rain shadow.
 - **Ocean Currents**: A cold ocean current flowing along South America's coast helps to create arid conditions in Chile's Atacama Desert because little evaporation takes place over the cold water. In contrast, the warm Gulf Stream ocean current brings mild conditions to western Europe.
 
-![Screenshot 2026-07-13 at 12.15.27.png](ecosystems.assets/Screenshot%202026-07-13%20at%2012.15.27.png)

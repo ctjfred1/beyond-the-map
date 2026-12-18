@@ -17,11 +17,9 @@ Energy is needed for a whole range of everyday activities:
 
 As countries become more developed, they consume more energy. This leads to greater energy exploitation, either in that country or elsewhere in the world. Access to cheap and reliable energy sources is important to the health of a country's economy. This includes all the energy we use in our homes for lighting, heating, cooling, and a range of household appliances. However, you might be surprised to know that the amount of residential energy we use is only about half the amount used by transportation and only a quarter of that used by industry.
 
-![Screenshot 2026-07-25 at 13.36.34.png](energy.assets/Screenshot%202026-07-25%20at%2013.36.34.png)
 
 **Energy Security and Insecurity**
 
-![Screenshot 2026-07-25 at 13.37.03.png](energy.assets/Screenshot%202026-07-25%20at%2013.37.03.png)
 
 Nearly 90% of the world's energy supply comes from three non-renewable fossil fuels: oil, natural gas, and coal. The other renewables category is made up of geothermal, wind, and solar energy, biofuels, biomass, and waste (all are mainly used to generate electricity). If we compare the global maps of energy consumption and energy supply, we note two significant things:
 
@@ -32,7 +30,6 @@ Nearly 90% of the world's energy supply comes from three non-renewable fossil fu
 
 An increasing number of countries face an energy gap. In the UK and elsewhere, the energy gap is becoming wider. The use of fossil fuels, particularly coal, is being deliberately phased out. But the resulting loss of energy is greater than the amount of energy being produced from alternative renewable sources. These countries therefore have energy balances increasingly in deficit. In short, energy insecurity is increasing, particularly when there is more reliance on imported supplies of energy.
 
-![Screenshot 2026-07-25 at 13.40.39.png](energy.assets/Screenshot%202026-07-25%20at%2013.40.39.png)
 
 #### Factors Affecting Energy Consumption
 
@@ -165,7 +162,6 @@ Biofuels (also referred to as biomass) are often thought to be newcomers to the 
 - Biodiesel and ethanol made from crops, such as sugar cane and soy beans.
 - Methane captured from the decomposition of rubbish in landfill sites.
 
-![Screenshot 2026-07-25 at 19.35.20.png](energy.assets/Screenshot%202026-07-25%20at%2019.35.20.png)
 
 Other renewables include geothermal energy, tidal, and wave power. It is hoped that new technologies will allow these sources, particularly the last two, to make a bigger contribution to energy supply.
 
@@ -205,7 +201,6 @@ Natural gas has a wide range of uses. Most natural gas is burnt to create heat t
 
 **Advantages and Disadvantages of Natural Gas**
 
-![Screenshot 2026-07-25 at 19.54.56.png](energy.assets/Screenshot%202026-07-25%20at%2019.54.56.png)
 
 **Conclusion**
 
@@ -227,7 +222,6 @@ Energy conservation is all about minimising the wastage of energy and using it a
 
 Energy conservation begins with us as individuals, both in our homes and in our lifestyles. If we all contribute, then the impact on energy conservation can be massive.
 
-![Screenshot 2026-07-25 at 19.59.07.png](energy.assets/Screenshot%202026-07-25%20at%2019.59.07.png)
 
 In the UK, as in many other countries, most of our energy still comes from the burning of fossil fuels. This means that any saving in our consumption of energy will mean a reduction in our carbon footprint.
 
@@ -235,9 +229,7 @@ In the UK, as in many other countries, most of our energy still comes from the b
 
 There are a number of things that can be done to make both existing and new buildings more energy efficient. These same features should also be adopted in the design of new workplaces.
 
-![Screenshot 2026-07-25 at 20.00.51.png](energy.assets/Screenshot%202026-07-25%20at%2020.00.51.png)
 
-![Screenshot 2026-07-25 at 20.01.06.png](energy.assets/Screenshot%202026-07-25%20at%2020.01.06.png)
 
 **Transport**
 
@@ -255,7 +247,6 @@ Carbon capture is one technology. Another is combined heat and power. This gener
 
 ### Sustainable Energy in Nepal - A Local Scheme in an LIC
 
-![Screenshot 2026-07-25 at 20.07.00.png](energy.assets/Screenshot%202026-07-25%20at%2020.07.00.png)
 
 #### Present Energy Situation in Nepal
 
@@ -275,7 +266,6 @@ Local communities are gradually becoming aware of the benefits that micro-hydro 
 
 Over 1,000 micro-hydro plants have been built so far in 52 districts. The Nepalese micro-hydro project is meeting the energy needs of rural communities. In doing so, it is encouraging economic development. It is also making the point that even poor, rural communities can enjoy clean, renewable energy. The project promises a cleaner and more prosperous future.
 
-![Screenshot 2026-07-25 at 20.12.35.png](energy.assets/Screenshot%202026-07-25%20at%2020.12.35.png)
 
 #### Other Sustainable Sources of Energy
 
@@ -287,4 +277,3 @@ The harnessing of solar energy either by solar panels (for heating) or by voltai
 
 Three other ways are linked to low-tech ways of generating energy that are well-suited to an LIC such as Nepal, and are sustainable.
 
-![Screenshot 2026-07-25 at 20.15.22.png](energy.assets/Screenshot%202026-07-25%20at%2020.15.22.png)

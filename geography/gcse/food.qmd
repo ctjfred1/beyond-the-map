@@ -8,7 +8,6 @@ title: "Food"
 
 Food security was defined by the World Food Summit in 1996 as 'when all people at all times have access to sufficient, safe, nutritious food to maintain a healthy and active life'. Many people do not have food security and are suffering from undernourishment. There is a great difference in calorie intake in different parts of the world.
 
-![Screenshot 2026-07-23 at 15.18.28.png](food.assets/Screenshot%202026-07-23%20at%2015.18.28.png)
 
 The world as a whole produces enough food for everyone, but not everyone has equal access. If we distributed the world's food evenly, there would be enough for every person to receive around 2,831 calories per day, plenty for everyone to live a healthy life. The countries suffering from the lowest calorie supply are almost all in sub-Saharan Africa. Another issue is the composition of the average diet:
 
@@ -113,7 +112,6 @@ The need for water for farming can lead to international disputes over ownership
 
 Additionally, social unrest in local communities is often related to rising prices of staple food stuffs. Between 2008 and 2011, 60 riots linked to rising food prices of food shortages were recorded around the world, especially in North Africa and the Middle East. There were five days of rioting in Algeria in 2011, when flour and cooking oil prices doubled.
 
-![Screenshot 2026-07-23 at 15.45.43.png](food.assets/Screenshot%202026-07-23%20at%2015.45.43.png)
 
 **Food Insecurity and the Environment**
 
@@ -155,7 +153,6 @@ Aeroponics is the process of using air rather than soil to grow plants. Plants a
 
 The plants tend to grow faster as the roots are exposed to more oxygen, and it is easier to ensure that the plants have all the nutrients they need. The plants' roots have no direct contact with water or soil.
 
-![Screenshot 2026-07-23 at 15.58.25.png](food.assets/Screenshot%202026-07-23%20at%2015.58.25.png)
 
 **Hydroponics**
 
@@ -180,7 +177,6 @@ However, since the green revolution, the global population has continued to grow
 
 A major part of this new green revolution is the role of biotechnology.
 
-![Screenshot 2026-07-23 at 20.00.16.png](food.assets/Screenshot%202026-07-23%20at%2020.00.16.png)
 
 **Biotechnology**
 
@@ -208,7 +204,6 @@ Therefore, to increase food security, the level of technology used must be acces
 
 ### Almería, Spain - A Large Scale Agricultural Development
 
-![Screenshot 2026-07-23 at 20.19.30.png](food.assets/Screenshot%202026-07-23%20at%2020.19.30.png)
 
 The South East of Spain near Almería has always been an arid area and receives only an average of 200 millimetres of rainfall per year. In the past, film production companies used the region to film cowboy films, as the landscape is so similar to the deserts in the USA.
 
@@ -223,7 +218,6 @@ In the last 35 years, this area has developed the largest concentration of green
 
 The greenhouses are so successful that they have covered the plain of Dalías, and moved up the valleys of the nearby Alpujarra hills, one of Spain's most unspoilt areas. Almost all the plants are grown using hydroponics.
 
-![Screenshot 2026-07-23 at 20.19.46.png](food.assets/Screenshot%202026-07-23%20at%2020.19.46.png)
 
 | **Advantages**                                                                                                           | **Disadvantages**                                                                                                                                                                                                                      |
 | ------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -290,7 +284,6 @@ Sustainable fish and shellfish can also come from fish farms, including mussels 
 
 ### Jamalpur, Bangladesh - A Local Sustainable Food Production Scheme
 
-![Screenshot 2026-07-23 at 20.42.45.png](food.assets/Screenshot%202026-07-23%20at%2020.42.45.png)
 
 Jamalpur district in northern Bangladesh is an area where over 57% of the income is from agriculture. Many farmers are subsistence farmers who grow food to feed their families. The main crops in the area are rice, jute, and wheat.
 
@@ -324,7 +317,6 @@ Currently, approximately one-third of food produced for human consumption is los
 
 Food waste is not only contributing to food insecurity, but also to the landfill sites where this food ends up. The decomposition of the food in landfill sites also contributes to the increase in greenhouse gases. The monetary cost is an issue too. The average family of four in the UK wastes £800 of food each year. The environmental impact should also be considered - all the water, land, and energy that are wasted in the production of that food. Food losses in LICs can severely impact on farmers' incomes and their ability to feed their own families nutritious food.
 
-![Screenshot 2026-07-23 at 20.51.03.png](food.assets/Screenshot%202026-07-23%20at%2020.51.03.png)
 
 **Reducing Food Waste**
 
