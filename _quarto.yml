@@ -23,12 +23,8 @@ website:
         text: Home
       - href: travel.qmd
         text: Travel
-      - text: Education
-        menu:
-          - text: "KS3 Geography Notes"
-            href: geography.qmd
-          - text: "A-Level Case Studies"
-            href: geography/a-level/index.qmd
+      - href: geography.qmd
+        text: Education
       - href: about.qmd
         text: About
 
