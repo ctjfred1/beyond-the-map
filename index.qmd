@@ -1,0 +1,108 @@
+---
+title: "Beyond the Map"
+page-layout: full
+title-block-banner: false
+---
+
+```{=html}
+<div class="hero">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">TRAVEL · GEOGRAPHY · EXPLORATION</p>
+      <h1>There is more to the world than meets the eye.</h1>
+      <p class="hero-description">
+        Exploring places, discovering cultures and understanding
+        the geographical forces that shape our world.
+      </p>
+      <a href="travel.html" class="primary-button">Explore the journal →</a>
+    </div>
+  </div>
+</div>
+
+<section class="welcome-section">
+  <p class="eyebrow">WELCOME TO BEYOND THE MAP</p>
+  <h2>A different perspective on the world.</h2>
+  <p>
+    Beyond the Map is a personal exploration of the world through travel,
+    geography and discovery. From unfamiliar cities and distant landscapes
+    to the processes that shape our planet, this is a place to look a little closer.
+  </p>
+</section>
+
+<section class="content-section">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">01 — DISCOVER</p>
+      <h2>Featured destinations</h2>
+    </div>
+    <a href="travel.html" class="text-link">View all destinations →</a>
+  </div>
+
+  <div class="destination-grid">
+    <a href="trips/munich-2026.html" class="destination-card">
+      <img src="[https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?auto=format&fit=crop&w=1000&q=85](https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?auto=format&fit=crop&w=1000&q=85)" alt="Munich architecture">
+      <div class="destination-caption">
+        <span>Germany</span>
+        <h3>Munich</h3>
+      </div>
+    </a>
+
+    <a href="trips/new-york-2027.html" class="destination-card">
+      <img src="[https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=85](https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=85)" alt="New York skyline">
+      <div class="destination-caption">
+        <span>United States</span>
+        <h3>New York</h3>
+      </div>
+    </a>
+
+    <a href="trips/rome-2027.html" class="destination-card">
+      <img src="[https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1000&q=85](https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1000&q=85)" alt="Italy architecture">
+      <div class="destination-caption">
+        <span>Italy</span>
+        <h3>Rome</h3>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="journal-section">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">FROM THE JOURNAL</p>
+      <h2>Stories from the road</h2>
+    </div>
+    <a href="travel.html" class="text-link">More stories →</a>
+  </div>
+
+  <div class="journal-feature">
+    <img src="[https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=85](https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=85)" alt="Mountain lake landscape">
+    <div class="journal-text">
+      <p class="eyebrow">TRAVEL · FIELD NOTES</p>
+      <h3>Looking beyond the familiar</h3>
+      <p>
+        Every journey offers an opportunity to see places differently,
+        discover new perspectives and understand the physical and human
+        processes shaping each landscape.
+      </p>
+      <a href="travel.html" class="text-link">Read the journal →</a>
+    </div>
+  </div>
+</section>
+
+<section class="geography-section">
+  <div class="geography-content">
+    <p class="eyebrow">02 — UNDERSTAND</p>
+    <h2>Understanding the world through geography.</h2>
+    <p>
+      Exploring landscapes, environments, societies and the geographical
+      connections between them—alongside fieldwork and teaching resources.
+    </p>
+    <a href="geography.html" class="light-button">Explore geography →</a>
+  </div>
+</section>
+
+<section class="closing-section">
+  <p class="eyebrow">THE WORLD IS WAITING</p>
+  <h2>Look closer. Go further. Think differently.</h2>
+</section>
+```

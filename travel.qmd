@@ -1,0 +1,22 @@
+---
+title: "Travel"
+listing:
+  contents: trips
+  sort: "date desc"
+  type: grid
+  categories: true
+  fields: [image, date, title, subtitle, categories]
+  grid-columns: 3
+  image-height: 240px
+page-layout: full
+title-block-banner: false
+---
+
+<section class="welcome-section" style="margin-top: 65px; margin-bottom: 50px;">
+  <p class="eyebrow">THE JOURNAL</p>
+  <h2>Stories, itineraries &amp; field notes</h2>
+  <p>
+    A growing archive of trips around the world—combining personal experiences,
+    practical guides, and the geography behind the landscapes.
+  </p>
+</section>

@@ -1,0 +1,41 @@
+---
+title: "About"
+page-layout: full
+title-block-banner: false
+---
+
+```{=html}
+<section class="welcome-section" style="margin-top: 65px; margin-bottom: 50px;">
+  <p class="eyebrow">ABOUT THE SITE</p>
+  <h2>Beyond the Map</h2>
+  <p>
+    Beyond the Map is a personal travel journal and geography space documenting
+    journeys, landscapes, and the physical and human processes that shape them.
+  </p>
+</section>
+
+<section class="content-section" style="max-width: 820px; margin-bottom: 100px;">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">WHAT YOU'LL FIND HERE</p>
+      <h2>Travel meets geography</h2>
+    </div>
+  </div>
+
+  <p>
+    Most travel blogs focus on where to go and what to photograph. This site aims
+    to do that while also looking a little closer—pairing practical itineraries and
+    personal field notes with the geographical stories behind each destination.
+  </p>
+
+  <p>
+    Over time, the site will also expand to include maps, spatial analysis projects
+    built in R, and structured resources for secondary Geography teaching and study.
+  </p>
+</section>
+
+<section class="closing-section">
+  <p class="eyebrow">EXPLORE</p>
+  <h2>Look closer. Go further. Think differently.</h2>
+</section>
+```

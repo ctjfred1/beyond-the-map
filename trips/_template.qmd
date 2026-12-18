@@ -1,0 +1,32 @@
+---
+title: "Destination Name"
+subtitle: "Short one-line hook describing the trip"
+date: "2026-12-18"
+categories: [Country, Trip Type, Region]
+image: "../images/folder-name/cover.jpg"
+toc: true
+toc-title: "On this page"
+---
+
+## Overview
+
+A short opening paragraph setting the scene—when you went, why you chose it, and what stood out most.
+
+## Highlights
+
+- **Place 1:** What you saw and whether it was worth the time.
+- **Place 2:** Atmosphere, timing tips, or standout details.
+- **Food & drink:** Favourite casual spots or local dishes.
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | e.g. 4–5 days |
+| **Getting around** | Public transport / walking |
+| **Best time to visit** | Season or month notes |
+| **Estimated budget** | Optional rough breakdown |
+
+## Geographical Observations
+
+A short section looking beyond the itinerary—the city's site and situation, physical landscape, urban layout, transport networks, or environmental pressures.

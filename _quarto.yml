@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - images/
+
+website:
+  title: "Beyond the Map"
+  description: "Travel, geography and exploration."
+
+  navbar:
+    background: "#f8f6f1"
+    foreground: "#1d3129"
+    title: "BEYOND THE MAP"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: travel.qmd
+        text: Travel
+      - href: geography.qmd
+        text: Geography
+      - href: about.qmd
+        text: About
+
+  page-footer:
+    center: "© 2026 Beyond the Map · Exploring places. Understanding the world."
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    smooth-scroll: true
