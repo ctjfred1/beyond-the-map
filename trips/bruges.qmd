@@ -1,0 +1,61 @@
+---
+title: "Bruges"
+subtitle: "Medieval squares, quiet canals, and winter lights in West Flanders"
+date: "2026-12-01"
+categories: [Belgium, City Breaks, Europe, Winter]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">BELGIUM · WINTER</p>
+      <h1>Bruges</h1>
+      <p class="hero-description">Medieval squares, quiet canals, and the Winter Glow light trail.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A relaxed four-day winter city break exploring Bruges' intact medieval street grid, historic almshouses, canal network, and evening light trail.
+
+## Itinerary
+
+### Day 1 — Arrival (Tuesday)
+- Arrive (18:00); Dinner (19:00).
+
+### Day 2 — Historic Centre & Canals (Wednesday)
+- Burg Square (10:00).
+- Grote Markt (11:00).
+- Canal Cruise (14:00).
+- Winter Glow Light Trail (19:00).
+
+### Day 3 — Quiet Corners & City Gates (Thursday)
+- Begijnhof (10:00).
+- Simon Stevinplein (11:00).
+- Kruispoort (14:00).
+
+### Day 4 — Museums & Departure (Friday)
+- Church of Our Lady (10:00).
+- St. John's Hospital Museum (11:00).
+- Lunch (13:00); Depart (14:00).
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 4 days (3 nights) |
+| **Getting around** | Compact and fully walkable |
+
+## Geographical Observations
+
+Bruges rose to prominence as a medieval trading hub connected to the North Sea via the Zwin tidal inlet. When the inlet silted up in the late Middle Ages, commercial decline inadvertently preserved its Gothic brick architecture, concentric ramparts (visible at gates like Kruispoort), and canal infrastructure.
+
+</div>

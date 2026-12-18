@@ -1,0 +1,56 @@
+---
+title: "Finland (Rovaniemi)"
+subtitle: "Four days in Lapland for Arctic wildlife, saunas, and the Northern Lights"
+date: "2026-12-01"
+categories: [Finland, Winter, Europe]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">FINLAND · ARCTIC</p>
+      <h1>Finland: Rovaniemi</h1>
+      <p class="hero-description">Four days on the Arctic Circle for safaris, saunas, and aurora hunting.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A short four-day winter trip to Rovaniemi in Finnish Lapland combining Arctic outdoor excursions, Sami and Nordic culture, and evening aurora hunting.
+
+## Itinerary
+
+### Day 1 — Arrival
+- Fly from London to Rovaniemi (3.5 hours).
+
+### Day 2 — Arctic Circle & Aurora
+- Santa Claus Village.
+- Reindeer & Husky Safari.
+- Northern Lights Hunting Tour.
+
+### Day 3 — Snowmobiles, Culture & Sauna
+- Snowmobile Safari.
+- Arktikum Museum.
+- Sauna Experience.
+
+### Day 4 — Departure
+- Fly from Rovaniemi to London (3.5 hours).
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 4 days |
+| **Flights** | London ↔ Rovaniemi (~3.5 hours each way) |
+
+## Geographical Observations
+
+Located directly on the Arctic Circle at the confluence of the Kemijoki and Ounasjoki rivers, Rovaniemi experiences extreme seasonal solar variation—minimal daylight in midwinter and prime conditions inside the **auroral oval** for geomagnetic light displays when skies are clear.

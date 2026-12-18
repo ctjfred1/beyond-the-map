@@ -1,0 +1,60 @@
+---
+title: "Alsace"
+subtitle: "Four days of half-timbered towns and Christmas markets in Strasbourg and Colmar"
+date: "2026-12-08"
+categories: [France, City Breaks, Europe, Winter]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">FRANCE · DECEMBER</p>
+      <h1>Alsace</h1>
+      <p class="hero-description">Four days of half-timbered towns and Christmas markets in Strasbourg and Colmar.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A four-day winter trip across France's Alsace region, splitting time between Strasbourg's historic canals and markets and Colmar's compact old town.
+
+## Itinerary
+
+### Day 1 — Arrival in Strasbourg (Tuesday 8th December)
+- Fly from London to Strasbourg (1.5 hours).
+
+### Day 2 — Strasbourg (Wednesday 9th December)
+- Strasbourg Cathedral.
+- La Petite France.
+- Strasbourg Christmas Markets.
+
+### Day 3 — Colmar (Thursday 10th December)
+- Colmar Old Town.
+- Unterlinden Museum.
+- Colmar Christmas Markets.
+
+### Day 4 — Departure (Friday 11th December)
+- Fly from Strasbourg to London (1.5 hours).
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 4 days |
+| **Base** | Strasbourg & Colmar |
+| **Flights** | London ↔ Strasbourg (~1.5 hours each way) |
+
+## Geographical Observations
+
+Situated in the Upper Rhine Plain between the Vosges Mountains and the Rhine River, Alsace's cross-border position has shaped a distinct Franco-German architectural, linguistic, and cultural heritage—visible in both Strasbourg's canal-side *La Petite France* district and Colmar's densely preserved medieval core.
+
+</div>
+````[cite: 2]

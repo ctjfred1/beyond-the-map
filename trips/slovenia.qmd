@@ -1,0 +1,56 @@
+---
+title: "Slovenia"
+subtitle: "Four days linking Ljubljana's riverside old town with Lake Bled"
+date: "2027-03-24"
+categories: [Slovenia, City Breaks, Europe, Nature]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">SLOVENIA · MARCH</p>
+      <h1>Slovenia</h1>
+      <p class="hero-description">Four days combining Ljubljana's compact centre, Tivoli Park, and alpine Lake Bled.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A four-day spring break anchored in Ljubljana, pairing walking tours, Ljubljana Castle, and a river cruise with a dedicated day trip north-west to Lake Bled.
+
+## Itinerary
+
+### Day 1 — Arrival (Wednesday 24th March)
+- Fly from London to Ljubljana (2 hours).
+
+### Day 2 — Ljubljana (Thursday 25th March)
+- Walking Tour.
+- Ljubljana Castle.
+- Ljubljanica River Cruise.
+
+### Day 3 — Lake Bled (Friday 26th March)
+- Lake Bled Day Trip.
+
+### Day 4 — Tivoli Park & Departure (Saturday 27th March)
+- Tivoli Park.
+- Fly from Ljubljana to London (2 hours).
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 4 days |
+| **Flights** | London ↔ Ljubljana (~2 hours each way) |
+| **Base** | Ljubljana (with day trip to Lake Bled) |
+
+## Geographical Observations
+
+Ljubljana sits in a tectonic basin at the crossroads of the **Julian Alps** and the **Dinaric karst**, threaded by the Ljubljanica River. North-west at **Lake Bled**, Pleistocene glaciation carved a textbook alpine lake basin fed by tectonic thermal springs.

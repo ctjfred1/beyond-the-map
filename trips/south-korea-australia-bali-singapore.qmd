@@ -1,0 +1,92 @@
+---
+title: "South Korea, Australia, Bali & Singapore"
+subtitle: "A 36-day route from Seoul through Sydney, Canberra, Cairns, Uluru, Melbourne, Bali, and Singapore"
+date: "2027-05-24"
+categories: [South Korea, Australia, Indonesia, Singapore, Multi-Country]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">MULTI-COUNTRY · MAY–JUNE</p>
+      <h1>South Korea, Australia, Bali &amp; Singapore</h1>
+      <p class="hero-description">36 days across East Asia, Australia's east coast and Red Centre, Bali, and Singapore.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A 36-day multi-country route beginning in Seoul before flying down through Sydney, Canberra, Cairns, Uluru, and Melbourne, and looping back north via Bali and Singapore to London.
+
+## Itinerary
+
+### Days 0–5 — Seoul (24–29 May)
+- **Day 0 (Mon 24 May):** Depart London (12:35).
+- **Day 1 (Tue 25 May):** Transit Beijing (05:45–08:35); arrive Seoul (11:35); Dinner at Tosokchon NYC Myeongdong (18:00).
+- **Day 2 (Wed 26 May):** Gyeongbokgung Palace (10:00); Bukchon Hanok Village (12:00); Insadong (15:00); Dinner at Hongojib (18:00).
+- **Day 3 (Thu 27 May):** Gangnam (10:00); Starfield Library (11:00); Hongdae (15:00); Dinner at Myeongdong Kyoja (18:00).
+- **Day 4 (Fri 28 May):** DMZ Tour (07:00).
+- **Day 5 (Sat 29 May):** National Museum of Korea (10:00); Cheonggyecheon Stream (14:00); depart Seoul (21:50).
+
+### Days 6–9 — Sydney (30 May–2 June)
+- **Day 6 (Sun 30 May):** Arrive Sydney (09:05); Sydney Harbour (15:00).
+- **Day 7 (Mon 31 May):** Sydney Opera House (10:00); Royal Botanic Garden (11:30); The Rocks (14:30).
+- **Day 8 (Tue 1 June):** Coogee to Bondi Coastal Walk (10:00); Bondi Beach (14:00).
+- **Day 9 (Wed 2 June):** Blue Mountains Day Trip (08:30); Echo Point & Three Sisters (11:00); Scenic World (12:30); Leura (14:00).
+
+### Days 10–13 — Canberra (3–6 June)
+- **Day 10 (Thu 3 June):** Depart Sydney (12:00); arrive Canberra (15:30).
+- **Day 11 (Fri 4 June):** Australian Parliament House (10:00); Old Parliament House (12:00); National Museum of Australia (14:30).
+- **Day 12 (Sat 5 June):** Australian War Memorial (10:00); Mount Ainslie Lookout (15:00).
+- **Day 13 (Sun 6 June):** National Gallery of Australia (10:00); Lake Burley Griffin (14:30).
+
+### Days 14–17 — Cairns (7–10 June)
+- **Day 14 (Mon 7 June):** Depart Canberra (07:00) via Sydney (10:15–12:40); arrive Cairns (15:55).
+- **Day 15 (Tue 8 June):** Great Barrier Reef Day Trip (08:00).
+- **Day 16 (Wed 9 June):** Cairns Botanic Gardens (10:00); Cairns Esplanade Lagoon (14:30).
+- **Day 17 (Thu 10 June):** Daintree Rainforest & Cape Tribulation Day Trip (08:30); Daintree River Cruise (11:00).
+
+### Days 18–20 — Uluru (11–13 June)
+- **Day 18 (Fri 11 June):** Depart Cairns (07:10); arrive Uluru (09:35); Uluru Camping Tour (14:00).
+- **Days 19–20 (Sat 12–Sun 13 June):** Uluru Camping Tour.
+
+### Days 21–24 — Melbourne (14–17 June)
+- **Day 21 (Mon 14 June):** Depart Uluru (12:10); arrive Melbourne (15:25).
+- **Day 22 (Tue 15 June):** Federation Square (10:00); Flinders Street Station (11:00); Melbourne Laneways (14:00).
+- **Day 23 (Wed 16 June):** Great Ocean Road Day Trip (08:00); Twelve Apostles (12:00); Loch Ard Gorge (14:00).
+- **Day 24 (Thu 17 June):** National Gallery of Victoria (10:00); Queen Victoria Market (14:30); Carlton Gardens (16:00).
+
+### Days 25–31 — Bali: Ubud & Seminyak (18–24 June)
+- **Day 25 (Fri 18 June):** Royal Botanic Gardens Victoria (10:00); depart Melbourne (17:40); arrive Bali (21:50).
+- **Day 26 (Sat 19 June):** Ubud Palace (10:00); Ubud Traditional Art Market (11:00); Saraswati Temple (14:30).
+- **Day 27 (Sun 20 June):** Tegallalang Rice Terraces (09:30); Bali Pulina (11:00); Sacred Monkey Forest Sanctuary (14:00).
+- **Day 28 (Mon 21 June):** Tirta Empul Temple (10:00); Goa Gajah (14:30).
+- **Day 29 (Tue 22 June):** Campuhan Ridge Walk (10:00); transfer to Seminyak (14:00).
+- **Day 30 (Wed 23 June):** Pura Petitenget Temple (10:00); Potato Head Beach Club (14:00).
+- **Day 31 (Thu 24 June):** Seminyak Village (10:00); Spa (15:00); Seminyak Beach (17:30).
+
+### Days 32–36 — Singapore & Return (25–29 June)
+- **Day 32 (Fri 25 June):** Depart Bali (14:05); arrive Singapore (16:55).
+- **Day 33 (Sat 26 June):** Gardens by the Bay (10:00); Cloud Forest (11:00); Marina Bay Sands (15:00).
+- **Day 34 (Sun 27 June):** Chinatown (10:00); Little India (14:00); Kampong Glam (16:00).
+- **Day 35 (Mon 28 June):** Depart Singapore (17:55).
+- **Day 36 (Tue 29 June):** Transit Beijing (00:20–02:55); arrive London (06:45).
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 36 days |
+| **Route** | Seoul → Sydney → Canberra → Cairns → Uluru → Melbourne → Bali → Singapore |
+
+## Geographical Observations
+
+From the geopolitical boundary of the **Korean DMZ** and Seoul's restored urban stream (**Cheonggyecheon**) to Canberra's planned Garden City layout around Lake Burley Griffin, Australia's reef-rainforest-desert transects, Bali's **subak** rice terrace irrigation, and Singapore's tropical biophilic urbanism, this itinerary ties together human planning and physical environments across two hemispheres.

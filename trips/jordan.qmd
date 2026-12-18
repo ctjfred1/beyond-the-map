@@ -1,0 +1,55 @@
+---
+title: "Jordan"
+subtitle: "Four days linking Amman's Roman ruins with a full-day journey to Petra"
+date: "2026-10-26"
+categories: [Jordan, Middle East, History]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">JORDAN · OCTOBER</p>
+      <h1>Jordan</h1>
+      <p class="hero-description">Four days linking Amman's hilltop ruins with the rose-red sandstone canyons of Petra.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A compact four-day autumn trip to Jordan balancing Amman's ancient citadel and Roman theatre with a dedicated day trip south to Petra.
+
+## Itinerary
+
+### Day 1 — Arrival in Amman (Monday 26 October)
+- Fly from Bristol to Amman via Budapest (11 hours), arriving at 20:15.
+
+### Day 2 — Amman (Tuesday 27 October)
+- Amman Citadel.
+- Roman Theatre.
+- Jordanian Museum of Popular Traditions.
+
+### Day 3 — Petra (Wednesday 28 October)
+- Petra.
+
+### Day 4 — Departure (Thursday 29 October)
+- Fly from Amman to Bristol via Budapest (14 hours), arriving at 07:45.
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 4 days |
+| **Flights** | Bristol ↔ Amman via Budapest (11 hrs outbound / 14 hrs return) |
+| **Base** | Amman (with day trip to Petra) |
+
+## Geographical Observations
+
+Amman spreads across steep limestone hills on the edge of the Transjordanian Plateau, while Petra lies south along the **Jordan Rift Valley** escarpment. The Nabataeans carved the city into iron-rich sandstone cliffs and engineered flash-flood diversion channels and cisterns to sustain a trading hub in an arid landscape.

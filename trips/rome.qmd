@@ -1,0 +1,63 @@
+---
+title: "Rome"
+subtitle: "Five days across Ancient Rome, the Vatican, Galleria Borghese, and Villa Borghese"
+date: "2027-04-26"
+categories: [Italy, City Breaks, Europe, History]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">ITALY · APRIL</p>
+      <h1>Rome</h1>
+      <p class="hero-description">Five days of Imperial ruins, Renaissance art, Vatican City, and historic walks.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A five-day spring trip exploring Rome's layered historic core—dedicating full days to Ancient Rome, Vatican City, the historic centre, and the gardens and gallery of Villa Borghese.
+
+## Itinerary
+
+### Day 1 — Arrival (Monday 26 April)
+- Arrive (16:00).
+- Dinner at Negresco Ristorante Pizzeria (19:00).
+
+### Day 2 — Ancient Rome (Tuesday 27 April)
+- Colosseum (09:00); Roman Forum (11:00); Palatine Hill (12:00).
+- Capitoline Museums (14:30).
+- Dinner at SUD Vino & Cucina (19:00).
+
+### Day 3 — Vatican City & Castel Sant'Angelo (Wednesday 28 April)
+- Vatican Museums (08:00); Sistine Chapel (10:30); St Peter's Basilica (12:00).
+- Castel Sant'Angelo (15:30).
+- Dinner (19:00).
+
+### Day 4 — Historic Centre & Galleria Borghese (Thursday 29 April)
+- Heart of Rome Walk (10:00).
+- Galleria Borghese (14:00).
+- Dinner (19:00).
+
+### Day 5 — Villa Borghese & Departure (Friday 30 April)
+- Villa Borghese (10:00).
+- Lunch (12:00); Depart (13:30).
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 5 days (4 nights) |
+| **Key Timed Entries** | Colosseum, Vatican Museums, Galleria Borghese |
+
+## Geographical Observations
+
+Rome developed around a fordable point of the **Tiber River**, bordered by seven volcanic tuff hills (*including the Palatine and Capitoline*). Centuries of urban sediment and building reuse created a stratified city where modern streets sit metres above Imperial Roman levels.

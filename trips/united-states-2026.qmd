@@ -1,0 +1,64 @@
+---
+title: "US Southwest Road Trip (2026)"
+subtitle: "Fifteen days through the Grand Canyon, Moab, Bryce, Zion, Death Valley, and LA"
+date: "2026-09-07"
+categories: [United States, Road Trip, North America, Nature]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">UNITED STATES · SEPTEMBER 2026</p>
+      <h1>US Southwest Road Trip</h1>
+      <p class="hero-description">Fifteen days across Arizona, Utah, Nevada, and California national parks.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A 15-day national-parks road trip linking Phoenix and the Grand Canyon with Utah's **Mighty Five** (Canyonlands, Arches, Capitol Reef, Bryce Canyon, and Zion), before crossing Death Valley to finish on the coast in Los Angeles.
+
+## Itinerary
+
+### Days 1–4 — Phoenix, Grand Canyon & Page
+- **Day 1 (Mon 7 Sep):** Fly London to Phoenix (11 hours); drive to Scottsdale (15 min).
+- **Day 2 (Tue 8 Sep):** Drive to Grand Canyon NP (3.5 hours); Rim Trail.
+- **Day 3 (Wed 9 Sep):** Drive to Page (2 hours); Cameron; Historic Navajo Bridge; Horseshoe Bend.
+- **Day 4 (Thu 10 Sep):** Antelope Canyon Tour; Lake Powell.
+
+### Days 5–8 — Monument Valley & Moab
+- **Day 5 (Fri 11 Sep):** Drive to Monument Valley (2 hours); Monument Valley Navajo Tour.
+- **Day 6 (Sat 12 Sep):** Drive to Moab (2.5 hours); Valley of the Gods.
+- **Day 7 (Sun 13 Sep):** Mesa Arch; Grand View Point Hike; Dead Horse Point State Park.
+- **Day 8 (Mon 14 Sep):** Arches NP Scenic Drive; Windows Loop; Delicate Arch Hike.
+
+### Days 9–12 — Capitol Reef, Bryce Canyon & Zion
+- **Day 9 (Tue 15 Sep):** Drive to Capitol Reef NP (2.5 hours); Fruita Historic District; Capitol Reef Scenic Drive.
+- **Day 10 (Wed 16 Sep):** Drive from Torrey to Bryce Canyon NP (2 hours); Navajo Loop Trail.
+- **Day 11 (Thu 17 Sep):** Drive to Springdale (2 hours); Zion Human History Museum; Pa'rus Trail; Grafton Ghost Town.
+- **Day 12 (Fri 18 Sep):** Riverside Walk; Emerald Pools.
+
+### Days 13–15 — Death Valley & Los Angeles
+- **Day 13 (Sat 19 Sep):** Drive to Death Valley NP (5.5 hours); Dante's View; Zabriskie Point.
+- **Day 14 (Sun 20 Sep):** Drive to Los Angeles (5 hours); Badwater Basin; Griffith Observatory.
+- **Day 15 (Mon 21 Sep):** Santa Monica Beach; fly Los Angeles to London (10.5 hours).
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 15 days |
+| **Flights** | London → Phoenix (11 hrs); Los Angeles → London (10.5 hrs) |
+| **Parks Covered** | Grand Canyon, Canyonlands, Arches, Capitol Reef, Bryce Canyon, Zion, Death Valley |
+
+## Geographical Observations
+
+This route traces the **Colorado Plateau's** horizontal sedimentary strata—uplifted and incised by the Colorado and Virgin rivers to expose slot canyons (Antelope), incised meanders (Horseshoe Bend), natural sandstone arches (Arches), and hoodoos formed by freeze-thaw weathering (Bryce Canyon)—before dropping to **Badwater Basin** (−86 m), the lowest point in North America.

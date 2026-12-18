@@ -1,0 +1,60 @@
+---
+title: "Lisbon"
+subtitle: "Four days of hilltop viewpoints, tiled facades, Fado, and maritime heritage in Belém"
+date: "2026-09-01"
+categories: [Portugal, City Breaks, Europe]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">PORTUGAL · SEPTEMBER</p>
+      <h1>Lisbon</h1>
+      <p class="hero-description">Hilltop viewpoints, tiled facades, Fado, and the maritime landmarks of Belém.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A four-day late-summer break in Lisbon exploring Alfama's viewpoints, historic bookshops, traditional Fado music, and the riverfront monuments of Belém.
+
+## Itinerary
+
+### Day 1 — Arrival & Alfama (Monday 1st September)
+- Fly from London to Lisbon (3 hours).
+- Miradouro de Santa Luzia.
+
+### Day 2 — Historic Centre & Fado (Tuesday 2nd September)
+- Sé Cathedral.
+- São Jorge Castle.
+- Lisbon City Walk.
+- Livraria Bertrand.
+- Fado Concert.
+
+### Day 3 — Belém & Tiles (Wednesday 3rd September)
+- Jerónimos Monastery.
+- Belém Tower.
+- Monument to the Discoveries.
+- National Tile Museum.
+
+### Day 4 — Departure (Thursday 4th September)
+- Fly from Lisbon to London (3 hours).
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 4 days |
+| **Flights** | London ↔ Lisbon (~3 hours each way) |
+
+## Geographical Observations
+
+Lisbon sits on the northern bank of the **Tagus River estuary** where it meets the Atlantic Ocean. Its dramatic hilltop topography (*miradouros*) and distinct quarters reflect both centuries of maritime trade and post-1755 earthquake urban reconstruction in the Baixa district.

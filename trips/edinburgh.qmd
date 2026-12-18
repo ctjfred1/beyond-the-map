@@ -1,0 +1,56 @@
+---
+title: "Edinburgh"
+subtitle: "Three days of volcanic crags, Old Town closes, and Scottish history"
+date: "2026-10-27"
+categories: [Scotland, UK, City Breaks]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">SCOTLAND · AUTUMN</p>
+      <h1>Edinburgh</h1>
+      <p class="hero-description">Three days of volcanic crags, Old Town closes, and Scottish history.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A compact three-day break taking in Edinburgh's Royal Mile, museums, evening ghost tour, Palace of Holyroodhouse, and a climb up Arthur's Seat.
+
+## Itinerary
+
+### Day 1 — Arrival (Tuesday)
+- Arrive (17:00); Dinner at Makars Mash Bar (18:00).
+
+### Day 2 — Old Town & Museums (Wednesday)
+- Edinburgh Castle (09:30).
+- St Giles Cathedral (11:30).
+- Lunch at The Milkman (13:00).
+- National Museum of Scotland (14:00).
+- Dinner at The World's End (17:00).
+- Edinburgh Ghost Tour (19:45).
+
+### Day 3 — Holyrood & Arthur's Seat (Thursday)
+- Palace of Holyroodhouse (09:30).
+- Arthur's Seat (11:00).
+- Lunch (14:00); Depart (15:30).
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 3 days (2 nights) |
+| **Scheduling tip** | Palace of Holyroodhouse visited on Thursday morning |
+
+## Geographical Observations
+
+Edinburgh is a textbook **crag-and-tail** glacial landform: the resistant basalt plug of Castle Rock protected softer sedimentary rock behind it from eastward-moving Pleistocene ice, creating the sloping ridge now occupied by the Royal Mile descending toward Holyrood and the extinct Carboniferous volcano of Arthur's Seat.

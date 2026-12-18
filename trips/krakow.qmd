@@ -1,0 +1,58 @@
+---
+title: "Krakow"
+subtitle: "Four days exploring Poland's medieval centre, Wawel Hill, and Auschwitz-Birkenau"
+date: "2026-11-01"
+categories: [Poland, City Breaks, Europe, History]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">POLAND · FOUR DAYS</p>
+      <h1>Krakow</h1>
+      <p class="hero-description">Medieval squares, Wawel Royal Castle, Kazimierz dining, and a day trip to Auschwitz-Birkenau.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A four-day trip anchored in Krakow's remarkably preserved Old Town and Kazimierz district, pairing Polish royal history with deeply sobering twentieth-century sites.
+
+## Itinerary
+
+### Day 1 — Arrival (Tuesday)
+- Arrive (15:00).
+- Rynek Główny (16:00).
+- Dinner at Morskie Oko (18:00).
+
+### Day 2 — Wawel Hill & Schindler's Factory (Wednesday)
+- Wawel Royal Castle (10:00).
+- Lunch at Cytat Café (13:00).
+- Oskar Schindler's Enamel Factory (14:00).
+- Dinner at Smak Ukraiński Restaurant (18:00).
+
+### Day 3 — Auschwitz-Birkenau (Thursday)
+- Auschwitz-Birkenau Tour (10:00).
+- Dinner at Klezmer-Hois (19:00).
+
+### Day 4 — Departure (Friday)
+- Breakfast (07:00); Depart (08:00).
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 4 days (3 nights) |
+| **Getting around** | Compact walkable centre; guided tour for Auschwitz-Birkenau |
+
+## Geographical Observations
+
+Built along a bend in the **Vistula River** at the junction of the Polish uplands and the Carpathian foothills, Krakow's layout reflects medieval European town planning: a gridded street network radiating from Europe's largest medieval market square (*Rynek Główny*), anchored defensively by the limestone outcrop of Wawel Hill.

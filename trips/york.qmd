@@ -1,0 +1,58 @@
+---
+title: "York"
+subtitle: "Four days of medieval walls, Viking history, railways, and Whitby Abbey"
+date: "2026-10-01"
+categories: [England, UK, City Breaks, History]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">ENGLAND · FOUR DAYS</p>
+      <h1>York &amp; Whitby</h1>
+      <p class="hero-description">Medieval streets, Viking heritage, the National Railway Museum, and the Yorkshire coast.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A four-day northern England break covering York's minster, Viking and railway museums, and evening ghost tour, paired with a coastal final day in Whitby.
+
+## Itinerary
+
+### Day 1 — Arrival (Thursday)
+- Arrive (21:00).
+
+### Day 2 — Historic York (Friday)
+- York Minster (09:30); York Castle Museum (11:00).
+- Lunch at Betty's Tea Rooms (13:00).
+- JORVIK Viking Centre (14:00); The Shambles (16:00).
+- Dinner (17:00); Ghost Tour (19:00).
+
+### Day 3 — Railways & Chocolate (Saturday)
+- National Railway Museum (10:00).
+- Lunch at Brazilian Steakhouse (13:00).
+- York's Chocolate Story (15:00); Dinner (18:00).
+
+### Day 4 — Whitby & Departure (Sunday)
+- Whitby Abbey (10:00); Captain Cook Museum (12:00).
+- Lunch (13:00); Depart (16:00).
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 4 days (3 nights) |
+| **Coastal stop** | Whitby Abbey & Captain Cook Museum |
+
+## Geographical Observations
+
+Founded at the confluence of the **River Ouse** and **River Foss** within the fertile Vale of York, York grew as a strategic Roman, Viking (*Jorvik*), and railway hub. Eastward on the North Sea coast, **Whitby Abbey** crowns Jurassic sandstone-and-shale cliffs cut by the River Esk.

@@ -1,0 +1,58 @@
+---
+title: "Athens"
+subtitle: "Classical ruins, neighbourhood walks, and a coastal day trip to Cape Sounion"
+date: "2026-03-24"
+categories: [Greece, City Breaks, Europe]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">GREECE · MARCH</p>
+      <h1>Athens</h1>
+      <p class="hero-description">Classical ruins, neighbourhood walks, and a coastal day trip to the Temple of Poseidon.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A four-day spring break in Athens balancing major classical sites, green spaces, museums, and a final-day coastal excursion to the Temple of Poseidon.
+
+## Itinerary
+
+### Day 1 — Arrival (Wednesday 24th March)
+- Fly from Bristol to Athens (2 hours).
+
+### Day 2 — Ancient Core (Thursday 25th March)
+- Acropolis.
+- Plaka.
+
+### Day 3 — Parks, Ruins & Museums (Friday 26th March)
+- National Garden.
+- Temple of Olympian Zeus & Hadrian's Arch.
+- National Archaeological Museum.
+
+### Day 4 — Temple of Poseidon & Departure (Saturday 27th March)
+- Temple of Poseidon Tour.
+- Fly from Athens to Bristol (2 hours).
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 4 days |
+| **Flights** | Bristol ↔ Athens (~2 hours each way) |
+
+## Geographical Observations
+
+Athens occupies a natural basin surrounded by mountains and opening south toward the Saronic Gulf. The limestone outcrop of the Acropolis anchors the city's historic core, while the coastal trip to the Temple of Poseidon highlights the Attica peninsula's dramatic karst headlands and maritime orientation.
+
+</div>

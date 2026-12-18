@@ -1,0 +1,58 @@
+---
+title: "Paris"
+subtitle: "Five days along the Seine covering classic museums, Montmartre, and Versailles"
+date: "2026-04-01"
+categories: [France, City Breaks, Europe]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">FRANCE · FIVE DAYS</p>
+      <h1>Paris</h1>
+      <p class="hero-description">Seine walks, iconic museums, Île de la Cité, Montmartre, and the Palace of Versailles.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A classic five-day Paris itinerary pairing major Left and Right Bank sights with Île de la Cité's Gothic landmarks, Montmartre, a full morning at Versailles, and an evening Seine cruise.
+
+## Itinerary
+
+### Day 1 — Arrival (Tuesday)
+- Arrive (18:00); Dinner (19:00).
+
+### Day 2 — Iconic Axis (Wednesday)
+- Seine River Walk (09:00); Eiffel Tower (11:00).
+- Louvre Museum (14:00); Arc de Triomphe (19:00).
+
+### Day 3 — Île de la Cité, Orsay & Montmartre (Thursday)
+- Notre-Dame Cathedral (09:00); Sainte-Chapelle & Conciergerie (10:30).
+- Orsay Museum (13:00); Montmartre (16:00).
+
+### Day 4 — Versailles & River Cruise (Friday)
+- Palace of Versailles (10:00).
+- Dinner (18:00); Seine River Cruise (19:00).
+
+### Day 5 — Departure (Saturday)
+- Breakfast (08:00); Depart (09:00).
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 5 days (4 nights) |
+| **Getting around** | Metro, RER (for Versailles) & walking |
+
+## Geographical Observations
+
+Founded on the easily defended **Île de la Cité** island in a broad meander of the **Seine River**, Paris sits at the centre of the fertile sedimentary **Paris Basin**. Its sweeping boulevards and radial sightlines—from the Louvre to the Arc de Triomphe—reflect Baron Haussmann's 19th-century urban renewal designed for light, sanitation, and rapid transit.

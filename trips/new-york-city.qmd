@@ -1,0 +1,64 @@
+---
+title: "New York City"
+subtitle: "Five winter days across Manhattan, Liberty Island, museums, Broadway, and DUMBO"
+date: "2027-01-11"
+categories: [United States, City Breaks, North America]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">UNITED STATES · JANUARY 2027</p>
+      <h1>New York City</h1>
+      <p class="hero-description">Five days of skylines, museums, Broadway, and classic neighbourhood eats.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A tightly paced five-day winter itinerary organized by Manhattan neighbourhood—Midtown and the High Line, Lower Manhattan and Liberty Island, Central Park and the Met, and a final day crossing from DUMBO over the Brooklyn Bridge.
+
+## Itinerary
+
+### Day 1 — Arrival & Midtown (Monday 11 January)
+- Arrive (17:00); Dinner at Shake Shack Madison Square Park (19:00); Times Square (20:00).
+
+### Day 2 — Midtown, High Line & Broadway (Tuesday 12 January)
+- Fifth Avenue (09:00); Museum of Modern Art (10:30).
+- Lunch at The Halal Guys (13:30); High Line (15:00).
+- Dinner at Los Tacos No. 1 (17:00); Broadway Show (19:00).
+
+### Day 3 — Harbour & Lower Manhattan (Wednesday 13 January)
+- Liberty Island & Ellis Island (09:00).
+- Lunch at Indian King Biryani House (13:00).
+- Wall Street (14:00); 9/11 Museum & Memorial (15:00).
+- Dinner at Katz's Delicatessen (18:00).
+
+### Day 4 — Central Park, Met & Views (Thursday 14 January)
+- Central Park (09:00); Metropolitan Museum of Art (11:00).
+- Lunch at The New York Hot Dog King (13:30).
+- Top of the Rock (15:00); Dinner at Joe's Pizza Broadway (18:00).
+
+### Day 5 — Brooklyn Bridge & Downtown (Friday 15 January)
+- DUMBO (09:00); Brooklyn Bridge (09:30).
+- Lunch at Joe's Shanghai (12:00).
+- SoHo (13:00); Greenwich Village (15:00); Depart (17:30).
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 5 days (4 nights) |
+| **Getting around** | Subway & walking |
+
+## Geographical Observations
+
+Manhattan's iconic skyline traces its underlying geology: **Manhattan schist** lies closer to the surface in Midtown and Lower Manhattan, providing solid bedrock capable of anchoring supertall skyscrapers, while deeper glacial fill between them shapes lower-rise neighbourhoods like Greenwich Village and SoHo.

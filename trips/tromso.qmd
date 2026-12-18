@@ -1,0 +1,58 @@
+---
+title: "Tromsø"
+subtitle: "Four Arctic winter days for fjords, reindeer, polar history, and the Northern Lights"
+date: "2026-12-01"
+categories: [Norway, Winter, Europe]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">NORWAY · ARCTIC WINTER</p>
+      <h1>Tromsø</h1>
+      <p class="hero-description">Fjord viewpoints, the Polar Museum, Arctic Cathedral concerts, and aurora hunting.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A four-day winter break in northern Norway taking in Tromsø's festive markets, the Storsteinen viewpoint, polar exploration history, reindeer culture, and evening Northern Lights excursions.
+
+## Itinerary
+
+### Day 1 — Arrival (Thursday)
+- Arrive (20:00).
+
+### Day 2 — Viewpoints, Polar History & Aurora (Friday)
+- Christmas Market (10:00).
+- Storsteinen (12:00).
+- Polar Museum (14:00).
+- Northern Lights Hunt (19:00).
+
+### Day 3 — Reindeer & Arctic Cathedral (Saturday)
+- Reindeer Experience (10:00).
+- Dinner (18:00).
+- Arctic Cathedral Concert (22:00).
+
+### Day 4 — Polaria & Departure (Sunday)
+- Polaria (11:00).
+- Lunch (14:00); Depart (16:00).
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 4 days (3 nights) |
+| **Highlights** | Storsteinen cable car, Arctic Cathedral late-night concert, Northern Lights hunt |
+
+## Geographical Observations
+
+Located at **69°N** inside the Arctic Circle, Tromsø stays surprisingly ice-free in winter thanks to the warm **North Atlantic Current (Gulf Stream)**. Its fjord-and-island setting and location beneath the **auroral oval** make it one of Europe's most accessible hubs for Polar Night travel.

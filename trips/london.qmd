@@ -1,0 +1,59 @@
+---
+title: "London"
+subtitle: "Five days covering Westminster, the City, Greenwich, and West London museums"
+date: "2026-09-15"
+categories: [England, UK, City Breaks]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">ENGLAND · FIVE DAYS</p>
+      <h1>London</h1>
+      <p class="hero-description">Westminster, the Tower, maritime Greenwich, Notting Hill, and world-class museums.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A classic five-day London itinerary organized geographically by district—Westminster and the West End, the City and South Bank, maritime Greenwich, and West London.
+
+## Itinerary
+
+### Day 1 — Arrival (Monday)
+- Arrive (16:00); Dinner (18:00).
+
+### Day 2 — Westminster & West End (Tuesday)
+- Big Ben (10:00); Westminster Abbey (10:30); Buckingham Palace (12:00); Trafalgar Square (13:00).
+- British Museum (15:00); West End Show (19:00).
+
+### Day 3 — The City & East End (Wednesday)
+- St. Paul's Cathedral (10:00); Tate Modern (11:30).
+- Tower of London (14:00); Tower Bridge (16:30).
+- Jack the Ripper Walking Tour (19:00).
+
+### Day 4 — Greenwich (Thursday)
+- Cutty Sark (10:00); National Maritime Museum (12:00); Royal Observatory (15:00).
+
+### Day 5 — West London & Departure (Friday)
+- Notting Hill (10:00); Hyde Park (13:00); Victoria & Albert Museum (15:00).
+- Dinner (18:00); Depart (20:00).
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 5 days (4 nights) |
+| **Getting around** | London Underground, rail & walking |
+
+## Geographical Observations
+
+London's development tracks the **Thames tidal basin**: from the Roman bridging point near London Bridge and the defensive Tower, westward to royal Westminster, downstream to maritime Greenwich (home of the **Prime Meridian** at 0° longitude), and outward into planned garden squares and royal parks.

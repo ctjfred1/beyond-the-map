@@ -1,0 +1,65 @@
+---
+title: "Japan"
+subtitle: "Two weeks across Tokyo, Hakone, Kyoto, Hiroshima, and Osaka"
+date: "2027-04-01"
+categories: [Japan, Asia, Rail]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">JAPAN · 14 DAYS</p>
+      <h1>Japan</h1>
+      <p class="hero-description">Tokyo neon, volcanic Hakone, Kyoto temples, Hiroshima, and Osaka.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A classic 14-day route down Honshu by rail, moving from Tokyo's wards and Hakone's volcanic caldera to Kyoto's temples, Nara, Hiroshima, Miyajima, Himeji, and Osaka.
+
+## Itinerary
+
+### Days 1–4 — Tokyo
+- **Day 1:** Arrive at Narita Airport (21:30); pick up JR Pass; train to Akihabara (90 minutes).
+- **Day 2:** Meiji Shrine; Shibuya; Shibuya Sky (~£10).
+- **Day 3:** Asakusa; Ueno.
+- **Day 4:** teamLab Borderless (~£20); Akihabara.
+
+### Day 5 — Hakone
+- Ōwakudani volcanic valley.
+
+### Days 6–9 — Kyoto & Nara
+- **Day 6:** Gion; Kiyomizu-dera Temple (£2).
+- **Day 7:** Arashiyama Bamboo Forest; Arashiyama Monkey Park (£3); Kinkaku-ji Temple (£3).
+- **Day 8:** Fushimi Inari Shrine; Ginkaku-ji Temple (£3); Philosopher's Path.
+- **Day 9:** Nara Deer Park; Tōdai-ji Temple (£3).
+
+### Days 10–11 — Hiroshima & Miyajima
+- **Day 10:** Peace Memorial Park (£1); Peace Memorial Museum (£2); Shukkei-en Garden (£2).
+- **Day 11:** Miyajima; Itsukushima Shrine.
+
+### Days 12–14 — Himeji, Osaka & Departure
+- **Day 12:** Himeji Castle (£5); Dotonbori.
+- **Day 13:** Osaka Castle (£3).
+- **Day 14:** Transfer to Kansai International Airport for flight home.
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 14 days |
+| **Route** | Tokyo → Hakone → Kyoto (Nara) → Hiroshima (Miyajima) → Osaka (Himeji) |
+| **Rail** | JR Pass collected at Narita Airport |
+
+## Geographical Observations
+
+Honshu's Pacific Belt forms one of the world's most densely urbanized megaregions, stitched together by the Shinkansen high-speed rail corridor threading narrow coastal plains between steep, tectonically active mountain ranges and volcanic calderas like Hakone.

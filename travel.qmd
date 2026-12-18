@@ -1,22 +1,30 @@
 ---
 title: "Travel"
+subtitle: "Itineraries, field notes, and geographical observations from around the world."
+page-layout: full
 listing:
   contents: trips
-  sort: "date desc"
   type: grid
+  sort: "date desc"
   categories: true
-  fields: [image, date, title, subtitle, categories]
-  grid-columns: 3
-  image-height: 240px
-page-layout: full
-title-block-banner: false
+  fields: [title, subtitle, date, categories]
 ---
 
-<section class="welcome-section" style="margin-top: 65px; margin-bottom: 50px;">
-  <p class="eyebrow">THE JOURNAL</p>
-  <h2>Stories, itineraries &amp; field notes</h2>
-  <p>
-    A growing archive of trips around the world—combining personal experiences,
-    practical guides, and the geography behind the landscapes.
-  </p>
-</section>
+```{=html}
+<div class="hero" style="min-height: 40vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">BEYOND THE MAP · ITINERARIES</p>
+      <h1>Travel</h1>
+      <p class="hero-description">Itineraries, field notes, and geographical observations from around the world.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 1100px; margin: 60px auto 100px; padding: 0 28px;">
+
+::: {#listing}
+:::
+
+</div>

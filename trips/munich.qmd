@@ -1,0 +1,66 @@
+---
+title: "Munich"
+subtitle: "Five days of Bavarian Christmas markets, art galleries, palaces, and museums"
+date: "2026-12-07"
+categories: [Germany, City Breaks, Europe, Winter]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">GERMANY · DECEMBER</p>
+      <h1>Munich</h1>
+      <p class="hero-description">Five days of Bavarian Christmas markets, art galleries, palaces, and museums.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A five-day winter break in Munich weaving together festive Christmas markets, historic Bavarian palaces, major art and science museums, and hearty local dining.
+
+## Itinerary
+
+### Day 1 — Arrival (Monday)
+- Arrive (15:00); Dinner at Liebighof (17:00).
+
+### Day 2 — Altstadt & Markets (Tuesday)
+- Marienplatz Christmas Market (10:00); St. Peter's Church (11:30).
+- Lunch at Caffè Credo (13:00).
+- Munich Residenz (14:00).
+- Dinner at Hofbräuhaus (17:00); Medieval Christmas Market (19:00).
+
+### Day 3 — Art & History (Wednesday)
+- Alte Pinakothek (10:00).
+- Lunch at Leone Caffè (13:00).
+- NS-Dokumentationszentrum (14:00).
+- Dinner at Restaurant Xaxiu (17:00).
+
+### Day 4 — Nymphenburg & BMW World (Thursday)
+- Nymphenburg Palace (10:00).
+- Lunch at KNEXT FutureCafé (13:00).
+- BMW World (14:00).
+- Dinner at El Chapo Bar & Grill Lehel (17:00); Sendlinger Tor Christmas Market (19:00).
+
+### Day 5 — Science Museum, Park & Departure (Friday)
+- Deutsches Museum (10:00).
+- English Garden (13:00).
+- Depart (16:00).
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 5 days (4 nights) |
+| **Getting around** | Walkable centre + U-Bahn/tram to Nymphenburg & BMW World |
+
+## Geographical Observations
+
+Munich lies on the **Bavarian Alpine Foreland** along the Isar River, an outwash plain formed by meltwater from Pleistocene Alpine glaciers. Its radial public transport network and expansive green corridors—especially the English Garden—reflect decades of deliberate post-war urban planning balancing growth with liveability.

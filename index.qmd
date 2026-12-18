@@ -1,108 +1,63 @@
 ---
 title: "Beyond the Map"
 page-layout: full
-title-block-banner: false
 ---
 
 ```{=html}
-<div class="hero">
+<div class="hero" style="min-height: 62vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
   <div class="hero-overlay">
     <div class="hero-content">
       <p class="eyebrow">TRAVEL · GEOGRAPHY · EXPLORATION</p>
-      <h1>There is more to the world than meets the eye.</h1>
-      <p class="hero-description">
-        Exploring places, discovering cultures and understanding
-        the geographical forces that shape our world.
-      </p>
-      <a href="travel.html" class="primary-button">Explore the journal →</a>
+      <h1>Beyond the Map</h1>
+      <p class="hero-description">Structured travel itineraries paired with geographical observations—exploring cities, landscapes, and how the world fits together.</p>
+      <div style="margin-top: 28px; display: flex; gap: 14px; flex-wrap: wrap;">
+        <a href="travel.html" style="background: #f8f6f1; color: #1d3129; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: 600;">Explore Itineraries</a>
+        <a href="geography.html" style="border: 1px solid rgba(248, 246, 241, 0.7); color: #f8f6f1; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: 500;">Geography Notes</a>
+      </div>
     </div>
   </div>
 </div>
 
-<section class="welcome-section">
-  <p class="eyebrow">WELCOME TO BEYOND THE MAP</p>
-  <h2>A different perspective on the world.</h2>
-  <p>
-    Beyond the Map is a personal exploration of the world through travel,
-    geography and discovery. From unfamiliar cities and distant landscapes
-    to the processes that shape our planet, this is a place to look a little closer.
-  </p>
-</section>
+<div style="max-width: 1100px; margin: 72px auto 96px; padding: 0 28px;">
+  <p style="text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.78rem; color: #6c7570; margin-bottom: 10px;">Featured Itineraries</p>
+  <h2 style="margin-top: 0; margin-bottom: 36px; color: #1d3129;">Recent &amp; Upcoming Trips</h2>
 
-<section class="content-section">
-  <div class="section-heading">
-    <div>
-      <p class="eyebrow">01 — DISCOVER</p>
-      <h2>Featured destinations</h2>
-    </div>
-    <a href="travel.html" class="text-link">View all destinations →</a>
-  </div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
 
-  <div class="destination-grid">
-    <a href="trips/munich-2026.html" class="destination-card">
-      <img src="[https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?auto=format&fit=crop&w=1000&q=85](https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?auto=format&fit=crop&w=1000&q=85)" alt="Munich architecture">
-      <div class="destination-caption">
-        <span>Germany</span>
-        <h3>Munich</h3>
+    <a href="trips/munich.html" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; border-radius: 8px; overflow: hidden; border: 1px solid rgba(29, 49, 41, 0.12); background: #fff;">
+      <div style="padding: 28px 24px; background: linear-gradient(135deg, #1d3129 0%, #2d463c 100%); color: #f8f6f1;">
+        <p style="margin: 0 0 8px; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85;">Germany · Winter</p>
+        <h3 style="margin: 0; font-size: 1.45rem; color: #f8f6f1;">Munich</h3>
+      </div>
+      <div style="padding: 20px 24px 24px; flex: 1;">
+        <p style="margin: 0; color: #434d48; line-height: 1.55;">Five days of Bavarian Christmas markets, art galleries, palaces, and museums.</p>
       </div>
     </a>
 
-    <a href="trips/new-york-2027.html" class="destination-card">
-      <img src="[https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=85](https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=85)" alt="New York skyline">
-      <div class="destination-caption">
-        <span>United States</span>
-        <h3>New York</h3>
+    <a href="trips/new-york-city.html" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; border-radius: 8px; overflow: hidden; border: 1px solid rgba(29, 49, 41, 0.12); background: #fff;">
+      <div style="padding: 28px 24px; background: linear-gradient(135deg, #243b32 0%, #3d594d 100%); color: #f8f6f1;">
+        <p style="margin: 0 0 8px; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85;">United States · January 2027</p>
+        <h3 style="margin: 0; font-size: 1.45rem; color: #f8f6f1;">New York City</h3>
+      </div>
+      <div style="padding: 20px 24px 24px; flex: 1;">
+        <p style="margin: 0; color: #434d48; line-height: 1.55;">Five winter days across Manhattan, Liberty Island, museums, Broadway, and DUMBO.</p>
       </div>
     </a>
 
-    <a href="trips/rome-2027.html" class="destination-card">
-      <img src="[https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1000&q=85](https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1000&q=85)" alt="Italy architecture">
-      <div class="destination-caption">
-        <span>Italy</span>
-        <h3>Rome</h3>
+    <a href="trips/rome.html" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; border-radius: 8px; overflow: hidden; border: 1px solid rgba(29, 49, 41, 0.12); background: #fff;">
+      <div style="padding: 28px 24px; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%); color: #f8f6f1;">
+        <p style="margin: 0 0 8px; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85;">Italy · April 2027</p>
+        <h3 style="margin: 0; font-size: 1.45rem; color: #f8f6f1;">Rome</h3>
+      </div>
+      <div style="padding: 20px 24px 24px; flex: 1;">
+        <p style="margin: 0; color: #434d48; line-height: 1.55;">Five days across Ancient Rome, Vatican City, Galleria Borghese, and Villa Borghese.</p>
       </div>
     </a>
-  </div>
-</section>
 
-<section class="journal-section">
-  <div class="section-heading">
-    <div>
-      <p class="eyebrow">FROM THE JOURNAL</p>
-      <h2>Stories from the road</h2>
-    </div>
-    <a href="travel.html" class="text-link">More stories →</a>
   </div>
 
-  <div class="journal-feature">
-    <img src="[https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=85](https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=85)" alt="Mountain lake landscape">
-    <div class="journal-text">
-      <p class="eyebrow">TRAVEL · FIELD NOTES</p>
-      <h3>Looking beyond the familiar</h3>
-      <p>
-        Every journey offers an opportunity to see places differently,
-        discover new perspectives and understand the physical and human
-        processes shaping each landscape.
-      </p>
-      <a href="travel.html" class="text-link">Read the journal →</a>
-    </div>
+  <div style="margin-top: 36px; text-align: right;">
+    <a href="travel.html" style="color: #1d3129; font-weight: 600; text-decoration: none; border-bottom: 1px solid #1d3129; padding-bottom: 2px;">View all itineraries →</a>
   </div>
-</section>
-
-<section class="geography-section">
-  <div class="geography-content">
-    <p class="eyebrow">02 — UNDERSTAND</p>
-    <h2>Understanding the world through geography.</h2>
-    <p>
-      Exploring landscapes, environments, societies and the geographical
-      connections between them—alongside fieldwork and teaching resources.
-    </p>
-    <a href="geography.html" class="light-button">Explore geography →</a>
-  </div>
-</section>
-
-<section class="closing-section">
-  <p class="eyebrow">THE WORLD IS WAITING</p>
-  <h2>Look closer. Go further. Think differently.</h2>
-</section>
+</div>
 ```

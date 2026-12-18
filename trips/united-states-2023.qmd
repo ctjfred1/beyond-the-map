@@ -1,0 +1,62 @@
+---
+title: "United States (2023)"
+subtitle: "A 14-day Southwest-to-California road trip from Phoenix through Yosemite and LA"
+date: "2023-08-01"
+categories: [United States, Road Trip, North America, Nature]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">UNITED STATES · 2023 ARCHIVE</p>
+      <h1>United States 2023</h1>
+      <p class="hero-description">Fourteen days linking Phoenix, the Grand Canyon, Las Vegas, Yosemite, San Francisco, and Highway 1.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A two-week overland route spanning Arizona, Nevada, and California—moving from desert canyons and Route 66 over Tioga Pass into Yosemite, before following the Pacific Coast down to Los Angeles.
+
+## Itinerary
+
+### Days 1–4 — Arizona & Las Vegas
+- **Day 1 — Phoenix:** Scottsdale.
+- **Day 2 — Grand Canyon NP:** Sedona; Williams.
+- **Day 3 — Route 66:** Grand Canyon; Route 66; Hackberry General Store.
+- **Day 4 — Las Vegas:** Las Vegas Strip; Bellagio Fountains.
+
+### Days 5–7 — Sierra Nevada & Yosemite
+- **Day 5 — Sierra Nevada:** Baker; Calico; Museum of Western Film History.
+- **Day 6 — Tioga Pass:** Mono Lake; Tioga Pass.
+- **Day 7 — Yosemite NP:** Yosemite Falls; Mirror Lake; Mariposa Grove.
+
+### Days 8–11 — San Francisco & Monterey
+- **Day 8 — Golden Gate Bridge:** Golden Gate Bridge.
+- **Day 9 — San Francisco:** Pier 39; Alcatraz; Lombard Street; Chinatown.
+- **Day 10 — Highway One:** Pacific Coast Highway; Monterey Bay Aquarium.
+- **Day 11 — Monterey:** Whale Watching.
+
+### Days 12–14 — Southern California
+- **Day 12 — Santa Barbara:** Coastal stop.
+- **Day 13 — Hollywood:** Griffith Park.
+- **Day 14 — Los Angeles:** Dodgers Baseball Game.
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 14 days |
+| **Route** | Phoenix → Grand Canyon → Las Vegas → Yosemite → San Francisco → Highway 1 → Los Angeles |
+
+## Geographical Observations
+
+Driving west from the **Sonoran Desert** across the **Basin and Range** and over the **Sierra Nevada** (Tioga Pass, >3,000 m) demonstrates a dramatic **rain shadow** gradient—from hyper-arid valleys east of the range to glaciated granite domes in Yosemite and the fog-cooled upwelling coast of **Highway 1**.

@@ -1,0 +1,59 @@
+---
+title: "Kenya"
+subtitle: "Ten days across the Maasai Mara, Rift Valley lakes, Amboseli, and Nairobi"
+date: "2026-08-01"
+categories: [Kenya, Africa, Safari, Nature]
+page-layout: full
+toc: true
+toc-title: "On this page"
+---
+
+```{=html}
+<div class="hero" style="min-height: 45vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <p class="eyebrow">KENYA · 10 DAYS</p>
+      <h1>Kenya</h1>
+      <p class="hero-description">Ten days across the Maasai Mara, Rift Valley lakes, Amboseli, and Nairobi.</p>
+    </div>
+  </div>
+</div>
+```
+
+<div style="max-width: 820px; margin: 70px auto 100px; padding: 0 28px;">
+
+## Overview
+
+A ten-day wildlife and cultural route moving from London into Kenya's Great Rift Valley parks—Maasai Mara, Lake Naivasha, Hell's Gate, Lake Nakuru, and Amboseli—before ending with conservation visits and urban exploration in Nairobi.
+
+## Itinerary
+
+### Days 1–2 — Maasai Mara
+- **Day 1:** Fly from London to Nairobi (9 hours, arriving 05:15); drive to Maasai Mara National Reserve (5 hours).
+- **Day 2:** Maasai Mara National Reserve.
+
+### Days 3–4 — Rift Valley Lakes
+- **Day 3:** Lake Naivasha; Hell's Gate National Park.
+- **Day 4:** Lake Nakuru National Park.
+
+### Days 5–6 — Amboseli
+- **Day 5:** Amboseli National Park.
+- **Day 6:** Amboseli National Park.
+
+### Days 7–10 — Nairobi & Departure
+- **Day 7:** Drive from Amboseli National Park to Nairobi (4 hours).
+- **Day 8:** Nairobi National Park; Sheldrick Wildlife Trust; Giraffe Centre.
+- **Day 9:** Kibera Tour.
+- **Day 10:** Fly from Nairobi to London (9 hours, arriving 16:15).
+
+## Practical Information
+
+| Detail | Notes |
+| --- | --- |
+| **Duration** | 10 days |
+| **Flights** | London ↔ Nairobi (~9 hours each way) |
+| **Route** | Maasai Mara → Lake Naivasha & Hell's Gate → Lake Nakuru → Amboseli → Nairobi |
+
+## Geographical Observations
+
+This safari circuit cuts directly across the **East African Rift System**. Tectonic rifting produced the steep escarpments, geothermal activity (Hell's Gate), and alkaline soda lakes (Nakuru) of the valley floor, while meltwater from Mount Kilimanjaro feeds Amboseli's permanent swamps amid semi-arid savanna.
