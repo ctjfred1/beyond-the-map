@@ -361,3 +361,18 @@ Increased numbers of civilian casualties.
 
 - Escalation of violence and human rights violations, including ethnically targeted attacks, and attacks on aid workers.
 
+
+## Case Study Mind Maps
+
+[Download full PDF (3 pages)](pdfs/powers-and-borders.pdf){.btn .btn-primary .btn-sm target="_blank"}
+
+::: {.callout-note collapse="true" title="View Mind Maps (3 pages)"}
+
+![](pngs/powers-and-borders-1.png){fig-alt="powers-and-borders-1"}
+
+![](pngs/powers-and-borders-2.png){fig-alt="powers-and-borders-2"}
+
+![](pngs/powers-and-borders-3.png){fig-alt="powers-and-borders-3"}
+
+:::
+

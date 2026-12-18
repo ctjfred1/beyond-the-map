@@ -710,3 +710,20 @@ Can be damaged by storm waves.
 
 - Areas have to be zoned off from the public to avoid trampling of newly planted grass, which may be unpopular.
 
+
+## Case Study Mind Maps
+
+[Download full PDF (4 pages)](pdfs/coastal-landscapes.pdf){.btn .btn-primary .btn-sm target="_blank"}
+
+::: {.callout-note collapse="true" title="View Mind Maps (4 pages)"}
+
+![](pngs/coastal-landscapes-1.png){fig-alt="coastal-landscapes-1"}
+
+![](pngs/coastal-landscapes-2.png){fig-alt="coastal-landscapes-2"}
+
+![](pngs/coastal-landscapes-3.png){fig-alt="coastal-landscapes-3"}
+
+![](pngs/coastal-landscapes-4.png){fig-alt="coastal-landscapes-4"}
+
+:::
+

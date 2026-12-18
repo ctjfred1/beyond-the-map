@@ -404,3 +404,30 @@ It involves both reimaging and regeneration (the two often act as a catalyst for
 
 - The growth of international tourism contributes into more places becoming a 24-hour city, e.g. New York, Berlin, Madrid, Paris, New Orleans. It is also driven by an increasing number of people working night shifts.
 
+
+## Case Study Mind Maps
+
+[Download full PDF (9 pages)](pdfs/changing-spaces-making-places.pdf){.btn .btn-primary .btn-sm target="_blank"}
+
+::: {.callout-note collapse="true" title="View Mind Maps (9 pages)"}
+
+![](pngs/changing-spaces-making-places-1.png){fig-alt="changing-spaces-making-places-1"}
+
+![](pngs/changing-spaces-making-places-2.png){fig-alt="changing-spaces-making-places-2"}
+
+![](pngs/changing-spaces-making-places-3.png){fig-alt="changing-spaces-making-places-3"}
+
+![](pngs/changing-spaces-making-places-4.png){fig-alt="changing-spaces-making-places-4"}
+
+![](pngs/changing-spaces-making-places-5.png){fig-alt="changing-spaces-making-places-5"}
+
+![](pngs/changing-spaces-making-places-6.png){fig-alt="changing-spaces-making-places-6"}
+
+![](pngs/changing-spaces-making-places-7.png){fig-alt="changing-spaces-making-places-7"}
+
+![](pngs/changing-spaces-making-places-8.png){fig-alt="changing-spaces-making-places-8"}
+
+![](pngs/changing-spaces-making-places-9.png){fig-alt="changing-spaces-making-places-9"}
+
+:::
+

@@ -696,3 +696,26 @@ The model sketches the phases following the tectonic hazard event. It has three 
 
 - The reconstruction, mitigation, and preparedness phase is where permanent changes are introduced to restore the quality of life and economic stability to the pre-disaster level or better. This can also include mitigation and preparedness - reducing vulnerability.
 
+
+## Case Study Mind Maps
+
+[Download full PDF (7 pages)](pdfs/hazardous-earth-case-studies.pdf){.btn .btn-primary .btn-sm target="_blank"}
+
+::: {.callout-note collapse="true" title="View Mind Maps (7 pages)"}
+
+![](pngs/hazardous-earth-case-studies-1.png){fig-alt="hazardous-earth-case-studies-1"}
+
+![](pngs/hazardous-earth-case-studies-2.png){fig-alt="hazardous-earth-case-studies-2"}
+
+![](pngs/hazardous-earth-case-studies-3.png){fig-alt="hazardous-earth-case-studies-3"}
+
+![](pngs/hazardous-earth-case-studies-4.png){fig-alt="hazardous-earth-case-studies-4"}
+
+![](pngs/hazardous-earth-case-studies-5.png){fig-alt="hazardous-earth-case-studies-5"}
+
+![](pngs/hazardous-earth-case-studies-6.png){fig-alt="hazardous-earth-case-studies-6"}
+
+![](pngs/hazardous-earth-case-studies-7.png){fig-alt="hazardous-earth-case-studies-7"}
+
+:::
+

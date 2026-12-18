@@ -292,3 +292,18 @@ In the developing world, some countries actively encourage emigration, largely t
 
 - Enhancement of the impact of economic remittances and skills of returning migrants for development.
 
+
+## Case Study Mind Maps
+
+[Download full PDF (3 pages)](pdfs/global-migration.pdf){.btn .btn-primary .btn-sm target="_blank"}
+
+::: {.callout-note collapse="true" title="View Mind Maps (3 pages)"}
+
+![](pngs/global-migration-1.png){fig-alt="global-migration-1"}
+
+![](pngs/global-migration-2.png){fig-alt="global-migration-2"}
+
+![](pngs/global-migration-3.png){fig-alt="global-migration-3"}
+
+:::
+
