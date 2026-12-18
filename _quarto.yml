@@ -20,8 +20,8 @@ website:
       - href: about.qmd
         text: About
 
-  page-footer:
-    center: "© 2026 Beyond the Map · Exploring places. Understanding the world."
+page-footer:
+    center: "© 2026 Beyond the Map · Exploring places. Understanding the world. · [Privacy Policy](privacy.qmd)"
 
 format:
   html:

@@ -10,7 +10,7 @@ title-block-banner: false
     <div class="hero-content">
       <p class="eyebrow">ABOUT THE SITE</p>
       <h1>Beyond the Map</h1>
-      <p class="hero-description">A personal travel journal and geography space documenting journeys, landscapes, and the physical and human processes that shape them.</p>
+      <p class="hero-description">A personal travel journal and geography education hub documenting journeys, landscapes, and the physical and human processes that shape them.</p>
     </div>
   </div>
 </div>
@@ -24,15 +24,17 @@ title-block-banner: false
   </div>
 
   <p>
-    Most travel blogs focus only on where to go and what to tick off. This site pairs
+    Most travel blogs focus only on where to go and what to tick off. Beyond the Map pairs
     practical, day-by-day itineraries and personal field notes with the geographical
     stories behind each destination—looking closely at landforms, climate, urban layout,
     and history.
   </p>
 
   <p>
-    Over time, Beyond the Map will also expand to include maps, spatial analysis projects
-    built in R, and structured resources for secondary Geography teaching and study.
+    Alongside the travel guides, the site hosts a growing collection of structured
+    Geography notes and revision resources covering <strong>KS3</strong>, <strong>GCSE</strong>,
+    and <strong>A-Level</strong>—built around clear explanations, real-world case studies,
+    and exam-ready summaries for students and teachers.
   </p>
 
   <div style="margin-top: 32px; display: flex; gap: 14px; flex-wrap: wrap;">
