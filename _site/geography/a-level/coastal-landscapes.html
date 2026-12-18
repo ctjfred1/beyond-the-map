@@ -47,6 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../../site_libs/bootstrap/bootstrap-bc5059789d78e2053262088a02ea7346.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -86,10 +89,16 @@ ul.task-list li input[type="checkbox"] {
 
 <link rel="stylesheet" href="../../styles.css">
 <meta property="og:title" content="Coastal Landscapes – Beyond the Map">
-<meta property="og:image" content="https://beyond-the-map.co.uk/geography/a-level/og-preview.png">
+<meta property="og:image" content="https://beyond-the-map.co.uk/geography/a-level/pngs/coastal-landscapes-1.png">
 <meta property="og:site_name" content="Beyond the Map">
+<meta property="og:image:alt" content="coastal-landscapes-1">
+<meta property="og:image:height" content="1654">
+<meta property="og:image:width" content="2339">
 <meta name="twitter:title" content="Coastal Landscapes – Beyond the Map">
-<meta name="twitter:image" content="https://beyond-the-map.co.uk/geography/a-level/og-preview.png">
+<meta name="twitter:image" content="https://beyond-the-map.co.uk/geography/a-level/pngs/coastal-landscapes-1.png">
+<meta name="twitter:image:alt" content="coastal-landscapes-1">
+<meta name="twitter:image-height" content="1654">
+<meta name="twitter:image-width" content="2339">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -122,10 +131,21 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../../travel.html"> 
 <span class="menu-text">Travel</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../geography.html"> 
-<span class="menu-text">Geography</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-education" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Education</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-education">    
+        <li>
+    <a class="dropdown-item" href="../../geography.html">
+ <span class="dropdown-text">KS3 Geography Notes</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="../../geography/a-level/index.html">
+ <span class="dropdown-text">A-Level Case Studies</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link" href="../../about.html"> 
 <span class="menu-text">About</span></a>
@@ -868,6 +888,29 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li>Areas have to be zoned off from the public to avoid trampling of newly planted grass, which may be unpopular.</li>
 </ul>
+</section>
+<section id="case-study-mind-maps" class="level2">
+<h2 class="anchored" data-anchor-id="case-study-mind-maps">Case Study Mind Maps</h2>
+<p><a href="pdfs/coastal-landscapes.pdf" class="btn btn-primary btn-sm" target="_blank">Download full PDF (4 pages)</a></p>
+<div class="callout callout-style-default callout-note callout-titled" title="View Mind Maps (4 pages)">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>View Mind Maps (4 pages)
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><a href="pngs/coastal-landscapes-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="pngs/coastal-landscapes-1.png" class="img-fluid" alt="coastal-landscapes-1"></a></p>
+<p><a href="pngs/coastal-landscapes-2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="pngs/coastal-landscapes-2.png" class="img-fluid" alt="coastal-landscapes-2"></a></p>
+<p><a href="pngs/coastal-landscapes-3.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="pngs/coastal-landscapes-3.png" class="img-fluid" alt="coastal-landscapes-3"></a></p>
+<p><a href="pngs/coastal-landscapes-4.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4"><img src="pngs/coastal-landscapes-4.png" class="img-fluid" alt="coastal-landscapes-4"></a></p>
+</div>
+</div>
+</div>
 
 
 </section>
@@ -1288,6 +1331,38 @@ ul.task-list li input[type="checkbox"] {
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 
