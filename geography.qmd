@@ -1,92 +1,46 @@
 ---
-title: "Beyond the Map"
+title: "Geography"
 page-layout: full
 title-block-banner: false
 ---
 
 ```{=html}
-<div class="hero" style="min-height: 62vh; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%);">
-  <div class="hero-overlay">
-    <div class="hero-content">
-      <p class="eyebrow">TRAVEL · GEOGRAPHY · EXPLORATION</p>
-      <h1>Beyond the Map</h1>
-      <p class="hero-description">Structured travel itineraries paired with geographical observations—exploring cities, landscapes, and how the world fits together.</p>
-      <div style="margin-top: 28px; display: flex; gap: 14px; flex-wrap: wrap;">
-        <a href="travel.html" style="background: #f8f6f1; color: #1d3129; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: 600;">Explore Itineraries</a>
-        <a href="geography.html" style="border: 1px solid rgba(248, 246, 241, 0.7); color: #f8f6f1; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: 500;">Geography Notes</a>
-      </div>
-    </div>
+<section class="welcome-section" id="resources" style="margin-top: 65px; margin-bottom: 35px;">
+  <p class="eyebrow">STUDY &amp; REVISION HUB</p>
+  <h2>Notes by key stage</h2>
+  <p>
+    Browse topic explainers, case studies, and exam-focused summaries organised by level.
+  </p>
+</section>
+
+<div class="feature-grid" style="margin-bottom: 60px;">
+  <div class="feature-card">
+    <p class="eyebrow">FOUNDATIONS OF GEOGRAPHY</p>
+    <h3>Key Stage 3</h3>
+    <p>
+      Core physical and human chapters covering development, rivers, coasts,
+      ecosystems, population, and global regions.
+    </p>
+    <a href="geography/ks3/index.html">Explore KS3 notes →</a>
   </div>
-</div>
-<div style="max-width: 1100px; margin: 72px auto 64px; padding: 0 28px;">
-  <p style="text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.78rem; color: #6c7570; margin-bottom: 10px;">Featured Itineraries</p>
-  <h2 style="margin-top: 0; margin-bottom: 36px; color: #1d3129;">Recent &amp; Upcoming Trips</h2>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
-    <a href="trips/munich.html" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; border-radius: 8px; overflow: hidden; border: 1px solid rgba(29, 49, 41, 0.12); background: #fff;">
-      <div style="padding: 28px 24px; background: linear-gradient(135deg, #1d3129 0%, #2d463c 100%); color: #f8f6f1;">
-        <p style="margin: 0 0 8px; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85;">Germany · Winter</p>
-        <h3 style="margin: 0; font-size: 1.45rem; color: #f8f6f1;">Munich</h3>
-      </div>
-      <div style="padding: 20px 24px 24px; flex: 1;">
-        <p style="margin: 0; color: #434d48; line-height: 1.55;">Five days of Bavarian Christmas markets, art galleries, palaces, and museums.</p>
-      </div>
-    </a>
-    <a href="trips/new-york-city.html" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; border-radius: 8px; overflow: hidden; border: 1px solid rgba(29, 49, 41, 0.12); background: #fff;">
-      <div style="padding: 28px 24px; background: linear-gradient(135deg, #243b32 0%, #3d594d 100%); color: #f8f6f1;">
-        <p style="margin: 0 0 8px; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85;">United States · January 2027</p>
-        <h3 style="margin: 0; font-size: 1.45rem; color: #f8f6f1;">New York City</h3>
-      </div>
-      <div style="padding: 20px 24px 24px; flex: 1;">
-        <p style="margin: 0; color: #434d48; line-height: 1.55;">Five winter days across Manhattan, Liberty Island, museums, Broadway, and DUMBO.</p>
-      </div>
-    </a>
-    <a href="trips/rome.html" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; border-radius: 8px; overflow: hidden; border: 1px solid rgba(29, 49, 41, 0.12); background: #fff;">
-      <div style="padding: 28px 24px; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%); color: #f8f6f1;">
-        <p style="margin: 0 0 8px; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85;">Italy · April 2027</p>
-        <h3 style="margin: 0; font-size: 1.45rem; color: #f8f6f1;">Rome</h3>
-      </div>
-      <div style="padding: 20px 24px 24px; flex: 1;">
-        <p style="margin: 0; color: #434d48; line-height: 1.55;">Five days across Ancient Rome, Vatican City, Galleria Borghese, and Villa Borghese.</p>
-      </div>
-    </a>
+
+  <div class="feature-card">
+    <p class="eyebrow">EXAM NOTES &amp; CASE STUDIES</p>
+    <h3>GCSE Geography</h3>
+    <p>
+      Paper 1, Paper 2, and Paper 3 notes covering natural hazards, living world,
+      UK landscapes, urban issues, and resource management.
+    </p>
+    <a href="geography/gcse/index.html">Explore GCSE notes →</a>
   </div>
-  <div style="margin-top: 36px; text-align: right;">
-    <a href="travel.html" style="color: #1d3129; font-weight: 600; text-decoration: none; border-bottom: 1px solid #1d3129; padding-bottom: 2px;">View all itineraries →</a>
-  </div>
-</div>
-<div style="max-width: 1100px; margin: 0 auto 96px; padding: 0 28px;">
-  <p style="text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.78rem; color: #6c7570; margin-bottom: 10px;">Study &amp; Revision Hub</p>
-  <h2 style="margin-top: 0; margin-bottom: 36px; color: #1d3129;">Geography Notes by Key Stage</h2>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
-    <a href="geography/ks3/index.html" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; border-radius: 8px; overflow: hidden; border: 1px solid rgba(29, 49, 41, 0.12); background: #fff;">
-      <div style="padding: 28px 24px; background: linear-gradient(135deg, #1d3129 0%, #2d463c 100%); color: #f8f6f1;">
-        <p style="margin: 0 0 8px; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85;">Foundations</p>
-        <h3 style="margin: 0; font-size: 1.45rem; color: #f8f6f1;">Key Stage 3</h3>
-      </div>
-      <div style="padding: 20px 24px 24px; flex: 1;">
-        <p style="margin: 0; color: #434d48; line-height: 1.55;">Core physical and human chapters covering development, rivers, coasts, ecosystems, population, and global regions.</p>
-      </div>
-    </a>
-    <a href="geography/gcse/index.html" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; border-radius: 8px; overflow: hidden; border: 1px solid rgba(29, 49, 41, 0.12); background: #fff;">
-      <div style="padding: 28px 24px; background: linear-gradient(135deg, #243b32 0%, #3d594d 100%); color: #f8f6f1;">
-        <p style="margin: 0 0 8px; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85;">Exam Notes</p>
-        <h3 style="margin: 0; font-size: 1.45rem; color: #f8f6f1;">GCSE Geography</h3>
-      </div>
-      <div style="padding: 20px 24px 24px; flex: 1;">
-        <p style="margin: 0; color: #434d48; line-height: 1.55;">Paper 1, Paper 2, and Paper 3 notes covering natural hazards, living world, UK landscapes, urban issues, and resources.</p>
-      </div>
-    </a>
-    <a href="geography/a-level/index.html" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; border-radius: 8px; overflow: hidden; border: 1px solid rgba(29, 49, 41, 0.12); background: #fff;">
-      <div style="padding: 28px 24px; background: linear-gradient(135deg, #1d3129 0%, #354f44 100%); color: #f8f6f1;">
-        <p style="margin: 0 0 8px; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85;">Systems &amp; Debates</p>
-        <h3 style="margin: 0; font-size: 1.45rem; color: #f8f6f1;">A-Level Geography</h3>
-      </div>
-      <div style="padding: 20px 24px 24px; flex: 1;">
-        <p style="margin: 0; color: #434d48; line-height: 1.55;">In-depth notes on coastal systems, water and carbon cycles, changing places, migration, borders, oceans, and hazardous earth.</p>
-      </div>
-    </a>
-  </div>
-  <div style="margin-top: 36px; text-align: right;">
-    <a href="geography.html" style="color: #1d3129; font-weight: 600; text-decoration: none; border-bottom: 1px solid #1d3129; padding-bottom: 2px;">View geography hub →</a>
+
+  <div class="feature-card">
+    <p class="eyebrow">SYSTEMS, INTERACTIONS &amp; DEBATES</p>
+    <h3>A-Level Geography</h3>
+    <p>
+      In-depth notes on coastal systems, water and carbon cycles, changing places,
+      migration, borders, oceans, and hazardous earth.
+    </p>
+    <a href="geography/a-level/index.html">Explore A-Level notes →</a>
   </div>
 </div>
